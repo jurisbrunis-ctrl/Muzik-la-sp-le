@@ -14,14 +14,13 @@ window.updateDisplay=()=>{
   publishDisplay();
 };
 if(displayChannel)displayChannel.onmessage=e=>{if(e.data?.type==='request')publishDisplay()};
-$('display').onclick=()=>window.open('display.html','music-quiz-display','width=1100,height=750');
 function begin(){
   if(!tracks.length)return;
   $('soloFrame').contentWindow?.postMessage({type:'quiz-new-game'},location.origin);
   stop();order=shuffle(tracks);index=0;screen('game');showRound();
 }
 function updateSolo(){
-  $('soloBoardWrap').hidden=!$('soloEnabled').checked||!revealed;
+  $('soloBoardWrap').hidden=!$('soloEnabled').checked;
 }
 $('soloEnabled').onchange=updateSolo;
 window.addEventListener('message',e=>{
