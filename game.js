@@ -162,7 +162,28 @@ function addYoutubeTracks(data){
   }
   renderList();
 }
-fetch('./songs.json').then(r=>r.ok?r.json():[]).then(addYoutubeTracks).catch(()=>{});
+const playlistFiles={mix:'songs.json',latvian:'latviesu.json',hits:'hits-1960-1999.json'};
+let playlistRequest=0;
+async function loadPlaylist(name){
+  const request=++playlistRequest;
+  $('start').disabled=true;$('playlistStatus').textContent='Ielādē dziesmu sarakstu…';
+  try{
+    const response=await fetch('./'+playlistFiles[name]);
+    if(!response.ok)throw new Error('HTTP '+response.status);
+    const data=await response.json();
+    if(request!==playlistRequest)return;
+    for(const t of tracks)if(t.src)URL.revokeObjectURL(t.src);
+    tracks.splice(0);addYoutubeTracks(data);
+    $('playlistStatus').textContent=tracks.length+' dziesmas gatavas spēlei.';
+  }catch{
+    if(request!==playlistRequest)return;
+    tracks.splice(0);renderList();$('playlistStatus').textContent='Neizdevās ielādēt izvēlēto sarakstu.';
+  }
+}
+document.querySelectorAll('input[name="playlist"]').forEach(input=>{
+  input.addEventListener('change',()=>{if(input.checked)loadPlaylist(input.value)});
+});
+loadPlaylist(document.querySelector('input[name="playlist"]:checked').value);
 $('export').onclick=()=>{
   const data=tracks.filter(t=>t.id).map(t=>({artist:t.artist,title:t.title,year:Number(t.year),url:'https://www.youtube.com/watch?v='+t.id}));
   const url=URL.createObjectURL(new Blob([JSON.stringify(data,null,2)],{type:'application/json'}));

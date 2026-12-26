@@ -21,6 +21,11 @@ summary{cursor:pointer;color:#bca9ff;font-weight:700}
 #soloSection label{display:flex;align-items:center;gap:10px;font-size:16px;cursor:pointer}
 #soloEnabled{width:20px;height:20px;margin:0;accent-color:#a991ff}
 #soloFrame{width:100%;height:420px;border:0;display:block}
+#playlistChoice{border:0;padding:0;margin:16px 0}
+#playlistChoice legend{font-size:clamp(22px,4vw,36px);font-weight:850;margin-bottom:12px}
+#playlistChoice label{display:flex;align-items:center;gap:12px;background:#252b45;border:2px solid #39415e;border-radius:12px;padding:12px 15px;margin:8px 0;font-size:clamp(16px,2.4vw,22px);font-weight:700;cursor:pointer}
+#playlistChoice label:has(input:checked){border-color:#a991ff;background:#353052}
+#playlistChoice input{width:20px;height:20px;margin:0;accent-color:#a991ff;flex:none}
 </style>
 </head>
 <body><main>
@@ -41,6 +46,13 @@ summary{cursor:pointer;color:#bca9ff;font-weight:700}
 <h3>Spēlētāju laukums</h3>
 <p>Spēlē kā bingo. Ja atbilde ir pareiza, atzīmē vienu šīs kategorijas krāsas šūnu. Otrs spiediens noņem krustu. Uzvari, aizpildot pilnu līniju horizontāli, vertikāli vai pa diagonāli.</p>
 </section>
+<fieldset id="playlistChoice">
+<legend>Izvēlies kādas dziesmas minēt!</legend>
+<label><input type="radio" name="playlist" value="mix" checked> MIX - 1940.-2026.</label>
+<label><input type="radio" name="playlist" value="latvian"> Latviešu dziesmas (visi laiki)</label>
+<label><input type="radio" name="playlist" value="hits"> 1960. - 1999. (gan latviešu, gan ārzemju hiti)</label>
+</fieldset>
+<p id="playlistStatus" class="muted" role="status"></p>
 <button id="start" type="button" disabled>SĀKT SPĒLI</button>
 <a id="boardLink" class="action" href="board.html" target="_blank" rel="noopener">Spēlētāju laukums</a>
 <details id="options"><summary>Papildu iestatījumi</summary>
