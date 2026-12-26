@@ -1,5 +1,21 @@
 # Atpazīsti dziesmu
 
+## Automātiska YouTube saraksta veidošana
+
+1. Atver https://console.cloud.google.com/ un izveido projektu.
+2. Sadaļā APIs & Services → Library ieslēdz YouTube Data API v3.
+3. Sadaļā Credentials izveido API key. Ierobežo atslēgu ar YouTube Data API v3 un savas GitHub Pages lapas adresi (HTTP referrers).
+4. Spēles lapā ievadi atslēgu, izvēlies gadus un spied “Izveidot YouTube sarakstu”.
+5. Pārskati atrastos ierakstus. Ar “Saglabāt YouTube sarakstu” lejupielādē songs.json un aizstāj šo failu GitHub, lai saraksts būtu pieejams visiem.
+
+Programma izmanto MusicBrainz pirmā izdevuma gadu un YouTube meklēšanu, lai katrā desmitgadē atlasītu līdz vienam iegulstamam video. Ja atbilstošu video neatrod, desmitgadi izlaiž. Rezultāti un izdevuma gadi var prasīt pārbaudi. API atslēga netiek saglabāta failā vai pārlūka krātuvē.
+
+## Kataloga meklēšana
+
+Sākuma lapā izvēlies gadu intervālu un spied “Meklēt katalogā”. Spēle atlasa dziesmu informāciju no MusicBrainz dažādās desmitgadēs. Noklusējuma sākuma gads ir 1940, un to var mainīt.
+
+Katalogs sniedz tikai informāciju. Atskaņošanai izvēlētajai dziesmai jāpievieno YouTube saite vai savs audio fails. Pēc atbildes atklāšanas redzams izpildītājs, nosaukums un gads. Izvēloties gada pielaidi vai desmitgadi, redzama arī attiecīgā atbilde.
+
 Mūzikas minēšanas spēle, ko var publicēt ar GitHub Pages. Katras dziesmas fragments sākas pie 1:00 un ilgst 15 sekundes.
 
 ## Krāsas

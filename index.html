@@ -10,7 +10,16 @@
 <body><main>
 <div class="tag">MŪZIKAS VIKTORĪNA</div><h1>Atpazīsti dziesmu</h1>
 <p class="muted">Klausies 15 sekundes no dziesmas 1:00 un izvēlies vienu minēšanas kategoriju.</p>
-<section id="setup" class="panel"><h2>Dziesmu saraksts</h2><p class="muted">Pievieno savus audio failus vai YouTube saites un norādi pareizās atbildes. Katrs pats atzīmē atbildes izvēlētās kategorijas krāsā.</p>
+<section id="setup" class="panel"><h2>Dziesmu saraksts</h2><p class="muted">Meklē dziesmu informāciju katalogā vai pievieno savus audio failus un YouTube saites. Atbildes katrs salīdzina pats.</p>
+<div class="panel" style="margin:0 0 20px"><h3>Automātiski izveidot YouTube sarakstu</h3>
+<p class="muted">Programma meklē dziesmas katrā desmitgadē un atrod tām YouTube video. Nepieciešama YouTube Data API atslēga.</p>
+<label>YouTube Data API atslēga<input id="apiKey" type="password" autocomplete="off" placeholder="Ievadi API atslēgu"></label>
+<button id="generate" type="button">Izveidot YouTube sarakstu</button>
+<p id="generateStatus" class="muted" role="status"></p></div>
+<div class="panel" style="margin:0 0 20px"><h3>Meklēt dziesmu informāciju</h3>
+<p class="muted">Meklē izpildītājus, nosaukumus un pirmā izdevuma gadus MusicBrainz katalogā. Lai atskaņotu atrastu dziesmu, pievieno tai savu video saiti vai audio failu.</p>
+<div class="grid"><label>No gada<input id="fromYear" type="number" min="1900" max="2026" value="1940"></label><label>Līdz gadam<input id="toYear" type="number" min="1900" max="2026" value="2026"></label></div>
+<button id="searchCatalog" type="button">Meklēt katalogā</button><p id="catalogStatus" role="status" class="muted"></p><div id="catalogResults"></div></div>
 <form id="add"><div class="grid"><label>Izpildītājs<input id="artist" required></label><label>Dziesmas nosaukums<input id="title" required></label><label>Izdošanas gads<input id="year" type="number" min="1900" max="2100" required></label></div>
 <label>Audio fails<input id="file" type="file" accept="audio/*,video/*"></label><label>Vai YouTube saite<input id="url" type="url" placeholder="https://www.youtube.com/watch?v=..."></label>
 <button type="submit">Pievienot dziesmu</button><p id="err" class="error" role="alert"></p></form>
