@@ -1,79 +1,36 @@
 <!doctype html>
 <html lang="lv">
 <head>
-<meta charset="utf-8">
-<meta name="viewport" content="width=device-width,initial-scale=1">
-<meta name="referrer" content="strict-origin-when-cross-origin">
-<title>Mūzikas spēle</title>
+<meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Mūzikas minēšana</title>
 <style>
-:root{color-scheme:dark;--bg:#171b28;--panel:#22293a;--muted:#b9c1d0}
-*{box-sizing:border-box}body{font:18px/1.45 system-ui,sans-serif;max-width:720px;margin:24px auto;padding:16px;background:var(--bg);color:#fff}
-h1{font-size:clamp(27px,5vw,36px);margin:0 0 12px}.panel{background:var(--panel);border-radius:16px;padding:20px;margin:16px 0}
-#status{color:var(--muted);margin:0 0 12px}.task{display:inline-block;border-radius:12px;padding:12px 16px;font-weight:750;font-size:clamp(20px,4vw,27px);margin:8px 0 18px}
-.task.artist,.answer.artist{background:#164b78;color:#d9efff;border:2px solid #3997df}
-.task.title,.answer.title{background:#155b38;color:#ddffeb;border:2px solid #36b978}
-.task.exact,.answer.exact{background:#70400d;color:#fff0d2;border:2px solid #f0a52e}
-.task.range,.answer.range{background:#4b2878;color:#f0e2ff;border:2px solid #ae7bea}
-.task.decade,.answer.decade{background:#762c32;color:#ffe4e5;border:2px solid #e66a73}
-button{font:inherit;font-weight:650;padding:12px 18px;margin:5px 5px 5px 0;border:0;border-radius:10px;cursor:pointer;background:#e8edf7;color:#182033}
-button:disabled{opacity:.45;cursor:not-allowed}#answer{margin-top:16px;padding:14px;border-radius:12px;font-weight:700;min-height:0}#answer:empty{display:none}
-#player{width:200px;max-width:100%;height:200px;min-height:200px;margin:12px auto 0;overflow:hidden;border-radius:10px} .note{font-size:13px;color:var(--muted)}
+*{box-sizing:border-box}body{margin:0;background:#101323;color:#f5f4ff;font:16px/1.5 system-ui,sans-serif}main{max-width:900px;margin:auto;padding:32px 18px 60px}h1{font-size:clamp(32px,6vw,58px);line-height:1.05;margin:12px 0}h2,h3{margin:0 0 12px}.muted{color:#b4b8d3}.tag{color:#bca9ff;letter-spacing:.16em;font-size:12px;font-weight:800}.panel{background:#1b2037;border:1px solid #333a59;border-radius:20px;padding:22px;margin-top:22px}button,a.action{border:0;border-radius:12px;padding:11px 17px;font:inherit;font-weight:700;cursor:pointer;background:#a991ff;color:#151126;text-decoration:none;display:inline-block}button:disabled{opacity:.45;cursor:default}.secondary{background:#303651!important;color:#f5f4ff!important}.row{display:flex;gap:12px;flex-wrap:wrap;align-items:center}.grid{display:grid;grid-template-columns:repeat(auto-fit,minmax(170px,1fr));gap:12px}label{display:block;color:#d9dcf1;font-size:14px}input,select{width:100%;margin:5px 0 10px;padding:11px;border:1px solid #454c6b;border-radius:10px;background:#111629;color:white;font:inherit}input[type=file]{font-size:13px}.disc{width:125px;height:125px;border-radius:50%;margin:12px auto;background:repeating-radial-gradient(circle,#242b47 0 4px,#394364 5px 6px);display:grid;place-items:center}.disc:after{content:'♫';display:grid;place-items:center;background:#a991ff;color:#17132c;border-radius:50%;width:48px;height:48px;font-size:26px}.center{text-align:center}.track{height:8px;background:#353b56;border-radius:9px;overflow:hidden;margin:12px 0}.fill{height:100%;background:#a991ff;width:0%}.choice{width:100%;text-align:left;margin:4px 0;background:#303651;color:#fff}.choice.selected{outline:2px solid #bca9ff;background:#493c79}.choice.correct{background:#175c45}.choice.wrong{background:#79364a}.listitem{display:flex;align-items:center;justify-content:space-between;gap:12px;border-top:1px solid #353b56;padding:10px 0}.small{padding:6px 10px;font-size:13px}.error{color:#ffacbd}fieldset{border:0;padding:0;margin:16px 0}legend{font-weight:750;margin-bottom:6px}[hidden]{display:none!important}
 </style>
 </head>
-<body>
-<h1>Mūzikas spēle</h1>
-<div class="panel">
-  <p id="status">Ielādē spēli…</p>
-  <div id="task" class="task"></div><br>
-  <button id="play">Atskaņot fragmentu</button>
-  <div id="player"></div>
-  <p id="answer" aria-live="polite"></p>
-  <button id="show">Parādīt pareizo atbildi</button>
-  <button id="next">Nākamā dziesma</button>
-</div>
-<p class="note">Fragments paredzēts no 1:00 līdz 1:15. Atskaņošana sākas pēc pogas nospiešanas. Dažiem YouTube video iegulšana var būt aizliegta vai var tikt rādītas reklāmas. Atskaņotājs attēlots minimālā 200 × 200 px laukumā.</p>
+<body><main>
+<div class="tag">MŪZIKAS VIKTORĪNA</div><h1>Atpazīsti dziesmu</h1>
+<p class="muted">Klausies 15 sekundes no dziesmas 1:00 un izvēlies vienu minēšanas kategoriju.</p>
+<section id="setup" class="panel"><h2>Dziesmu saraksts</h2><p class="muted">Pievieno savus audio failus vai YouTube saites un norādi pareizās atbildes. Katrs pats atzīmē atbildes izvēlētās kategorijas krāsā.</p>
+<form id="add"><div class="grid"><label>Izpildītājs<input id="artist" required></label><label>Dziesmas nosaukums<input id="title" required></label><label>Izdošanas gads<input id="year" type="number" min="1900" max="2100" required></label></div>
+<label>Audio fails<input id="file" type="file" accept="audio/*,video/*"></label><label>Vai YouTube saite<input id="url" type="url" placeholder="https://www.youtube.com/watch?v=..."></label>
+<button type="submit">Pievienot dziesmu</button><p id="err" class="error" role="alert"></p></form>
+<div id="list"></div><div class="row"><button id="start" disabled>Sākt spēli</button><button id="export" class="secondary" type="button">Saglabāt YouTube sarakstu</button></div></section>
+<section id="game" class="panel" hidden><div class="row" style="justify-content:space-between"><span class="tag" id="round"></span><span id="score" class="muted"></span></div>
+<div class="center"><div class="disc"></div><h2 id="timer">0:15</h2><div class="track"><div id="fill" class="fill"></div></div><div class="row" style="justify-content:center"><button id="play">Atskaņot fragmentu</button><button id="stop" class="secondary" disabled>Apturēt</button></div><div id="external" hidden><p class="muted">YouTube atskaņotājs var parādīt video nosaukumu. Minētāji var klausīties, neskatoties ekrānā.</p><div id="player"></div><p><a id="yt" class="action secondary" target="_blank" rel="noopener noreferrer">Atvērt YouTube</a></p></div></div>
+<audio id="audio" preload="metadata"></audio><h3 style="margin-top:22px">Ko minēsi?</h3><div id="modes" class="grid"></div><div id="answers"></div><p id="feedback" role="status"></p><div class="row"><button id="check" disabled>Pārbaudīt</button><button id="next" hidden>Nākamā dziesma</button><button id="back" class="secondary">Uz sarakstu</button></div></section>
+<section id="finish" class="panel center" hidden><h2>Spēle pabeigta</h2><p id="result"></p><button id="again">Spēlēt vēlreiz</button> <button id="edit" class="secondary">Rediģēt sarakstu</button></section>
+</main>
 <script>
-const songs=[
- ["Zaļā dziesma","Pērkons",1987,"ltuxjMDi2t8"],
- ["Crazy in Love","Beyoncé feat. Jay-Z",2003,"ViwtNLUqkMY"],
- ["Mambo No. 5","Lou Bega",1999,"EK_LN3XEcnw"],
- ["Dāvāja Māriņa","Aija Kukule un Līga Kreicberga",1981,"GzwAKjlwZ7c"],
- ["Flowers","Miley Cyrus",2023,"G7KNmW9a75Y"],
- ["Spogulīt","Prāta Vētra",2001,"R88xTLT_LvI"],
- ["Hotel California","Eagles",1976,"EqPtz5qN7HM"],
- ["Blinding Lights","The Weeknd",2019,"4NRXx6U8ABQ"],
- ["Rolling in the Deep","Adele",2010,"rYEDA3JcQqw"],
- ["(I Can’t Get No) Satisfaction","The Rolling Stones",1965,"nrIPxlFzDi0"],
- ["...Baby One More Time","Britney Spears",1998,"C-u5WLJ9Yk4"],
- ["Get Lucky","Daft Punk feat. Pharrell Williams",2013,"5NV6Rdv1a3I"],
- ["Billie Jean","Michael Jackson",1982,"Zi_XLOBDo_Y"],
- ["Take On Me","a-ha",1985,"djV11Xbc914"],
- ["Rock Around the Clock","Bill Haley & His Comets",1954,"ZgdufzXvjqw"],
- ["La Bamba","Ritchie Valens",1958,"Jp6j5HJ-Cok"],
- ["Lidmašīnas","Prāta Vētra",1996,"YP_Xszj36Ww"],
- ["Dancing Queen","ABBA",1976,"xFrGuyw1V8s"],
- ["Smells Like Teen Spirit","Nirvana",1991,"hTWKbfoikeg"],
- ["White Christmas","Bing Crosby",1942,"GJ36gbGIm8Y"]
-];
-const tasks=[
- {text:"Nosauc izpildītāju",kind:"artist",answer:s=>s[1]},
- {text:"Nosauc dziesmas nosaukumu",kind:"title",answer:s=>s[0]},
- {text:"Mini precīzu izdošanas gadu",kind:"exact",answer:s=>String(s[2])},
- {text:"Mini izdošanas gadu ar ±3 gadu pielaidi",kind:"range",answer:s=>String(s[2])},
- {text:"Nosauc izdošanas desmitgadi",kind:"decade",answer:s=>`${Math.floor(s[2]/10)*10}. gadi`}
-];
-const $=id=>document.getElementById(id);let order=[],idx=0,chosenTask=null,player=null,ready=false,timer=null,playing=false;
-function shuffle(a){for(let i=a.length-1;i>0;i--){const j=Math.floor(Math.random()*(i+1));[a[i],a[j]]=[a[j],a[i]]}return a}
-function begin(){order=shuffle([...songs]);idx=0;$('next').textContent='Nākamā dziesma';$('play').disabled=false;round()}
-function round(){clearInterval(timer);playing=false;if(player&&ready)player.stopVideo();$('answer').textContent='';$('answer').className='';if(idx>=order.length){$('status').textContent='Spēle pabeigta!';$('task').textContent='';$('task').className='task';$('play').disabled=true;$('next').textContent='Sākt no jauna';return}
- chosenTask=tasks[Math.floor(Math.random()*tasks.length)];$('status').textContent=`Dziesma ${idx+1} no ${order.length}`;$('task').textContent=chosenTask.text;$('task').className=`task ${chosenTask.kind}`;$('play').disabled=!ready;
-}
-function playClip(){if(!ready){$('status').textContent='YouTube atskaņotājs vēl ielādējas.';return}if(idx>=order.length)return;clearInterval(timer);playing=true;player.loadVideoById({videoId:order[idx][3],startSeconds:60,endSeconds:75});timer=setInterval(()=>{if(playing&&player.getCurrentTime()>=75){player.pauseVideo();playing=false;clearInterval(timer)}},150)}
-$('play').addEventListener('click',playClip);
-$('show').addEventListener('click',()=>{if(idx>=order.length)return;const s=order[idx];$('answer').textContent=`${s[1]} — ${s[0]} (${s[2]})`; $('answer').className=`answer ${chosenTask.kind}`});
-$('next').addEventListener('click',()=>{if(idx>=order.length){begin();return}idx++;round()});
-function onYouTubeIframeAPIReady(){player=new YT.Player('player',{height:'200',width:'200',videoId:'',playerVars:{playsinline:1,rel:0},events:{onReady:()=>{ready=true;if(idx<order.length)$('play').disabled=false},onStateChange:e=>{if(e.data===0){playing=false;clearInterval(timer)}}}})}
-begin();
-</script>
-<script src="https://www.youtube.com/iframe_api"></script>
-</body></html>
+const $=id=>document.getElementById(id), tracks=[];let order=[],index=0,points=0,selected={},clock=null,deadline=0,answered=false;
+const shuffle=a=>{a=[...a];for(let i=a.length-1;i>0;i--){let j=Math.floor(Math.random()*(i+1));[a[i],a[j]]=[a[j],a[i]]}return a};
+function youtubeId(s){try{let u=new URL(s),h=u.hostname.toLowerCase();if(h==='youtu.be')return /^[\w-]{11}$/.test(u.pathname.slice(1))?u.pathname.slice(1):null;if(['youtube.com','www.youtube.com','m.youtube.com','music.youtube.com'].includes(h)){let v=u.searchParams.get('v')||u.pathname.match(/^\/(?:shorts|embed)\/([\w-]{11})/)?.[1];return /^[\w-]{11}$/.test(v||'')?v:null}}catch{}return null}
+function renderList(){let box=$('list');box.replaceChildren();tracks.forEach((t,i)=>{let r=document.createElement('div');r.className='listitem';let s=document.createElement('span');s.textContent=`${i+1}. ${t.artist} — ${t.title} (${t.year})`;let b=document.createElement('button');b.className='secondary small';b.textContent='Dzēst';b.onclick=()=>{if(t.src)URL.revokeObjectURL(t.src);tracks.splice(i,1);renderList()};r.append(s,b);box.append(r)});$('start').disabled=!tracks.length}
+$('add').onsubmit=e=>{e.preventDefault();let file=$('file').files[0],url=$('url').value.trim(),id=youtubeId(url);if((!file&&!id)||(file&&url)|| (url&&!id)){ $('err').textContent='Pievieno vienu audio failu vai derīgu YouTube saiti.';return}tracks.push({artist:$('artist').value.trim(),title:$('title').value.trim(),year:$('year').value,src:file?URL.createObjectURL(file):null,id});$('add').reset();$('err').textContent='';renderList()};
+function stop(){clearInterval(clock);clock=null;$('audio').pause();pauseYoutube();$('stop').disabled=true}
+function tick(){let left=Math.max(0,(deadline-Date.now())/1000);$('timer').textContent='0:'+String(Math.ceil(left)).padStart(2,'0');$('fill').style.width=(100*(15-left)/15)+'%';if(left<=0)stop()}
+function countdown(){clearInterval(clock);deadline=Date.now()+15000;$('stop').disabled=false;tick();clock=setInterval(tick,100)}
+$('stop').onclick=stop;
+$('play').onclick=async()=>{stop();let t=order[index],a=$('audio');if(!t.src)return;try{a.currentTime=60;await a.play();countdown()}catch{$('feedback').textContent='Failam jābūt atskaņojamam vismaz līdz 1:15.'}};
+$('audio').ontimeupdate=()=>{if(!$('audio').paused&&$('audio').currentTime>=75)stop()};$('audio').onended=stop;
+function screen(which){['setup','game','finish'].forEach(x=>$(x).hidden=x!==which)}
+</script><script src="game.js"></script></body></html>
