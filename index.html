@@ -14,6 +14,7 @@
 summary{cursor:pointer;color:#bca9ff;font-weight:700}
 #start{background:#d92335;color:#fff;font-size:clamp(20px,3vw,30px);font-weight:850;padding:15px 32px;margin:6px 0 22px;letter-spacing:.04em}
 #start:disabled{opacity:.55}
+#boardLink{margin:6px 0 22px 10px;background:#303651;color:#f5f4ff;font-size:clamp(16px,2.2vw,22px)}
 </style>
 </head>
 <body><main>
@@ -21,6 +22,7 @@ summary{cursor:pointer;color:#bca9ff;font-weight:700}
 <p class="muted">Programma izlozē minēšanas kategoriju un atskaņo 15 sekunžu fragmentu no 1:00. Katrs pieraksta savu atbildi.</p>
 <section id="setup" class="panel">
 <button id="start" type="button" disabled>SĀKT SPĒLI</button>
+<a id="boardLink" class="action" href="board.html" target="_blank" rel="noopener">Spēlētāju laukums</a>
 <details id="options"><summary>Papildu iestatījumi</summary>
 <h2 style="margin-top:18px">Dziesmu saraksts</h2><p class="muted">Meklē dziesmu informāciju katalogā vai pievieno savus audio failus un YouTube saites. Atbildes katrs salīdzina pats.</p>
 <details class="panel" style="margin:0 0 20px"><summary>Izveidot papildu YouTube sarakstu</summary>
@@ -41,6 +43,7 @@ summary{cursor:pointer;color:#bca9ff;font-weight:700}
 <div class="center"><div class="disc"></div><h2 id="timer">0:15</h2><div class="track"><div id="fill" class="fill"></div></div><div class="row" style="justify-content:center"><button id="play">Atskaņot fragmentu</button><button id="stop" class="secondary" disabled>Apturēt</button></div></div>
 <div class="panel category-panel"><div class="tag">MINI ŠO</div><h2 id="category"></h2><div id="answers" hidden></div></div>
 <audio id="audio" preload="metadata"></audio><p id="feedback" role="status"></p><div class="row"><button id="check" disabled>Skatīt atbildi</button><button id="next" hidden>Nākamā dziesma</button><button id="skip" class="secondary" hidden>Izlaist nepieejamo video</button><button id="display" class="secondary">Spēlētāju ekrāns</button><button id="back" class="secondary">Uz sarakstu</button></div>
+<p><a class="action secondary" href="board.html" target="_blank" rel="noopener">Spēlētāju laukums</a></p>
 <details id="playerDetails" hidden><summary>YouTube atskaņotājs vadītājam</summary><div id="external" hidden><div id="player"></div><p><a id="yt" class="action secondary" target="_blank" rel="noopener noreferrer">Atvērt YouTube</a></p></div></details></section>
 <section id="finish" class="panel center" hidden><h2>Spēle pabeigta</h2><p id="result"></p><button id="again">Spēlēt vēlreiz</button> <button id="edit" class="secondary">Rediģēt sarakstu</button></section>
 </main>

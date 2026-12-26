@@ -1,0 +1,96 @@
+<!doctype html>
+<html lang="lv">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Spēlētāju laukums</title>
+<style>
+*{box-sizing:border-box}
+body{margin:0;background:#101323;color:#f5f4ff;font:16px/1.4 system-ui,sans-serif}
+main{width:min(94vw,680px);margin:0 auto;padding:24px 0 40px}
+h1{font-size:clamp(28px,6vw,48px);line-height:1.1;margin:8px 0}
+.tag{color:#bca9ff;font-size:12px;letter-spacing:.15em;font-weight:800}
+.muted{color:#b4b8d3}
+#board{display:grid;grid-template-columns:repeat(5,minmax(0,1fr));gap:clamp(4px,1.3vw,12px);margin:20px 0}
+.cell{position:relative;display:grid;place-items:center;aspect-ratio:1;border:2px solid transparent;border-radius:clamp(8px,2vw,18px);color:#141323;cursor:pointer;padding:3px;font:inherit;font-weight:800;font-size:clamp(9px,2.5vw,19px);line-height:1.1;overflow:hidden;text-align:center;touch-action:manipulation}
+.cell:focus-visible{outline:3px solid white;outline-offset:2px}
+.cell.marked span{opacity:.42}
+.cell.marked:before,.cell.marked:after{content:"";position:absolute;left:15%;top:47%;width:70%;height:7%;min-height:3px;border-radius:9px;background:#141323;z-index:1;pointer-events:none}
+.cell.marked:before{transform:rotate(45deg)}
+.cell.marked:after{transform:rotate(-45deg)}
+#legend{display:grid;gap:7px;margin:16px 0}
+.legend-item{display:flex;align-items:center;gap:10px;color:#e5e6f4;font-size:14px}
+.swatch{width:18px;height:18px;border-radius:5px;flex:none}
+button.action,a.action{display:inline-block;border:0;border-radius:10px;padding:10px 15px;background:#303651;color:#f5f4ff;font:inherit;font-weight:700;text-decoration:none;cursor:pointer}
+.actions{display:flex;flex-wrap:wrap;gap:10px;margin-top:18px}
+</style>
+</head>
+<body>
+<main>
+<div class="tag">MŪZIKAS VIKTORĪNA</div>
+<h1>Spēlētāju laukums</h1>
+<p class="muted">Kad atbilde ir pareiza, uzspied uz attiecīgās krāsas šūnas. Otrs spiediens noņem krustiņu.</p>
+<div id="board" aria-label="Spēles laukums 5 reiz 5"></div>
+<div id="legend" aria-label="Kategoriju krāsas"></div>
+<div class="actions">
+<button id="newBoard" class="action" type="button">Jauns laukums</button>
+<a class="action" href="index.html">Uz spēles sākumu</a>
+</div>
+<p id="status" class="muted" role="status"></p>
+</main>
+<script>
+const categories=[
+  {short:'Izpildītājs',label:'Izpildītājs',color:'#b599ff'},
+  {short:'Nosaukums',label:'Dziesmas nosaukums',color:'#66d9ef'},
+  {short:'Gads',label:'Izdošanas gads',color:'#ffcb66'},
+  {short:'Gads ±3',label:'Izdošanas gads ±3 gadi',color:'#ff879f'},
+  {short:'Desmitgade',label:'Izdošanas desmitgade',color:'#76dfaa'}
+];
+const board=document.getElementById('board'),legend=document.getElementById('legend');
+const storageKey='music-quiz-player-board-v1';
+let cells=[];
+function createBoard(){
+  const order=categories.flatMap((_,i)=>Array(5).fill(i));
+  for(let i=order.length-1;i>0;i--){
+    const j=Math.floor(Math.random()*(i+1));[order[i],order[j]]=[order[j],order[i]];
+  }
+  cells=order.map(category=>({category,marked:false}));
+  save();render();
+}
+function save(){
+  try{sessionStorage.setItem(storageKey,JSON.stringify(cells))}catch{}
+}
+function valid(data){
+  return Array.isArray(data)&&data.length===25&&data.every(c=>c&&Number.isInteger(c.category)&&c.category>=0&&c.category<5&&typeof c.marked==='boolean')&&categories.every((_,i)=>data.filter(c=>c.category===i).length===5);
+}
+function render(){
+  board.replaceChildren();
+  cells.forEach((cell,i)=>{
+    const category=categories[cell.category],button=document.createElement('button');
+    button.type='button';button.className='cell'+(cell.marked?' marked':'');
+    button.style.background=category.color;
+    button.setAttribute('aria-pressed',String(cell.marked));
+    button.setAttribute('aria-label','Šūna '+(i+1)+', '+category.label);
+    const text=document.createElement('span');text.textContent=category.short;button.append(text);
+    button.onclick=()=>{
+      cell.marked=!cell.marked;button.classList.toggle('marked',cell.marked);
+      button.setAttribute('aria-pressed',String(cell.marked));save();
+    };
+    board.append(button);
+  });
+}
+categories.forEach(c=>{
+  const row=document.createElement('div');row.className='legend-item';
+  const swatch=document.createElement('span');swatch.className='swatch';swatch.style.background=c.color;
+  const label=document.createElement('span');label.textContent=c.label;
+  row.append(swatch,label);legend.append(row);
+});
+try{const saved=JSON.parse(sessionStorage.getItem(storageKey));if(valid(saved))cells=saved}catch{}
+if(cells.length)render();else createBoard();
+document.getElementById('newBoard').onclick=()=>{
+  if(cells.some(c=>c.marked)&&!confirm('Izveidot jaunu laukumu un dzēst atzīmes?'))return;
+  createBoard();document.getElementById('status').textContent='Izveidots jauns laukums.';
+};
+</script>
+</body>
+</html>
