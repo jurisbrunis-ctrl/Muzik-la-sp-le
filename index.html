@@ -12,6 +12,8 @@
 #answers p{font-size:clamp(22px,3.5vw,38px);line-height:1.15;text-transform:uppercase;overflow-wrap:anywhere;margin:10px 0}
 #playerDetails,#songDetails{margin-top:18px}
 summary{cursor:pointer;color:#bca9ff;font-weight:700}
+#options[hidden]{display:none!important}
+.editor-view #rules,.editor-view #start,.editor-view #boardLink,.editor-view #options>summary{display:none!important}
 #start{background:#d92335;color:#fff;font-size:clamp(20px,3vw,30px);font-weight:850;padding:15px 32px;margin:6px 0 22px;letter-spacing:.04em}
 #start:disabled{opacity:.55}
 #boardLink{margin:6px 0 22px 10px;background:#303651;color:#f5f4ff;font-size:clamp(16px,2.2vw,22px)}
@@ -55,7 +57,7 @@ summary{cursor:pointer;color:#bca9ff;font-weight:700}
 <p id="playlistStatus" class="muted" role="status"></p>
 <button id="start" type="button" disabled>SĀKT SPĒLI</button>
 <a id="boardLink" class="action" href="board.html" target="_blank" rel="noopener">Spēlētāju laukums</a>
-<details id="options"><summary>Papildu iestatījumi</summary>
+<details id="options" hidden><summary>Dziesmu rediģēšana</summary>
 <h2 style="margin-top:18px">Dziesmu saraksts</h2><p class="muted">Meklē dziesmu informāciju katalogā vai pievieno savus audio failus un YouTube saites. Atbildes katrs salīdzina pats.</p>
 <details class="panel" style="margin:0 0 20px"><summary>Izveidot papildu YouTube sarakstu</summary>
 <p class="muted">Programma meklē dziesmas katrā desmitgadē un atrod tām YouTube video. Nepieciešama YouTube Data API atslēga.</p>
@@ -69,7 +71,19 @@ summary{cursor:pointer;color:#bca9ff;font-weight:700}
 <form id="add"><div class="grid"><label>Izpildītājs<input id="artist" required></label><label>Dziesmas nosaukums<input id="title" required></label><label>Izdošanas gads<input id="year" type="number" min="1900" max="2100" required></label></div>
 <label>Audio fails<input id="file" type="file" accept="audio/*,video/*"></label><label>Vai YouTube saite<input id="url" type="url" placeholder="https://www.youtube.com/watch?v=..."></label>
 <button type="submit">Pievienot dziesmu</button><p id="err" class="error" role="alert"></p></form>
-<details id="songDetails"><summary>Rādīt dziesmu sarakstu</summary><div id="list"></div></details><div class="row"><button id="export" class="secondary" type="button">Saglabāt YouTube sarakstu</button></div>
+<details id="songDetails"><summary>Rediģēt dziesmu sarakstu</summary>
+<p class="muted">Izvēlies sarakstu lapas augšā. Izmaiņas saglabājas šajā pārlūkā.</p><div id="list"></div></details>
+<div class="row"><button id="export" class="secondary" type="button">Lejupielādēt saraksta failu</button><button id="restore" class="secondary" type="button">Atjaunot publicēto sarakstu</button></div>
+<p class="muted">Lai izmaiņas redzētu visi, lejupielādē saraksta failu un aizstāj atbilstošo failu GitHub. Saglabāšanā tiek iekļautas YouTube dziesmas. Lokālie audio faili ir pieejami tikai līdz lapas pārlādei.</p>
+<dialog id="songEditor" style="background:#1b2037;color:#f5f4ff;border:1px solid #454c6b;border-radius:16px;width:min(92vw,480px)">
+<form id="editSongForm"><h2>Rediģēt dziesmu</h2>
+<label>Izpildītājs<input id="editArtist" required></label>
+<label>Dziesmas nosaukums<input id="editTitle" required></label>
+<label>Izdošanas gads<input id="editYear" type="number" min="1900" max="2100" required></label>
+<label>YouTube saite<input id="editUrl" type="url"></label>
+<p id="editError" class="error" role="alert"></p>
+<div class="row"><button type="submit">Saglabāt</button><button id="cancelEdit" type="button" class="secondary">Atcelt</button></div>
+</form></dialog>
 </details></section>
 <section id="game" class="panel" hidden><div class="row" style="justify-content:space-between"><span class="tag" id="round"></span><span id="score" class="muted"></span></div>
 <div class="center"><div class="disc"></div><h2 id="timer">0:15</h2><div class="track"><div id="fill" class="fill"></div></div><div class="row" style="justify-content:center"><button id="play">Atskaņot fragmentu</button><button id="stop" class="secondary" disabled>Apturēt</button></div></div>
@@ -86,8 +100,20 @@ summary{cursor:pointer;color:#bca9ff;font-weight:700}
 const $=id=>document.getElementById(id), tracks=[];let order=[],index=0,points=0,selected={},clock=null,deadline=0,answered=false;
 const shuffle=a=>{a=[...a];for(let i=a.length-1;i>0;i--){let j=Math.floor(Math.random()*(i+1));[a[i],a[j]]=[a[j],a[i]]}return a};
 function youtubeId(s){try{let u=new URL(s),h=u.hostname.toLowerCase();if(h==='youtu.be')return /^[\w-]{11}$/.test(u.pathname.slice(1))?u.pathname.slice(1):null;if(['youtube.com','www.youtube.com','m.youtube.com','music.youtube.com'].includes(h)){let v=u.searchParams.get('v')||u.pathname.match(/^\/(?:shorts|embed)\/([\w-]{11})/)?.[1];return /^[\w-]{11}$/.test(v||'')?v:null}}catch{}return null}
-function renderList(){let box=$('list');box.replaceChildren();tracks.forEach((t,i)=>{let r=document.createElement('div');r.className='listitem';let s=document.createElement('span');s.textContent=`${i+1}. ${t.artist} — ${t.title} (${t.year})`;let b=document.createElement('button');b.className='secondary small';b.textContent='Dzēst';b.onclick=()=>{if(t.src)URL.revokeObjectURL(t.src);tracks.splice(i,1);renderList()};r.append(s,b);box.append(r)});$('start').disabled=!tracks.length}
-$('add').onsubmit=e=>{e.preventDefault();let file=$('file').files[0],url=$('url').value.trim(),id=youtubeId(url);if((!file&&!id)||(file&&url)|| (url&&!id)){ $('err').textContent='Pievieno vienu audio failu vai derīgu YouTube saiti.';return}tracks.push({artist:$('artist').value.trim(),title:$('title').value.trim(),year:$('year').value,src:file?URL.createObjectURL(file):null,id});$('add').reset();$('err').textContent='';renderList()};
+function renderList(){
+  const box=$('list');box.replaceChildren();
+  tracks.forEach((t,i)=>{
+    const row=document.createElement('div');row.className='listitem';
+    const name=document.createElement('span');name.textContent=`${i+1}. ${t.artist} — ${t.title} (${t.year})`;
+    const actions=document.createElement('div');actions.className='row';
+    const edit=document.createElement('button');edit.type='button';edit.className='secondary small';edit.textContent='Rediģēt';edit.onclick=()=>openSongEditor(i);
+    const remove=document.createElement('button');remove.type='button';remove.className='secondary small';remove.textContent='Dzēst';
+    remove.onclick=()=>{if(t.src)URL.revokeObjectURL(t.src);tracks.splice(i,1);renderList();savePlaylistDraft()};
+    actions.append(edit,remove);row.append(name,actions);box.append(row);
+  });
+  $('start').disabled=!tracks.length;
+}
+$('add').onsubmit=e=>{e.preventDefault();let file=$('file').files[0],url=$('url').value.trim(),id=youtubeId(url);if((!file&&!id)||(file&&url)|| (url&&!id)){ $('err').textContent='Pievieno vienu audio failu vai derīgu YouTube saiti.';return}tracks.push({artist:$('artist').value.trim(),title:$('title').value.trim(),year:$('year').value,src:file?URL.createObjectURL(file):null,id});$('add').reset();$('err').textContent='';renderList();savePlaylistDraft()};
 function stop(){clearInterval(clock);clock=null;$('audio').pause();pauseYoutube();$('stop').disabled=true}
 function tick(){let left=Math.max(0,(deadline-Date.now())/1000);$('timer').textContent='0:'+String(Math.ceil(left)).padStart(2,'0');$('fill').style.width=(100*(15-left)/15)+'%';window.updateDisplay?.();if(left<=0){stop();window.clipFinished?.()}}
 function countdown(){clearInterval(clock);deadline=Date.now()+15000;$('stop').disabled=false;tick();clock=setInterval(tick,100)}
@@ -95,4 +121,9 @@ $('stop').onclick=stop;
 $('play').onclick=async()=>{stop();let t=order[index],a=$('audio');if(!t.src)return;try{a.currentTime=60;await a.play();countdown()}catch{window.clipFailed?.('Failam jābūt atskaņojamam vismaz līdz 1:15.')}};
 $('audio').ontimeupdate=()=>{if(!$('audio').paused&&$('audio').currentTime>=75){stop();window.clipFinished?.()}};$('audio').onended=()=>{stop();window.clipFinished?.()};
 function screen(which){['setup','game','finish'].forEach(x=>$(x).hidden=x!==which)}
-</script><script src="game.js"></script></body></html>
+if(new URLSearchParams(location.search).get('view')==='editor'){
+  document.body.classList.add('editor-view');
+  $('options').hidden=false;$('options').open=true;
+  document.querySelector('h1').textContent='Dziesmu rediģēšana';
+}
+</script><script src="playlist-editor.js"></script><script src="game.js"></script></body></html>
