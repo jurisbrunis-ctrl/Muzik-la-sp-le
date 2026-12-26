@@ -17,17 +17,29 @@ if(displayChannel)displayChannel.onmessage=e=>{if(e.data?.type==='request')publi
 $('display').onclick=()=>window.open('display.html','music-quiz-display','width=1100,height=750');
 function begin(){
   if(!tracks.length)return;
+  $('soloFrame').contentWindow?.postMessage({type:'quiz-new-game'},location.origin);
   stop();order=shuffle(tracks);index=0;screen('game');showRound();
 }
+function updateSolo(){
+  $('soloBoardWrap').hidden=!$('soloEnabled').checked||!revealed;
+}
+$('soloEnabled').onchange=updateSolo;
+window.addEventListener('message',e=>{
+  if(e.origin===location.origin&&e.source===$('soloFrame').contentWindow&&e.data?.type==='quiz-board-height'){
+    const height=Number(e.data.height);
+    if(Number.isFinite(height)&&height>=100&&height<=1600)$('soloFrame').style.height=height+'px';
+  }
+});
 function showRound(){
   stop();revealed=false;
+  updateSolo();
   const t=order[index];mode=Math.floor(Math.random()*modes.length);
   $('round').textContent=`DZIESMA ${index+1} / ${order.length}`;
   $('score').textContent='';
   $('timer').textContent='0:15';$('fill').style.width='0%';
   $('feedback').textContent='';$('answers').replaceChildren();$('answers').hidden=true;
   $('next').hidden=true;$('skip').hidden=true;$('check').hidden=false;$('check').disabled=true;
-  $('check').textContent='Skatīt atbildi';$('play').hidden=false;$('external').hidden=!!t.src;
+  $('check').textContent='ATBILDE';$('play').hidden=false;$('external').hidden=!!t.src;
   $('playerDetails').hidden=!!t.src;$('playerDetails').open=false;
   $('category').textContent=modes[mode].question;$('category').style.color=modes[mode].color;
   resetYoutube();
@@ -43,7 +55,7 @@ window.clipFinished=()=>{
   if(revealed||$('game').hidden)return;
   $('timer').textContent='0:00';$('fill').style.width='100%';
   $('check').disabled=false;
-  $('feedback').textContent='Pierakstiet savu atbildi. Kad esat gatavi, spiediet “Skatīt atbildi”.';
+  $('feedback').textContent='Pierakstiet savu atbildi. Kad esat gatavi, spiediet “ATBILDE”.';
   displayState.phase='answer-wait';window.updateDisplay();
 };
 window.clipFailed=message=>{
@@ -54,6 +66,7 @@ $('skip').onclick=()=>{$('next').click()};
 $('check').onclick=()=>{
   if(revealed||$('check').disabled)return;
   stop();revealed=true;
+  updateSolo();
   const t=order[index],box=$('answers');
   box.replaceChildren();box.hidden=false;
   for(const i of [0,1,2,...(mode===3||mode===4?[mode]:[])]){

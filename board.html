@@ -18,6 +18,10 @@ h1{font-size:clamp(28px,6vw,48px);line-height:1.1;margin:8px 0}
 .cell.marked:before,.cell.marked:after{content:"";position:absolute;left:15%;top:47%;width:70%;height:7%;min-height:3px;border-radius:9px;background:#141323;z-index:1;pointer-events:none}
 .cell.marked:before{transform:rotate(45deg)}
 .cell.marked:after{transform:rotate(-45deg)}
+.cell.winning{border-color:white;box-shadow:0 0 0 2px #a991ff}
+.embedded main{width:min(96%,540px);padding:4px 0 12px}
+.embedded .standalone,.embedded #legend,.embedded .backLink{display:none}
+.embedded #board{margin:8px 0}
 #legend{display:grid;gap:7px;margin:16px 0}
 .legend-item{display:flex;align-items:center;gap:10px;color:#e5e6f4;font-size:14px}
 .swatch{width:18px;height:18px;border-radius:5px;flex:none}
@@ -27,14 +31,15 @@ button.action,a.action{display:inline-block;border:0;border-radius:10px;padding:
 </head>
 <body>
 <main>
-<div class="tag">MŪZIKAS VIKTORĪNA</div>
+<div class="standalone"><div class="tag">MŪZIKAS VIKTORĪNA</div>
 <h1>Spēlētāju laukums</h1>
-<p class="muted">Kad atbilde ir pareiza, uzspied uz attiecīgās krāsas šūnas. Otrs spiediens noņem krustiņu.</p>
+<p class="muted">Kad atbilde ir pareiza, uzspied uz attiecīgās krāsas šūnas. Otrs spiediens noņem krustiņu. Uzvari ar pilnu horizontālu, vertikālu vai diagonālu līniju.</p></div>
 <div id="board" aria-label="Spēles laukums 5 reiz 5"></div>
+<p id="bingo" role="status" hidden style="font-size:clamp(22px,5vw,36px);font-weight:900;color:#76dfaa;text-align:center;margin:8px 0">BINGO!</p>
 <div id="legend" aria-label="Kategoriju krāsas"></div>
 <div class="actions">
 <button id="newBoard" class="action" type="button">Jauns laukums</button>
-<a class="action" href="index.html">Uz spēles sākumu</a>
+<a class="action backLink" href="index.html">Uz spēles sākumu</a>
 </div>
 <p id="status" class="muted" role="status"></p>
 </main>
@@ -47,7 +52,9 @@ const categories=[
   {short:'Desmitgade',label:'Izdošanas desmitgade',color:'#76dfaa'}
 ];
 const board=document.getElementById('board'),legend=document.getElementById('legend');
-const storageKey='music-quiz-player-board-v1';
+const embedded=new URLSearchParams(location.search).has('solo');
+if(embedded)document.body.classList.add('embedded');
+const storageKey='music-quiz-player-board-v1'+(embedded?'-solo':'');
 let cells=[];
 function createBoard(){
   const order=categories.flatMap((_,i)=>Array(5).fill(i));
@@ -74,10 +81,24 @@ function render(){
     const text=document.createElement('span');text.textContent=category.short;button.append(text);
     button.onclick=()=>{
       cell.marked=!cell.marked;button.classList.toggle('marked',cell.marked);
-      button.setAttribute('aria-pressed',String(cell.marked));save();
+      button.setAttribute('aria-pressed',String(cell.marked));save();checkBingo();
     };
     board.append(button);
   });
+  checkBingo();
+}
+function checkBingo(){
+  const lines=[];
+  for(let n=0;n<5;n++){
+    lines.push(Array.from({length:5},(_,i)=>n*5+i));
+    lines.push(Array.from({length:5},(_,i)=>i*5+n));
+  }
+  lines.push([0,6,12,18,24],[4,8,12,16,20]);
+  const wins=lines.filter(line=>line.every(i=>cells[i]?.marked));
+  const highlighted=new Set(wins.flat());
+  Array.from(board.children).forEach((b,i)=>b.classList.toggle('winning',highlighted.has(i)));
+  document.getElementById('bingo').hidden=!wins.length;
+  document.getElementById('bingo').textContent=wins.length?'BINGO! Pilna līnija!':'';
 }
 categories.forEach(c=>{
   const row=document.createElement('div');row.className='legend-item';
@@ -91,6 +112,16 @@ document.getElementById('newBoard').onclick=()=>{
   if(cells.some(c=>c.marked)&&!confirm('Izveidot jaunu laukumu un dzēst atzīmes?'))return;
   createBoard();document.getElementById('status').textContent='Izveidots jauns laukums.';
 };
+if(embedded){
+  window.addEventListener('message',e=>{
+    if(e.origin===location.origin&&e.source===parent&&e.data?.type==='quiz-new-game'){
+      createBoard();document.getElementById('status').textContent='';
+    }
+  });
+  const sendHeight=()=>parent.postMessage({type:'quiz-board-height',height:Math.ceil(document.querySelector('main').getBoundingClientRect().height)},location.origin);
+  if(typeof ResizeObserver==='function')new ResizeObserver(sendHeight).observe(document.querySelector('main'));
+  window.addEventListener('load',sendHeight);
+}
 </script>
 </body>
 </html>
