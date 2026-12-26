@@ -28,6 +28,7 @@ function showRound(){
   $('feedback').textContent='';$('answers').replaceChildren();$('answers').hidden=true;
   $('next').hidden=true;$('skip').hidden=true;$('check').hidden=false;$('check').disabled=true;
   $('check').textContent='Skatīt atbildi';$('play').hidden=false;$('external').hidden=!!t.src;
+  $('playerDetails').hidden=!!t.src;$('playerDetails').open=false;
   $('category').textContent=modes[mode].question;$('category').style.color=modes[mode].color;
   resetYoutube();
   if(t.src){$('audio').src=t.src}else{
@@ -133,7 +134,7 @@ $('play').onclick=async()=>{
             if(e.data===YT.PlayerState.ENDED)window.clipFinished();
           }
         },
-        onAutoplayBlocked:()=>{$('feedback').textContent='Nospied “Atskaņot fragmentu”, lai sāktu atskaņošanu.'},
+        onAutoplayBlocked:()=>{$('feedback').textContent='Ja atskaņošana nesākas, atver YouTube atskaņotāju vadītājam un nospied tā atskaņošanas pogu.'},
         onError:()=>{stop();window.clipFailed('Šo video nevar atskaņot iegultajā atskaņotājā. Vari izlaist to.') }
       }
     });
