@@ -1,5 +1,23 @@
 # Atpazīsti dziesmu
 
+## Gatavais saraksts
+
+Failā `songs.json` jau ir 11 dziesmas no 1940. līdz 2020. gadiem ar YouTube saitēm. Šim sarakstam API atslēga nav vajadzīga.
+
+GitHub augšupielādē `index.html`, `game.js`, `display.html` un `songs.json`. Ja esošajā `songs.json` ir tavs saraksts, pirms aizstāšanas saglabā kopiju.
+
+Vadītāja logā fragmenta laikā redzams neliels YouTube video. Spēlētāju ekrānā video parādās kopā ar atbildi. Dažiem YouTube video iegultā atskaņošana var nebūt pieejama.
+
+## Spēles gaita
+
+1. Spēles vadītājs sagatavo dziesmu sarakstu un spiež “Sākt spēli”.
+2. Programma nejauši izvēlas dziesmu un vienu krāsaino minēšanas kategoriju.
+3. Atskaņo 15 sekundes no dziesmas 1:00. Spēlētāji pieraksta savu minējumu.
+4. Pēc fragmenta vadītājs spiež “Skatīt atbildi”. Ekrānā redzams izpildītājs, nosaukums un izdošanas gads.
+5. Katrs pats salīdzina atbildi un atzīmē rezultātu savā lapā.
+
+Ar pogu “Spēlētāju ekrāns” atver atsevišķu logu demonstrēšanai. Tajā video nosaukums ir paslēpts līdz atbildes atklāšanai. Vadītāja logā YouTube atskaņotājs var rādīt nosaukumu. Ja pārlūks bloķē automātisku atskaņošanu, spied “Atskaņot fragmentu”.
+
 ## Automātiska YouTube saraksta veidošana
 
 1. Atver https://console.cloud.google.com/ un izveido projektu.
@@ -28,11 +46,11 @@ Mūzikas minēšanas spēle, ko var publicēt ar GitHub Pages. Katras dziesmas f
 | Rozā | Izdošanas gads ±3 gadi |
 | Zaļa | Izdošanas desmitgade |
 
-Katrs izvēlas kategoriju, atklāj atbildi un pats atzīmē savu minējumu. Spēle punktus nevērtē.
+Programma izlozē kategoriju, un katrs pats atzīmē savu minējumu. Spēle punktus nevērtē.
 
 ## Publicēšana
 
-1. Augšupielādē `index.html`, `game.js` un `songs.json` GitHub repozitorijā.
+1. Augšupielādē `index.html`, `game.js`, `display.html` un `songs.json` GitHub repozitorijā. Saglabā savu esošo `songs.json`, ja tajā jau ir dziesmas.
 2. Repozitorija sadaļā Settings → Pages izvēlies Deploy from a branch, tad galveno zaru un mapi / (root).
 3. Atver GitHub norādīto Pages adresi.
 

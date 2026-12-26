@@ -5,61 +5,69 @@ const modes=[
   {label:'Izdošanas gads ±3 gadi',color:'#ff879f',answer:t=>`Pieņemamie gadi: ${Number(t.year)-3}–${Number(t.year)+3}`},
   {label:'Izdošanas desmitgade',color:'#76dfaa',answer:t=>`${Math.floor(Number(t.year)/10)*10}. gadi`}
 ];
-let mode=null,revealed=false;
+let mode=0,revealed=false,displayState={phase:'waiting'};
+const displayChannel=typeof BroadcastChannel==='function'?new BroadcastChannel('music-quiz-display'):null;
+function publishDisplay(){displayChannel?.postMessage({type:'state',state:displayState})}
+window.updateDisplay=()=>{
+  if(displayState.phase==='waiting')return;
+  displayState.timer=$('timer').textContent;
+  publishDisplay();
+};
+if(displayChannel)displayChannel.onmessage=e=>{if(e.data?.type==='request')publishDisplay()};
+$('display').onclick=()=>window.open('display.html','music-quiz-display','width=1100,height=750');
 function begin(){
+  if(!tracks.length)return;
   stop();order=shuffle(tracks);index=0;screen('game');showRound();
 }
 function showRound(){
-  stop();mode=null;revealed=false;
-  const t=order[index];
+  stop();revealed=false;
+  const t=order[index];mode=Math.floor(Math.random()*modes.length);
   $('round').textContent=`DZIESMA ${index+1} / ${order.length}`;
   $('score').textContent='';
   $('timer').textContent='0:15';$('fill').style.width='0%';
-  $('feedback').textContent='';$('answers').replaceChildren();
-  $('next').hidden=true;$('check').hidden=false;$('check').disabled=false;
-  $('check').textContent='Atklāt atbildi';$('play').hidden=false;$('external').hidden=!!t.src;
+  $('feedback').textContent='';$('answers').replaceChildren();$('answers').hidden=true;
+  $('next').hidden=true;$('check').hidden=false;$('check').disabled=true;
+  $('check').textContent='Skatīt atbildi';$('play').hidden=false;$('external').hidden=!!t.src;
+  $('category').textContent=modes[mode].label;$('category').style.color=modes[mode].color;
   resetYoutube();
   if(t.src){$('audio').src=t.src}else{
     $('audio').removeAttribute('src');
     $('yt').href=`https://www.youtube.com/watch?v=${t.id}&t=60s`;
   }
-  const box=$('modes');box.replaceChildren();
-  modes.forEach((m,i)=>{
-    const b=document.createElement('button');b.type='button';
-    b.textContent=m.label;b.style.background=m.color;b.style.color='#151323';
-    b.style.border='3px solid transparent';
-    b.onclick=()=>{
-      if(revealed)return;
-      mode=i;
-      Array.from(box.children).forEach((el,j)=>{
-        el.style.borderColor=j===i?'white':'transparent';
-        el.setAttribute('aria-pressed',String(j===i));
-      });
-      $('check').disabled=false;
-    };
-    b.setAttribute('aria-pressed','false');box.append(b);
-  });
+  displayState={phase:'listen',round:index+1,total:order.length,category:modes[mode].label,color:modes[mode].color,timer:'0:15'};
+  publishDisplay();
+  $('play').click();
 }
+window.clipFinished=()=>{
+  if(revealed||$('game').hidden)return;
+  $('timer').textContent='0:00';$('fill').style.width='100%';
+  $('check').disabled=false;
+  $('feedback').textContent='Pierakstiet savu atbildi. Kad esat gatavi, spiediet “Skatīt atbildi”.';
+  displayState.phase='answer-wait';window.updateDisplay();
+};
 $('check').onclick=()=>{
-  if(revealed)return;
+  if(revealed||$('check').disabled)return;
   stop();revealed=true;
   const t=order[index],box=$('answers');
-  box.replaceChildren();
-  for(const i of mode===3||mode===4?[0,1,2,mode]:[0,1,2]){
+  box.replaceChildren();box.hidden=false;
+  for(const i of [0,1,2,...(mode===3||mode===4?[mode]:[])]){
     const p=document.createElement('p');p.style.color=modes[i].color;
-    p.style.fontWeight='700';p.textContent=modes[i].label+' — '+modes[i].answer(t);
-    box.append(p);
+    p.style.fontWeight='700';p.textContent=modes[i].label+' — '+modes[i].answer(t);box.append(p);
   }
-  $('feedback').textContent='Salīdzini savas atbildes. Izmanto izvēlētās kategorijas krāsu.';
+  $('feedback').textContent='Salīdziniet un novērtējiet savas atbildes paši.';
   $('check').hidden=true;$('next').hidden=false;
   $('next').textContent=index===order.length-1?'Pabeigt spēli':'Nākamā dziesma';
+  displayState={...displayState,phase:'reveal',artist:t.artist,title:t.title,year:t.year,videoId:t.id||null,
+    extra:mode===3||mode===4?modes[mode].label+' — '+modes[mode].answer(t):''};
+  publishDisplay();
 };
 $('next').onclick=()=>{
   index++;
-  if(index>=order.length){stop();screen('finish');$('result').textContent=`Noklausītas ${order.length} dziesmas.`;}
+  if(index>=order.length){stop();screen('finish');$('result').textContent=`Noklausītas ${order.length} dziesmas.`;
+    displayState={phase:'finished'};publishDisplay();}
   else showRound();
 };
-$('back').onclick=$('edit').onclick=()=>{stop();screen('setup')};
+$('back').onclick=$('edit').onclick=()=>{stop();screen('setup');displayState={phase:'waiting'};publishDisplay()};
 $('start').onclick=$('again').onclick=begin;
 
 let youtubePlayer=null, youtubeReady=null, youtubeTrack=null, youtubeActive=false;
@@ -99,7 +107,7 @@ $('play').onclick=async()=>{
     }
     resetYoutube();youtubeActive=true;youtubeTrack=t;
     youtubePlayer=new YT.Player('player',{
-      width:'100%',height:'260',videoId:t.id,
+      width:'360',height:'210',videoId:t.id,
       playerVars:{start:60,end:75,playsinline:1,rel:0},
       events:{
         onReady:e=>{if(youtubeActive)e.target.playVideo()},
@@ -112,12 +120,15 @@ $('play').onclick=async()=>{
               const elapsed=Math.max(0,youtubePlayer.getCurrentTime()-60);
               $('timer').textContent='0:'+String(Math.ceil(Math.max(0,15-elapsed))).padStart(2,'0');
               $('fill').style.width=Math.min(100,elapsed/15*100)+'%';
-              if(elapsed>=15)stop();
+              window.updateDisplay();
+              if(elapsed>=15){stop();window.clipFinished()}
             },100);
           }else if(e.data===YT.PlayerState.PAUSED||e.data===YT.PlayerState.ENDED){
             clearInterval(clock);clock=null;$('stop').disabled=true;
+            if(e.data===YT.PlayerState.ENDED)window.clipFinished();
           }
         },
+        onAutoplayBlocked:()=>{$('feedback').textContent='Nospied “Atskaņot fragmentu”, lai sāktu atskaņošanu.'},
         onError:()=>{stop();$('feedback').textContent='Šo video nevar atskaņot iegultajā atskaņotājā.'}
       }
     });
