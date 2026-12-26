@@ -2,7 +2,7 @@
 
 ## Gatavais saraksts
 
-Failā `songs.json` jau ir 11 dziesmas no 1940. līdz 2020. gadiem ar YouTube saitēm. Šim sarakstam API atslēga nav vajadzīga.
+Failā `songs.json` ir 200 dziesmas no 1942. līdz 2026. gadam ar YouTube saitēm. Šim sarakstam API atslēga nav vajadzīga. Katrā spēlē secība tiek sajaukta, un dziesmas neatkārtojas.
 
 GitHub augšupielādē `index.html`, `game.js`, `display.html` un `songs.json`. Ja esošajā `songs.json` ir tavs saraksts, pirms aizstāšanas saglabā kopiju.
 

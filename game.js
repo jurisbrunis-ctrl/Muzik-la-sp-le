@@ -1,9 +1,9 @@
 const modes=[
-  {label:'Izpildītājs',color:'#b599ff',answer:t=>t.artist},
-  {label:'Dziesmas nosaukums',color:'#66d9ef',answer:t=>t.title},
-  {label:'Izdošanas gads',color:'#ffcb66',answer:t=>t.year},
-  {label:'Izdošanas gads ±3 gadi',color:'#ff879f',answer:t=>`Pieņemamie gadi: ${Number(t.year)-3}–${Number(t.year)+3}`},
-  {label:'Izdošanas desmitgade',color:'#76dfaa',answer:t=>`${Math.floor(Number(t.year)/10)*10}. gadi`}
+  {label:'Izpildītājs',question:'Kas ir izpildītājs?',color:'#b599ff',answer:t=>t.artist},
+  {label:'Dziesmas nosaukums',question:'Kā sauc dziesmu?',color:'#66d9ef',answer:t=>t.title},
+  {label:'Izdošanas gads',question:'Kurā gadā izdota dziesma?',color:'#ffcb66',answer:t=>t.year},
+  {label:'Izdošanas gads ±3 gadi',question:'Kurā gadā izdota dziesma? ±3 gadi',color:'#ff879f',answer:t=>`Pieņemamie gadi: ${Number(t.year)-3}–${Number(t.year)+3}`},
+  {label:'Izdošanas desmitgade',question:'Kurā desmitgadē izdota dziesma?',color:'#76dfaa',answer:t=>`${Math.floor(Number(t.year)/10)*10}. gadi`}
 ];
 let mode=0,revealed=false,displayState={phase:'waiting'};
 const displayChannel=typeof BroadcastChannel==='function'?new BroadcastChannel('music-quiz-display'):null;
@@ -26,15 +26,15 @@ function showRound(){
   $('score').textContent='';
   $('timer').textContent='0:15';$('fill').style.width='0%';
   $('feedback').textContent='';$('answers').replaceChildren();$('answers').hidden=true;
-  $('next').hidden=true;$('check').hidden=false;$('check').disabled=true;
+  $('next').hidden=true;$('skip').hidden=true;$('check').hidden=false;$('check').disabled=true;
   $('check').textContent='Skatīt atbildi';$('play').hidden=false;$('external').hidden=!!t.src;
-  $('category').textContent=modes[mode].label;$('category').style.color=modes[mode].color;
+  $('category').textContent=modes[mode].question;$('category').style.color=modes[mode].color;
   resetYoutube();
   if(t.src){$('audio').src=t.src}else{
     $('audio').removeAttribute('src');
     $('yt').href=`https://www.youtube.com/watch?v=${t.id}&t=60s`;
   }
-  displayState={phase:'listen',round:index+1,total:order.length,category:modes[mode].label,color:modes[mode].color,timer:'0:15'};
+  displayState={phase:'listen',round:index+1,total:order.length,category:modes[mode].question,color:modes[mode].color,timer:'0:15'};
   publishDisplay();
   $('play').click();
 }
@@ -45,6 +45,11 @@ window.clipFinished=()=>{
   $('feedback').textContent='Pierakstiet savu atbildi. Kad esat gatavi, spiediet “Skatīt atbildi”.';
   displayState.phase='answer-wait';window.updateDisplay();
 };
+window.clipFailed=message=>{
+  $('feedback').textContent=message;
+  $('skip').hidden=false;
+};
+$('skip').onclick=()=>{$('next').click()};
 $('check').onclick=()=>{
   if(revealed||$('check').disabled)return;
   stop();revealed=true;
@@ -129,10 +134,10 @@ $('play').onclick=async()=>{
           }
         },
         onAutoplayBlocked:()=>{$('feedback').textContent='Nospied “Atskaņot fragmentu”, lai sāktu atskaņošanu.'},
-        onError:()=>{stop();$('feedback').textContent='Šo video nevar atskaņot iegultajā atskaņotājā.'}
+        onError:()=>{stop();window.clipFailed('Šo video nevar atskaņot iegultajā atskaņotājā. Vari izlaist to.') }
       }
     });
-  }catch{$('feedback').textContent='Neizdevās ielādēt YouTube atskaņotāju.'}
+  }catch{window.clipFailed('Neizdevās ielādēt YouTube atskaņotāju.')}
 };
 
 function addYoutubeTracks(data){

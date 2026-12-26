@@ -1,13 +1,1391 @@
 [
-  {"artist":"Bing Crosby","title":"White Christmas","year":1942,"url":"https://www.youtube.com/watch?v=yFcx1xKMnt4"},
-  {"artist":"Elvis Presley","title":"Jailhouse Rock","year":1957,"url":"https://www.youtube.com/watch?v=PpsUOOfb-vE"},
-  {"artist":"The Beatles","title":"Hey Jude","year":1968,"url":"https://www.youtube.com/watch?v=A_MjCqQoLLA"},
-  {"artist":"ABBA","title":"Dancing Queen","year":1976,"url":"https://www.youtube.com/watch?v=xFrGuyw1V8s"},
-  {"artist":"Michael Jackson","title":"Billie Jean","year":1983,"url":"https://www.youtube.com/watch?v=Zi_XLOBDo_Y"},
-  {"artist":"Whitney Houston","title":"I Will Always Love You","year":1992,"url":"https://www.youtube.com/watch?v=3JWTaaS7LdU"},
-  {"artist":"Britney Spears","title":"...Baby One More Time","year":1998,"url":"https://www.youtube.com/watch?v=C-u5WLJ9Yk4"},
-  {"artist":"Beyoncé","title":"Crazy in Love","year":2003,"url":"https://www.youtube.com/watch?v=ViwtNLUqkMY"},
-  {"artist":"Lady Gaga","title":"Bad Romance","year":2009,"url":"https://www.youtube.com/watch?v=qrO4YZeyl0I"},
-  {"artist":"Adele","title":"Hello","year":2015,"url":"https://www.youtube.com/watch?v=YQHsXMglC9A"},
-  {"artist":"Miley Cyrus","title":"Flowers","year":2023,"url":"https://www.youtube.com/watch?v=7V3jqsIe8c0"}
+  {
+    "artist": "Bing Crosby",
+    "title": "White Christmas",
+    "year": 1942,
+    "url": "https://www.youtube.com/watch?v=yFcx1xKMnt4"
+  },
+  {
+    "artist": "Elvis Presley",
+    "title": "Jailhouse Rock",
+    "year": 1957,
+    "url": "https://www.youtube.com/watch?v=PpsUOOfb-vE"
+  },
+  {
+    "artist": "The Beatles",
+    "title": "Hey Jude",
+    "year": 1968,
+    "url": "https://www.youtube.com/watch?v=A_MjCqQoLLA"
+  },
+  {
+    "artist": "ABBA",
+    "title": "Dancing Queen",
+    "year": 1976,
+    "url": "https://www.youtube.com/watch?v=xFrGuyw1V8s"
+  },
+  {
+    "artist": "Michael Jackson",
+    "title": "Billie Jean",
+    "year": 1983,
+    "url": "https://www.youtube.com/watch?v=Zi_XLOBDo_Y"
+  },
+  {
+    "artist": "Whitney Houston",
+    "title": "I Will Always Love You",
+    "year": 1992,
+    "url": "https://www.youtube.com/watch?v=3JWTaaS7LdU"
+  },
+  {
+    "artist": "Britney Spears",
+    "title": "...Baby One More Time",
+    "year": 1998,
+    "url": "https://www.youtube.com/watch?v=C-u5WLJ9Yk4"
+  },
+  {
+    "artist": "Beyoncé",
+    "title": "Crazy in Love",
+    "year": 2003,
+    "url": "https://www.youtube.com/watch?v=ViwtNLUqkMY"
+  },
+  {
+    "artist": "Lady Gaga",
+    "title": "Bad Romance",
+    "year": 2009,
+    "url": "https://www.youtube.com/watch?v=qrO4YZeyl0I"
+  },
+  {
+    "artist": "Adele",
+    "title": "Hello",
+    "year": 2015,
+    "url": "https://www.youtube.com/watch?v=YQHsXMglC9A"
+  },
+  {
+    "artist": "Miley Cyrus",
+    "title": "Flowers",
+    "year": 2023,
+    "url": "https://www.youtube.com/watch?v=7V3jqsIe8c0"
+  },
+  {
+    "artist": "Elvis Presley",
+    "title": "All Shook Up",
+    "year": 1957,
+    "url": "https://www.youtube.com/watch?v=23zLefwiii4",
+    "source": "http://www.wikidata.org/entity/Q2275409"
+  },
+  {
+    "artist": "David Bowie",
+    "title": "Space Oddity",
+    "year": 1969,
+    "url": "https://www.youtube.com/watch?v=cYMCLz5PQVw",
+    "source": "http://www.wikidata.org/entity/Q581952"
+  },
+  {
+    "artist": "Queen",
+    "title": "Somebody to Love",
+    "year": 1976,
+    "url": "https://www.youtube.com/watch?v=kijpcUv-b8M",
+    "source": "http://www.wikidata.org/entity/Q744564"
+  },
+  {
+    "artist": "Michael Jackson",
+    "title": "Beat It",
+    "year": 1983,
+    "url": "https://www.youtube.com/watch?v=oRdxUFDoQe0",
+    "source": "http://www.wikidata.org/entity/Q210218"
+  },
+  {
+    "artist": "Queen",
+    "title": "The Show Must Go On",
+    "year": 1991,
+    "url": "https://www.youtube.com/watch?v=t99KH0TR-J4",
+    "source": "http://www.wikidata.org/entity/Q517591"
+  },
+  {
+    "artist": "Colby O'Donis",
+    "title": "Just Dance",
+    "year": 2008,
+    "url": "https://www.youtube.com/watch?v=2Abk1jAONjw",
+    "source": "http://www.wikidata.org/entity/Q189007"
+  },
+  {
+    "artist": "Britney Spears",
+    "title": "I Wanna Go",
+    "year": 2011,
+    "url": "https://www.youtube.com/watch?v=T-sxSd1uwoU",
+    "source": "http://www.wikidata.org/entity/Q179715"
+  },
+  {
+    "artist": "Dara",
+    "title": "Bangaranga",
+    "year": 2026,
+    "url": "https://www.youtube.com/watch?v=b3tLOikocQQ",
+    "source": "http://www.wikidata.org/entity/Q138666487"
+  },
+  {
+    "artist": "Walter Andreas Schwarz",
+    "title": "Im Wartesaal zum großen Glück",
+    "year": 1956,
+    "url": "https://www.youtube.com/watch?v=ZUXVPPfVpos",
+    "source": "http://www.wikidata.org/entity/Q82525"
+  },
+  {
+    "artist": "The Beach Boys",
+    "title": "Good Vibrations",
+    "year": 1966,
+    "url": "https://www.youtube.com/watch?v=apBWI6xrbLY",
+    "source": "http://www.wikidata.org/entity/Q842176"
+  },
+  {
+    "artist": "Queen",
+    "title": "Killer Queen",
+    "year": 1973,
+    "url": "https://www.youtube.com/watch?v=2ZBtPf7FOoM",
+    "source": "http://www.wikidata.org/entity/Q829960"
+  },
+  {
+    "artist": "Queen",
+    "title": "Another One Bites the Dust",
+    "year": 1980,
+    "url": "https://www.youtube.com/watch?v=rY0WxgSXdEE",
+    "source": "http://www.wikidata.org/entity/Q568065"
+  },
+  {
+    "artist": "Michael Jackson",
+    "title": "Earth Song",
+    "year": 1995,
+    "url": "https://www.youtube.com/watch?v=XAi3VTSdTxU",
+    "source": "http://www.wikidata.org/entity/Q164599"
+  },
+  {
+    "artist": "Linkin Park",
+    "title": "In the End",
+    "year": 2001,
+    "url": "https://www.youtube.com/watch?v=eVTXPUF4Oz4",
+    "source": "http://www.wikidata.org/entity/Q20003"
+  },
+  {
+    "artist": "Britney Spears & Kesha",
+    "title": "Till the World Ends",
+    "year": 2011,
+    "url": "https://www.youtube.com/watch?v=kAVlvCiySms",
+    "source": "http://www.wikidata.org/entity/Q184920"
+  },
+  {
+    "artist": "JJ",
+    "title": "Wasted Love",
+    "year": 2025,
+    "url": "https://www.youtube.com/watch?v=-ieSTNpxvio",
+    "source": "http://www.wikidata.org/entity/Q132508421"
+  },
+  {
+    "artist": "Michèle Arnaud",
+    "title": "Ne crois pas",
+    "year": 1956,
+    "url": "https://www.youtube.com/watch?v=S62mHHz2ajc",
+    "source": "http://www.wikidata.org/entity/Q3247549"
+  },
+  {
+    "artist": "Jacqueline Boyer",
+    "title": "Tom Pillibi",
+    "year": 1960,
+    "url": "https://www.youtube.com/watch?v=7AozapCttk8",
+    "source": "http://www.wikidata.org/entity/Q1083159"
+  },
+  {
+    "artist": "Queen",
+    "title": "You're My Best Friend",
+    "year": 1976,
+    "url": "https://www.youtube.com/watch?v=c2JSUXaY-tw",
+    "source": "http://www.wikidata.org/entity/Q839848"
+  },
+  {
+    "artist": "Queen",
+    "title": "I Want It All",
+    "year": 1989,
+    "url": "https://www.youtube.com/watch?v=hFDcoX7s6rE",
+    "source": "http://www.wikidata.org/entity/Q544294"
+  },
+  {
+    "artist": "Michael Jackson",
+    "title": "They Don't Care About Us",
+    "year": 1996,
+    "url": "https://www.youtube.com/watch?v=QNJL6nfu__Q",
+    "source": "http://www.wikidata.org/entity/Q159348"
+  },
+  {
+    "artist": "Kylie Minogue",
+    "title": "Can't Get You Out of My Head",
+    "year": 2001,
+    "url": "https://www.youtube.com/watch?v=YPwtJ89jes4",
+    "source": "http://www.wikidata.org/entity/Q155029"
+  },
+  {
+    "artist": "Britney Spears",
+    "title": "Hold It Against Me",
+    "year": 2011,
+    "url": "https://www.youtube.com/watch?v=-Edv8Onsrgg",
+    "source": "http://www.wikidata.org/entity/Q115800"
+  },
+  {
+    "artist": "BTS",
+    "title": "Dynamite",
+    "year": 2020,
+    "url": "https://www.youtube.com/watch?v=0rUO0pxJKdw",
+    "source": "http://www.wikidata.org/entity/Q98073193"
+  },
+  {
+    "artist": "Mathé Altéry",
+    "title": "Le temps perdu",
+    "year": 1956,
+    "url": "https://www.youtube.com/watch?v=x1e8gPquGVY",
+    "source": "http://www.wikidata.org/entity/Q3289732"
+  },
+  {
+    "artist": "Otis Redding",
+    "title": "(Sittin' On) The Dock of the Bay",
+    "year": 1968,
+    "url": "https://www.youtube.com/watch?v=rTVjnBo96Ug",
+    "source": "http://www.wikidata.org/entity/Q2016260"
+  },
+  {
+    "artist": "Michael Jackson",
+    "title": "Ben",
+    "year": 1972,
+    "url": "https://www.youtube.com/watch?v=SmCk1YjmLaM",
+    "source": "http://www.wikidata.org/entity/Q49522"
+  },
+  {
+    "artist": "Paul McCartney & Michael Jackson",
+    "title": "Say Say Say",
+    "year": 1983,
+    "url": "https://www.youtube.com/watch?v=aLEhh_XpJ-0",
+    "source": "http://www.wikidata.org/entity/Q725537"
+  },
+  {
+    "artist": "Michael Jackson",
+    "title": "You Are Not Alone",
+    "year": 1995,
+    "url": "https://www.youtube.com/watch?v=pAyKJAtDNCw",
+    "source": "http://www.wikidata.org/entity/Q300973"
+  },
+  {
+    "artist": "Madonna",
+    "title": "4 Minutes",
+    "year": 2008,
+    "url": "https://www.youtube.com/watch?v=aAQZPBwz2CI",
+    "source": "http://www.wikidata.org/entity/Q685457"
+  },
+  {
+    "artist": "Shakira & Freshlyground",
+    "title": "Waka Waka (This Time for Africa)",
+    "year": 2010,
+    "url": "https://www.youtube.com/watch?v=pRpeEdMmmQ0",
+    "source": "http://www.wikidata.org/entity/Q155894"
+  },
+  {
+    "artist": "Kalush Orchestra",
+    "title": "Stefania",
+    "year": 2022,
+    "url": "https://www.youtube.com/watch?v=5nRQWc4YKGU",
+    "source": "http://www.wikidata.org/entity/Q110984212"
+  },
+  {
+    "artist": "Nat King Cole",
+    "title": "Mona Lisa",
+    "year": 1950,
+    "url": "https://www.youtube.com/watch?v=NIDX18Xl16s",
+    "source": "http://www.wikidata.org/entity/Q1164190"
+  },
+  {
+    "artist": "Ofra Haza & Naomi Shemer & Nizza Thobi & Shuli Natan",
+    "title": "Jerusalem of Gold",
+    "year": 1967,
+    "url": "https://www.youtube.com/watch?v=mjmMllp8hJg",
+    "source": "http://www.wikidata.org/entity/Q634180"
+  },
+  {
+    "artist": "The Doors",
+    "title": "Riders on the Storm",
+    "year": 1971,
+    "url": "https://www.youtube.com/watch?v=lJZTgynPGT8",
+    "source": "http://www.wikidata.org/entity/Q510066"
+  },
+  {
+    "artist": "Queen",
+    "title": "Who Wants to Live Forever",
+    "year": 1986,
+    "url": "https://www.youtube.com/watch?v=_Jtpf8N5IDE",
+    "source": "http://www.wikidata.org/entity/Q222586"
+  },
+  {
+    "artist": "Metallica",
+    "title": "Nothing Else Matters",
+    "year": 1992,
+    "url": "https://www.youtube.com/watch?v=tAGnKpE4NCI",
+    "source": "http://www.wikidata.org/entity/Q66057506"
+  },
+  {
+    "artist": "Katy Perry",
+    "title": "I Kissed a Girl",
+    "year": 2008,
+    "url": "https://www.youtube.com/watch?v=tAp9BKosZXs",
+    "source": "http://www.wikidata.org/entity/Q155512"
+  },
+  {
+    "artist": "Ed Sheeran",
+    "title": "Shape of You",
+    "year": 2017,
+    "url": "https://www.youtube.com/watch?v=JGwWNGJdvx8",
+    "source": "http://www.wikidata.org/entity/Q28132505"
+  },
+  {
+    "artist": "Tommy Cash",
+    "title": "Espresso Macchiato",
+    "year": 2024,
+    "url": "https://www.youtube.com/watch?v=9b9Z5HSCXOI",
+    "source": "http://www.wikidata.org/entity/Q132308704"
+  },
+  {
+    "artist": "Ann Cole",
+    "title": "Got My Mojo Working",
+    "year": 1957,
+    "url": "https://www.youtube.com/watch?v=8hEYwk0bypY",
+    "source": "http://www.wikidata.org/entity/Q5587671"
+  },
+  {
+    "artist": "Otis Redding",
+    "title": "Respect",
+    "year": 1965,
+    "url": "https://www.youtube.com/watch?v=6FOUqQt3Kg0",
+    "source": "http://www.wikidata.org/entity/Q2030651"
+  },
+  {
+    "artist": "Pink Floyd & Roy Harper",
+    "title": "Have a Cigar",
+    "year": 1973,
+    "url": "https://www.youtube.com/watch?v=tbdpv7G_PPg",
+    "source": "http://www.wikidata.org/entity/Q838317"
+  },
+  {
+    "artist": "Metallica",
+    "title": "One",
+    "year": 1989,
+    "url": "https://www.youtube.com/watch?v=WM8bTdBs-cw",
+    "source": "http://www.wikidata.org/entity/Q938656"
+  },
+  {
+    "artist": "Queen",
+    "title": "Innuendo",
+    "year": 1991,
+    "url": "https://www.youtube.com/watch?v=g2N0TkfrQhY",
+    "source": "http://www.wikidata.org/entity/Q611381"
+  },
+  {
+    "artist": "Katy Perry",
+    "title": "Hot n Cold",
+    "year": 2008,
+    "url": "https://www.youtube.com/watch?v=kTHNpusq654",
+    "source": "http://www.wikidata.org/entity/Q844214"
+  },
+  {
+    "artist": "Taylor Swift",
+    "title": "Blank Space",
+    "year": 2014,
+    "url": "https://www.youtube.com/watch?v=e-ORhEE9VVg",
+    "source": "http://www.wikidata.org/entity/Q18441355"
+  },
+  {
+    "artist": "Olivia Rodrigo",
+    "title": "Drivers License",
+    "year": 2021,
+    "url": "https://www.youtube.com/watch?v=ZmDBbnmKpqQ",
+    "source": "http://www.wikidata.org/entity/Q104774451"
+  },
+  {
+    "artist": "The Isley Brothers & The Trammps",
+    "title": "Shout",
+    "year": 1959,
+    "url": "https://www.youtube.com/watch?v=YnOjpNHf54U",
+    "source": "http://www.wikidata.org/entity/Q3959743"
+  },
+  {
+    "artist": "The Kinks",
+    "title": "You Really Got Me",
+    "year": 1964,
+    "url": "https://www.youtube.com/watch?v=fTTsY-oz6Go",
+    "source": "http://www.wikidata.org/entity/Q572709"
+  },
+  {
+    "artist": "Queen",
+    "title": "Liar",
+    "year": 1973,
+    "url": "https://www.youtube.com/watch?v=oU7rqB9E_0M",
+    "source": "http://www.wikidata.org/entity/Q1049271"
+  },
+  {
+    "artist": "Madonna & Susan Boyle",
+    "title": "Like a Prayer",
+    "year": 1989,
+    "url": "https://www.youtube.com/watch?v=79fzeNUqQbQ",
+    "source": "http://www.wikidata.org/entity/Q1420677"
+  },
+  {
+    "artist": "Metallica",
+    "title": "Enter Sandman",
+    "year": 1991,
+    "url": "https://www.youtube.com/watch?v=CD-E-LDc384",
+    "source": "http://www.wikidata.org/entity/Q672508"
+  },
+  {
+    "artist": "Michael Jackson",
+    "title": "You Rock My World",
+    "year": 2001,
+    "url": "https://www.youtube.com/watch?v=1-7ABIM2qjU",
+    "source": "http://www.wikidata.org/entity/Q300976"
+  },
+  {
+    "artist": "Bradley Cooper",
+    "title": "Shallow",
+    "year": 2018,
+    "url": "https://www.youtube.com/watch?v=bo_efYhYU2A",
+    "source": "http://www.wikidata.org/entity/Q56770393"
+  },
+  {
+    "artist": "Shakira & Burna Boy",
+    "title": "Dai Dai",
+    "year": 2026,
+    "url": "https://www.youtube.com/watch?v=X9CsK_nuqdE",
+    "source": "http://www.wikidata.org/entity/Q139736014"
+  },
+  {
+    "artist": "Elvis Presley",
+    "title": "A Big Hunk o' Love",
+    "year": 1959,
+    "url": "https://www.youtube.com/watch?v=VqyVe8tfLm0",
+    "source": "http://www.wikidata.org/entity/Q4655458"
+  },
+  {
+    "artist": "The Doors",
+    "title": "Love Me Two Times",
+    "year": 1967,
+    "url": "https://www.youtube.com/watch?v=MsP6EKAzEjI",
+    "source": "http://www.wikidata.org/entity/Q2079953"
+  },
+  {
+    "artist": "The Jackson Five",
+    "title": "I'll Be There",
+    "year": 1970,
+    "url": "https://www.youtube.com/watch?v=UIt3dx4an9c",
+    "source": "http://www.wikidata.org/entity/Q1073719"
+  },
+  {
+    "artist": "Freddie Mercury",
+    "title": "Barcelona",
+    "year": 1987,
+    "url": "https://www.youtube.com/watch?v=q0wdxj8-mAU",
+    "source": "http://www.wikidata.org/entity/Q807917"
+  },
+  {
+    "artist": "Coolio & L.V.",
+    "title": "Gangsta's Paradise",
+    "year": 1995,
+    "url": "https://www.youtube.com/watch?v=6-IRnDofg6Y",
+    "source": "http://www.wikidata.org/entity/Q1493554"
+  },
+  {
+    "artist": "Linkin Park",
+    "title": "One Step Closer",
+    "year": 2000,
+    "url": "https://www.youtube.com/watch?v=4qlCC1GOwFw",
+    "source": "http://www.wikidata.org/entity/Q19995"
+  },
+  {
+    "artist": "Adele",
+    "title": "Someone Like You",
+    "year": 2011,
+    "url": "https://www.youtube.com/watch?v=hLQl3WQQoQ0",
+    "source": "http://www.wikidata.org/entity/Q166904"
+  },
+  {
+    "artist": "Ariana Grande",
+    "title": "Rain on Me",
+    "year": 2020,
+    "url": "https://www.youtube.com/watch?v=AoAm4om0wTs",
+    "source": "http://www.wikidata.org/entity/Q94557088"
+  },
+  {
+    "artist": "Danny & the Juniors",
+    "title": "At the Hop",
+    "year": 1957,
+    "url": "https://www.youtube.com/watch?v=U3KjDpvmtwU",
+    "source": "http://www.wikidata.org/entity/Q4812530"
+  },
+  {
+    "artist": "Elvis Presley",
+    "title": "(Marie's the Name) His Latest Flame",
+    "year": 1961,
+    "url": "https://www.youtube.com/watch?v=59pOE3OmUi8",
+    "source": "http://www.wikidata.org/entity/Q3434043"
+  },
+  {
+    "artist": "Aerosmith",
+    "title": "Dream On",
+    "year": 1973,
+    "url": "https://www.youtube.com/watch?v=sZfZ8uWaOFI",
+    "source": "http://www.wikidata.org/entity/Q686850"
+  },
+  {
+    "artist": "Queen",
+    "title": "Breakthru",
+    "year": 1989,
+    "url": "https://www.youtube.com/watch?v=CEjU9KVABao",
+    "source": "http://www.wikidata.org/entity/Q849262"
+  },
+  {
+    "artist": "R.E.M.",
+    "title": "Losing My Religion",
+    "year": 1991,
+    "url": "https://www.youtube.com/watch?v=xwtdhWltSIg",
+    "source": "http://www.wikidata.org/entity/Q901333"
+  },
+  {
+    "artist": "Britney Spears",
+    "title": "Toxic",
+    "year": 2004,
+    "url": "https://www.youtube.com/watch?v=LOZuxwVk7TU",
+    "source": "http://www.wikidata.org/entity/Q379751"
+  },
+  {
+    "artist": "Snoop Dogg & Katy Perry",
+    "title": "California Gurls",
+    "year": 2010,
+    "url": "https://www.youtube.com/watch?v=F57P9C4SAW4",
+    "source": "http://www.wikidata.org/entity/Q155586"
+  },
+  {
+    "artist": "Sabrina Carpenter",
+    "title": "Espresso",
+    "year": 2024,
+    "url": "https://www.youtube.com/watch?v=eVli-tstM5E",
+    "source": "http://www.wikidata.org/entity/Q125450571"
+  },
+  {
+    "artist": "Sarah Brightman & Amália Rodrigues & Dulce Pontes & Hélène Ségara & Chenoa & Anamar & Piet Veerman & Agostinho dos Santos & Tristão da Silva",
+    "title": "Canção do Mar",
+    "year": 1955,
+    "url": "https://www.youtube.com/watch?v=zEjr1ufODds",
+    "source": "http://www.wikidata.org/entity/Q5656854"
+  },
+  {
+    "artist": "The Byrds",
+    "title": "Eight Miles High",
+    "year": 1966,
+    "url": "https://www.youtube.com/watch?v=NxyOhFBoxSY",
+    "source": "http://www.wikidata.org/entity/Q1303534"
+  },
+  {
+    "artist": "Boney M.",
+    "title": "Ma Baker",
+    "year": 1977,
+    "url": "https://www.youtube.com/watch?v=saZRnYr_v_M",
+    "source": "http://www.wikidata.org/entity/Q762235"
+  },
+  {
+    "artist": "Queen",
+    "title": "Friends Will Be Friends",
+    "year": 1986,
+    "url": "https://www.youtube.com/watch?v=0AIlz08fZos",
+    "source": "http://www.wikidata.org/entity/Q1003996"
+  },
+  {
+    "artist": "Queen",
+    "title": "Headlong",
+    "year": 1991,
+    "url": "https://www.youtube.com/watch?v=zhyaAPsT1LU",
+    "source": "http://www.wikidata.org/entity/Q616255"
+  },
+  {
+    "artist": "Linkin Park",
+    "title": "Crawling",
+    "year": 2001,
+    "url": "https://www.youtube.com/watch?v=Gd9OhYroLN0",
+    "source": "http://www.wikidata.org/entity/Q108368458"
+  },
+  {
+    "artist": "Katy Perry",
+    "title": "Firework",
+    "year": 2010,
+    "url": "https://www.youtube.com/watch?v=QGJuMBdaqIw",
+    "source": "http://www.wikidata.org/entity/Q163412"
+  },
+  {
+    "artist": "Adele",
+    "title": "Easy on Me",
+    "year": 2021,
+    "url": "https://www.youtube.com/watch?v=U3ASj1L6_sY",
+    "source": "http://www.wikidata.org/entity/Q108805763"
+  },
+  {
+    "artist": "Eddie Cochran",
+    "title": "Somethin' Else",
+    "year": 1959,
+    "url": "https://www.youtube.com/watch?v=Aa1l__kJFCI",
+    "source": "http://www.wikidata.org/entity/Q7560018"
+  },
+  {
+    "artist": "Roy Orbison & Tonix",
+    "title": "Oh, Pretty Woman",
+    "year": 1964,
+    "url": "https://www.youtube.com/watch?v=w6auVcQVtZE",
+    "source": "http://www.wikidata.org/entity/Q1472773"
+  },
+  {
+    "artist": "Queen",
+    "title": "'39",
+    "year": 1976,
+    "url": "https://www.youtube.com/watch?v=kE8kGMfXaFU",
+    "source": "http://www.wikidata.org/entity/Q1075363"
+  },
+  {
+    "artist": "Madonna",
+    "title": "La Isla Bonita",
+    "year": 1987,
+    "url": "https://www.youtube.com/watch?v=zpzdgmqIHOQ",
+    "source": "http://www.wikidata.org/entity/Q939998"
+  },
+  {
+    "artist": "Britney Spears",
+    "title": "(You Drive Me) Crazy",
+    "year": 1999,
+    "url": "https://www.youtube.com/watch?v=Q4VK9_CfOLQ",
+    "source": "http://www.wikidata.org/entity/Q158585"
+  },
+  {
+    "artist": "Linkin Park",
+    "title": "Numb",
+    "year": 2003,
+    "url": "https://www.youtube.com/watch?v=kXYiU_JCYtU",
+    "source": "http://www.wikidata.org/entity/Q19973"
+  },
+  {
+    "artist": "Charlie Puth",
+    "title": "See You Again",
+    "year": 2015,
+    "url": "https://www.youtube.com/watch?v=RgKAFK5djSk",
+    "source": "http://www.wikidata.org/entity/Q19756862"
+  },
+  {
+    "artist": "Sabrina Carpenter",
+    "title": "Please Please Please",
+    "year": 2024,
+    "url": "https://www.youtube.com/watch?v=cF1Na4AIecM",
+    "source": "http://www.wikidata.org/entity/Q126415085"
+  },
+  {
+    "artist": "Dolly Parton",
+    "title": "I Really Don't Want to Know",
+    "year": 1953,
+    "url": "https://www.youtube.com/watch?v=IUGHXWrl2nc",
+    "source": "http://www.wikidata.org/entity/Q5978763"
+  },
+  {
+    "artist": "Carola Häggkvist & The Righteous Brothers",
+    "title": "You've Lost That Lovin' Feelin'",
+    "year": 1964,
+    "url": "https://www.youtube.com/watch?v=SXX5OtJJWDo",
+    "source": "http://www.wikidata.org/entity/Q1487396"
+  },
+  {
+    "artist": "Toto",
+    "title": "Hold the Line",
+    "year": 1978,
+    "url": "https://www.youtube.com/watch?v=htgr3pvBr-I",
+    "source": "http://www.wikidata.org/entity/Q2319497"
+  },
+  {
+    "artist": "Queen",
+    "title": "Hammer to Fall",
+    "year": 1984,
+    "url": "https://www.youtube.com/watch?v=JU5LMG3WFBw",
+    "source": "http://www.wikidata.org/entity/Q1033415"
+  },
+  {
+    "artist": "Queen",
+    "title": "I'm Going Slightly Mad",
+    "year": 1991,
+    "url": "https://www.youtube.com/watch?v=Od6hY_50Dh0",
+    "source": "http://www.wikidata.org/entity/Q565479"
+  },
+  {
+    "artist": "Linkin Park",
+    "title": "What I've Done",
+    "year": 2007,
+    "url": "https://www.youtube.com/watch?v=8sgycukafqQ",
+    "source": "http://www.wikidata.org/entity/Q19980"
+  },
+  {
+    "artist": "Taylor Swift",
+    "title": "Look What You Made Me Do",
+    "year": 2017,
+    "url": "https://www.youtube.com/watch?v=3tmd-ClpJxA",
+    "source": "http://www.wikidata.org/entity/Q37912621"
+  },
+  {
+    "artist": "Erika Vikman",
+    "title": "Ich komme",
+    "year": 2025,
+    "url": "https://www.youtube.com/watch?v=PFWtYcKb7C8",
+    "source": "http://www.wikidata.org/entity/Q131806742"
+  },
+  {
+    "artist": "The Big Bopper",
+    "title": "Chantilly Lace",
+    "year": 1958,
+    "url": "https://www.youtube.com/watch?v=4b-by5e4saI",
+    "source": "http://www.wikidata.org/entity/Q15728910"
+  },
+  {
+    "artist": "Elvis Presley",
+    "title": "A Little Less Conversation",
+    "year": 1968,
+    "url": "https://www.youtube.com/watch?v=Zx1_6F-nCaw",
+    "source": "http://www.wikidata.org/entity/Q2627030"
+  },
+  {
+    "artist": "Elton John",
+    "title": "Tiny Dancer",
+    "year": 1972,
+    "url": "https://www.youtube.com/watch?v=yYcyacLRPNs",
+    "source": "http://www.wikidata.org/entity/Q2562766"
+  },
+  {
+    "artist": "Queen",
+    "title": "Save Me",
+    "year": 1980,
+    "url": "https://www.youtube.com/watch?v=Iw3izcZd9zU",
+    "source": "http://www.wikidata.org/entity/Q1050925"
+  },
+  {
+    "artist": "Michael Jackson",
+    "title": "HIStory/Ghosts",
+    "year": 1997,
+    "url": "https://www.youtube.com/watch?v=Xh9Cp4rd7mI",
+    "source": "http://www.wikidata.org/entity/Q750399"
+  },
+  {
+    "artist": "Paul McCoy & Evanescence",
+    "title": "Bring Me to Life",
+    "year": 2003,
+    "url": "https://www.youtube.com/watch?v=3YxaaGgTQYM",
+    "source": "http://www.wikidata.org/entity/Q303783"
+  },
+  {
+    "artist": "R. Kelly",
+    "title": "Do What U Want",
+    "year": 2013,
+    "url": "https://www.youtube.com/watch?v=A3jzMyYgPQs",
+    "source": "http://www.wikidata.org/entity/Q15077646"
+  },
+  {
+    "artist": "Billie Eillish",
+    "title": "No Time to Die",
+    "year": 2020,
+    "url": "https://www.youtube.com/watch?v=BboMpayJomw",
+    "source": "http://www.wikidata.org/entity/Q84761142"
+  },
+  {
+    "artist": "Rod Stewart & Sheryl Crow & P. P. Arnold & Papa Dee",
+    "title": "The First Cut Is the Deepest",
+    "year": 1967,
+    "url": "https://www.youtube.com/watch?v=J7Kd7VvkEG0",
+    "source": "http://www.wikidata.org/entity/Q3291936"
+  },
+  {
+    "artist": "Eric Carmen",
+    "title": "All by Myself",
+    "year": 1975,
+    "url": "https://www.youtube.com/watch?v=NGrLb6W5YOM",
+    "source": "http://www.wikidata.org/entity/Q2320274"
+  },
+  {
+    "artist": "Madonna",
+    "title": "Live to Tell",
+    "year": 1986,
+    "url": "https://www.youtube.com/watch?v=IzAO9A9GjgI",
+    "source": "http://www.wikidata.org/entity/Q1342432"
+  },
+  {
+    "artist": "Rammstein",
+    "title": "Du hast",
+    "year": 1997,
+    "url": "https://www.youtube.com/watch?v=W3q8Od5qJio",
+    "source": "http://www.wikidata.org/entity/Q753118"
+  },
+  {
+    "artist": "Avril Lavigne & Lil Mama",
+    "title": "Girlfriend",
+    "year": 2007,
+    "url": "https://www.youtube.com/watch?v=Bg59q4puhmg",
+    "source": "http://www.wikidata.org/entity/Q738474"
+  },
+  {
+    "artist": "Billie Eillish",
+    "title": "Bad Guy",
+    "year": 2019,
+    "url": "https://www.youtube.com/watch?v=DyDfgMOUjCI",
+    "source": "http://www.wikidata.org/entity/Q62618893"
+  },
+  {
+    "artist": "Harry Styles",
+    "title": "As It Was",
+    "year": 2022,
+    "url": "https://www.youtube.com/watch?v=H5v3kku4y6Q",
+    "source": "http://www.wikidata.org/entity/Q111397510"
+  },
+  {
+    "artist": "The 5th Dimension",
+    "title": "Aquarius/Let the Sunshine In",
+    "year": 1969,
+    "url": "https://www.youtube.com/watch?v=VlrQ-bOzpkQ",
+    "source": "http://www.wikidata.org/entity/Q623177"
+  },
+  {
+    "artist": "Eruption",
+    "title": "One Way Ticket",
+    "year": 1979,
+    "url": "https://www.youtube.com/watch?v=fzzzuX1ToYg",
+    "source": "http://www.wikidata.org/entity/Q10610066"
+  },
+  {
+    "artist": "Madonna",
+    "title": "Papa Don't Preach",
+    "year": 1986,
+    "url": "https://www.youtube.com/watch?v=G333Is7VPOg",
+    "source": "http://www.wikidata.org/entity/Q1137622"
+  },
+  {
+    "artist": "Depeche Mode",
+    "title": "Enjoy the Silence",
+    "year": 1990,
+    "url": "https://www.youtube.com/watch?v=aGSKrC7dGcY",
+    "source": "http://www.wikidata.org/entity/Q279097"
+  },
+  {
+    "artist": "Britney Spears",
+    "title": "3",
+    "year": 2009,
+    "url": "https://www.youtube.com/watch?v=oTs6oQx1WJY",
+    "source": "http://www.wikidata.org/entity/Q229553"
+  },
+  {
+    "artist": "Sia",
+    "title": "Chandelier",
+    "year": 2014,
+    "url": "https://www.youtube.com/watch?v=2vjPBrBU-TM",
+    "source": "http://www.wikidata.org/entity/Q16028874"
+  },
+  {
+    "artist": "Miley",
+    "title": "Flowers",
+    "year": 2023,
+    "url": "https://www.youtube.com/watch?v=G7KNmW9a75Y",
+    "source": "http://www.wikidata.org/entity/Q115945493"
+  },
+  {
+    "artist": "Dionne Warwick",
+    "title": "I Say a Little Prayer",
+    "year": 1967,
+    "url": "https://www.youtube.com/watch?v=0GLrn8JwJr0",
+    "source": "http://www.wikidata.org/entity/Q922104"
+  },
+  {
+    "artist": "Eric Clapton",
+    "title": "Wonderful Tonight",
+    "year": 1977,
+    "url": "https://www.youtube.com/watch?v=vUSzL2leaFM",
+    "source": "http://www.wikidata.org/entity/Q386727"
+  },
+  {
+    "artist": "Kylie Minogue",
+    "title": "I Should Be So Lucky",
+    "year": 1987,
+    "url": "https://www.youtube.com/watch?v=3_TvpBwSZDM",
+    "source": "http://www.wikidata.org/entity/Q367376"
+  },
+  {
+    "artist": "Britney Spears",
+    "title": "Born to Make You Happy",
+    "year": 1999,
+    "url": "https://www.youtube.com/watch?v=Yy5cKX4jBkQ",
+    "source": "http://www.wikidata.org/entity/Q733917"
+  },
+  {
+    "artist": "Kylie Minogue",
+    "title": "Slow",
+    "year": 2003,
+    "url": "https://www.youtube.com/watch?v=Omrp4QR_Rpo",
+    "source": "http://www.wikidata.org/entity/Q628674"
+  },
+  {
+    "artist": "Kanye West & Katy Perry",
+    "title": "E.T.",
+    "year": 2011,
+    "url": "https://www.youtube.com/watch?v=t5Sd5c4o9UM",
+    "source": "http://www.wikidata.org/entity/Q124967"
+  },
+  {
+    "artist": "Billie Eillish",
+    "title": "What Was I Made For?",
+    "year": 2023,
+    "url": "https://www.youtube.com/watch?v=cW8VLC9nnTo",
+    "source": "http://www.wikidata.org/entity/Q120638205"
+  },
+  {
+    "artist": "James Brown",
+    "title": "It's a Man's Man's Man's World",
+    "year": 1966,
+    "url": "https://www.youtube.com/watch?v=H77fRz1rybs",
+    "source": "http://www.wikidata.org/entity/Q2079853"
+  },
+  {
+    "artist": "Henry Mancini & Manic Street Preachers & Ahmad Jamal & Johnny Mandel",
+    "title": "Suicide Is Painless",
+    "year": 1970,
+    "url": "https://www.youtube.com/watch?v=ODV6mxVVRZk",
+    "source": "http://www.wikidata.org/entity/Q650438"
+  },
+  {
+    "artist": "Phil Collins",
+    "title": "Another Day in Paradise",
+    "year": 1989,
+    "url": "https://www.youtube.com/watch?v=Qt2mbGP6vFI",
+    "source": "http://www.wikidata.org/entity/Q568004"
+  },
+  {
+    "artist": "Andrea Bocelli",
+    "title": "Con te partirò",
+    "year": 1995,
+    "url": "https://www.youtube.com/watch?v=BKwUNILu2P8",
+    "source": "http://www.wikidata.org/entity/Q153202"
+  },
+  {
+    "artist": "The White Stripes",
+    "title": "Seven Nation Army",
+    "year": 2003,
+    "url": "https://www.youtube.com/watch?v=0J2QdDbelmY",
+    "source": "http://www.wikidata.org/entity/Q1420378"
+  },
+  {
+    "artist": "Eminem & Rihanna",
+    "title": "Love the Way You Lie",
+    "year": 2010,
+    "url": "https://www.youtube.com/watch?v=uelHwf8o7_U",
+    "source": "http://www.wikidata.org/entity/Q155006"
+  },
+  {
+    "artist": "Eva Marija",
+    "title": "Mother Nature",
+    "year": 2025,
+    "url": "https://www.youtube.com/watch?v=bXIOlWnDzaY",
+    "source": "http://www.wikidata.org/entity/Q137883024"
+  },
+  {
+    "artist": "Aretha Franklin",
+    "title": "(You Make Me Feel Like) A Natural Woman",
+    "year": 1967,
+    "url": "https://www.youtube.com/watch?v=x-GGL_UtzlU",
+    "source": "http://www.wikidata.org/entity/Q3596307"
+  },
+  {
+    "artist": "Kim Carnes",
+    "title": "Bette Davis Eyes",
+    "year": 1974,
+    "url": "https://www.youtube.com/watch?v=EPOIS5taqA8",
+    "source": "http://www.wikidata.org/entity/Q832297"
+  },
+  {
+    "artist": "Madonna",
+    "title": "Express Yourself",
+    "year": 1989,
+    "url": "https://www.youtube.com/watch?v=GsVcUzP_O_8",
+    "source": "http://www.wikidata.org/entity/Q582091"
+  },
+  {
+    "artist": "U2",
+    "title": "One",
+    "year": 1992,
+    "url": "https://www.youtube.com/watch?v=ftjEcrrf7r0",
+    "source": "http://www.wikidata.org/entity/Q1165194"
+  },
+  {
+    "artist": "Linkin Park",
+    "title": "Somewhere I Belong",
+    "year": 2003,
+    "url": "https://www.youtube.com/watch?v=zsCD5XCu6CM",
+    "source": "http://www.wikidata.org/entity/Q19976"
+  },
+  {
+    "artist": "Avril Lavigne",
+    "title": "What the Hell",
+    "year": 2011,
+    "url": "https://www.youtube.com/watch?v=tQmEd_UeeIk",
+    "source": "http://www.wikidata.org/entity/Q737958"
+  },
+  {
+    "artist": "Ariana Grande",
+    "title": "Yes, And?",
+    "year": 2024,
+    "url": "https://www.youtube.com/watch?v=eB6txyhHFG4",
+    "source": "http://www.wikidata.org/entity/Q124172502"
+  },
+  {
+    "artist": "Van Morrison",
+    "title": "Brown Eyed Girl",
+    "year": 1967,
+    "url": "https://www.youtube.com/watch?v=UfmkgQRmmeE",
+    "source": "http://www.wikidata.org/entity/Q475031"
+  },
+  {
+    "artist": "Billy Joel",
+    "title": "Piano Man",
+    "year": 1973,
+    "url": "https://www.youtube.com/watch?v=gxEPV4kolz0",
+    "source": "http://www.wikidata.org/entity/Q1813850"
+  },
+  {
+    "artist": "Queen & The Cross",
+    "title": "Heaven for Everyone",
+    "year": 1988,
+    "url": "https://www.youtube.com/watch?v=O4gGbIxhBJc",
+    "source": "http://www.wikidata.org/entity/Q1034691"
+  },
+  {
+    "artist": "Blur",
+    "title": "Song 2",
+    "year": 1997,
+    "url": "https://www.youtube.com/watch?v=SSbBvKaM6sk",
+    "source": "http://www.wikidata.org/entity/Q85357"
+  },
+  {
+    "artist": "Madonna",
+    "title": "Hung Up",
+    "year": 2005,
+    "url": "https://www.youtube.com/watch?v=EDwb9jOVRtU",
+    "source": "http://www.wikidata.org/entity/Q1407276"
+  },
+  {
+    "artist": "Taylor Swift",
+    "title": "Shake It Off",
+    "year": 2014,
+    "url": "https://www.youtube.com/watch?v=nfWlot6h_JM",
+    "source": "http://www.wikidata.org/entity/Q17544624"
+  },
+  {
+    "artist": "Taylor Swift",
+    "title": "Cardigan",
+    "year": 2020,
+    "url": "https://www.youtube.com/watch?v=K-a8s8OLBSE",
+    "source": "http://www.wikidata.org/entity/Q97631372"
+  },
+  {
+    "artist": "Bobby Hebb",
+    "title": "Sunny",
+    "year": 1966,
+    "url": "https://www.youtube.com/watch?v=i_o26KKuNUU",
+    "source": "http://www.wikidata.org/entity/Q2633886"
+  },
+  {
+    "artist": "Marvin Gaye",
+    "title": "What's Going On",
+    "year": 1971,
+    "url": "https://www.youtube.com/watch?v=BdXklYUJCxI",
+    "source": "http://www.wikidata.org/entity/Q2517476"
+  },
+  {
+    "artist": "Queen",
+    "title": "The Invisible Man",
+    "year": 1989,
+    "url": "https://www.youtube.com/watch?v=zKdxd718WXg",
+    "source": "http://www.wikidata.org/entity/Q1075319"
+  },
+  {
+    "artist": "Kylie Minogue & Nick Cave and the Bad Seeds",
+    "title": "Where the Wild Roses Grow",
+    "year": 1995,
+    "url": "https://www.youtube.com/watch?v=lDpnjE1LUvE",
+    "source": "http://www.wikidata.org/entity/Q900790"
+  },
+  {
+    "artist": "Kylie Minogue",
+    "title": "In Your Eyes",
+    "year": 2002,
+    "url": "https://www.youtube.com/watch?v=OjETibEMbJY",
+    "source": "http://www.wikidata.org/entity/Q625701"
+  },
+  {
+    "artist": "Britney Spears",
+    "title": "Criminal",
+    "year": 2011,
+    "url": "https://www.youtube.com/watch?v=s6b33PTbGxk",
+    "source": "http://www.wikidata.org/entity/Q130826"
+  },
+  {
+    "artist": "Olivia Rodrigo",
+    "title": "Good 4 U",
+    "year": 2021,
+    "url": "https://www.youtube.com/watch?v=gNi_6U5Pm_o",
+    "source": "http://www.wikidata.org/entity/Q106830344"
+  },
+  {
+    "artist": "Aretha Franklin",
+    "title": "Think",
+    "year": 1968,
+    "url": "https://www.youtube.com/watch?v=aKHmos-tsU0",
+    "source": "http://www.wikidata.org/entity/Q2291357"
+  },
+  {
+    "artist": "Stevie Wonder",
+    "title": "Superstition",
+    "year": 1972,
+    "url": "https://www.youtube.com/watch?v=ftdZ363R9kQ",
+    "source": "http://www.wikidata.org/entity/Q727067"
+  },
+  {
+    "artist": "Metallica",
+    "title": "For Whom the Bell Tolls",
+    "year": 1984,
+    "url": "https://www.youtube.com/watch?v=0m6smR-M2qg",
+    "source": "http://www.wikidata.org/entity/Q1129368"
+  },
+  {
+    "artist": "Green Day",
+    "title": "Basket Case",
+    "year": 1994,
+    "url": "https://www.youtube.com/watch?v=NUTGr5t3MoY",
+    "source": "http://www.wikidata.org/entity/Q1750952"
+  },
+  {
+    "artist": "Jay-Z & Rihanna",
+    "title": "Umbrella",
+    "year": 2007,
+    "url": "https://www.youtube.com/watch?v=xXD5tltX9Pg",
+    "source": "http://www.wikidata.org/entity/Q155447"
+  },
+  {
+    "artist": "Taylor Swift",
+    "title": "Willow",
+    "year": 2020,
+    "url": "https://www.youtube.com/watch?v=RsEZmictANA",
+    "source": "http://www.wikidata.org/entity/Q104092599"
+  },
+  {
+    "artist": "The Beach Boys",
+    "title": "Heroes and Villains",
+    "year": 1967,
+    "url": "https://www.youtube.com/watch?v=ptxwWt2JeGQ",
+    "source": "http://www.wikidata.org/entity/Q1035698"
+  },
+  {
+    "artist": "Donna Summer",
+    "title": "Hot Stuff",
+    "year": 1979,
+    "url": "https://www.youtube.com/watch?v=nYMeJSehCe4",
+    "source": "http://www.wikidata.org/entity/Q1523310"
+  },
+  {
+    "artist": "Dire Straits",
+    "title": "Money for Nothing",
+    "year": 1985,
+    "url": "https://www.youtube.com/watch?v=wTP2RUD_cL0",
+    "source": "http://www.wikidata.org/entity/Q1165404"
+  },
+  {
+    "artist": "Madonna",
+    "title": "You Must Love Me",
+    "year": 1996,
+    "url": "https://www.youtube.com/watch?v=tMWHrlneZHM",
+    "source": "http://www.wikidata.org/entity/Q1858558"
+  },
+  {
+    "artist": "Avril Lavigne",
+    "title": "Sk8er Boi",
+    "year": 2002,
+    "url": "https://www.youtube.com/watch?v=TIy3n2b7V9k",
+    "source": "http://www.wikidata.org/entity/Q543058"
+  },
+  {
+    "artist": "Tommy James & the Shondells",
+    "title": "I Think We're Alone Now",
+    "year": 1967,
+    "url": "https://www.youtube.com/watch?v=wsi43H9FTtE",
+    "source": "http://www.wikidata.org/entity/Q1150469"
+  },
+  {
+    "artist": "Elton John & Kiki Dee",
+    "title": "Don't Go Breaking My Heart",
+    "year": 1976,
+    "url": "https://www.youtube.com/watch?v=z0qW9P-uYfM",
+    "source": "http://www.wikidata.org/entity/Q1242292"
+  },
+  {
+    "artist": "Bon Jovi",
+    "title": "Livin' on a Prayer",
+    "year": 1986,
+    "url": "https://www.youtube.com/watch?v=lDK9QqIzhwk",
+    "source": "http://www.wikidata.org/entity/Q1894466"
+  },
+  {
+    "artist": "Madonna",
+    "title": "Ray of Light",
+    "year": 1998,
+    "url": "https://www.youtube.com/watch?v=x3ov9USxVxY",
+    "source": "http://www.wikidata.org/entity/Q764769"
+  },
+  {
+    "artist": "System of a Down",
+    "title": "Chop Suey!",
+    "year": 2001,
+    "url": "https://www.youtube.com/watch?v=CSvFpBOe8eY",
+    "source": "http://www.wikidata.org/entity/Q842880"
+  },
+  {
+    "artist": "Elvis Presley",
+    "title": "Bossa Nova Baby",
+    "year": 1963,
+    "url": "https://www.youtube.com/watch?v=W0hTGwSME_U",
+    "source": "http://www.wikidata.org/entity/Q2560528"
+  },
+  {
+    "artist": "The Sugarhill Gang",
+    "title": "Rapper's Delight",
+    "year": 1979,
+    "url": "https://www.youtube.com/watch?v=mcCK99wHrk0",
+    "source": "http://www.wikidata.org/entity/Q944039"
+  },
+  {
+    "artist": "Slayer",
+    "title": "Angel of Death",
+    "year": 1986,
+    "url": "https://www.youtube.com/watch?v=Ol87N0nxfVs",
+    "source": "http://www.wikidata.org/entity/Q532024"
+  },
+  {
+    "artist": "Metallica",
+    "title": "Until It Sleeps",
+    "year": 1996,
+    "url": "https://www.youtube.com/watch?v=MHVv7Mz2_Bo",
+    "source": "http://www.wikidata.org/entity/Q432262"
+  },
+  {
+    "artist": "Eminem",
+    "title": "Lose Yourself",
+    "year": 2002,
+    "url": "https://www.youtube.com/watch?v=_Yhyp-_hX2s",
+    "source": "http://www.wikidata.org/entity/Q957616"
+  },
+  {
+    "artist": "Canned Heat",
+    "title": "On the Road Again",
+    "year": 1968,
+    "url": "https://www.youtube.com/watch?v=5A5Xl9hPowA",
+    "source": "http://www.wikidata.org/entity/Q3293023"
+  },
+  {
+    "artist": "The Doors",
+    "title": "L.A. Woman",
+    "year": 1971,
+    "url": "https://www.youtube.com/watch?v=ef3mFZzGM4M",
+    "source": "http://www.wikidata.org/entity/Q2354169"
+  },
+  {
+    "artist": "Madonna",
+    "title": "Open Your Heart",
+    "year": 1986,
+    "url": "https://www.youtube.com/watch?v=snsTmi9N9Gs",
+    "source": "http://www.wikidata.org/entity/Q595370"
+  },
+  {
+    "artist": "The Verve",
+    "title": "Bitter Sweet Symphony",
+    "year": 1997,
+    "url": "https://www.youtube.com/watch?v=1lyu1KKwC74",
+    "source": "http://www.wikidata.org/entity/Q1338452"
+  },
+  {
+    "artist": "Kylie Minogue",
+    "title": "Red Blooded Woman",
+    "year": 2004,
+    "url": "https://www.youtube.com/watch?v=nZaLpZue7us",
+    "source": "http://www.wikidata.org/entity/Q285623"
+  },
+  {
+    "artist": "Elvis Presley",
+    "title": "Little Sister",
+    "year": 1961,
+    "url": "https://www.youtube.com/watch?v=yDGe_l-N564",
+    "source": "http://www.wikidata.org/entity/Q3434245"
+  },
+  {
+    "artist": "David Bowie",
+    "title": "Fame",
+    "year": 1975,
+    "url": "https://www.youtube.com/watch?v=lp-qDhR2shQ",
+    "source": "http://www.wikidata.org/entity/Q288281"
+  },
+  {
+    "artist": "Queen",
+    "title": "Scandal",
+    "year": 1989,
+    "url": "https://www.youtube.com/watch?v=VMO3YNoNyTY",
+    "source": "http://www.wikidata.org/entity/Q1187330"
+  },
+  {
+    "artist": "Metallica",
+    "title": "The Unforgiven",
+    "year": 1991,
+    "url": "https://www.youtube.com/watch?v=DDGhKS6bSAE",
+    "source": "http://www.wikidata.org/entity/Q104208885"
+  },
+  {
+    "artist": "Linkin Park",
+    "title": "Papercut",
+    "year": 2001,
+    "url": "https://www.youtube.com/watch?v=vjVkXlxsO8Q",
+    "source": "http://www.wikidata.org/entity/Q19998"
+  },
+  {
+    "artist": "Fergie & will.i.am",
+    "title": "Do-Re-Mi",
+    "year": 1961,
+    "url": "https://www.youtube.com/watch?v=WkBepgH00GM",
+    "source": "http://www.wikidata.org/entity/Q1189887"
+  },
+  {
+    "artist": "Bill Withers",
+    "title": "Lean on Me",
+    "year": 1972,
+    "url": "https://www.youtube.com/watch?v=gOZgo8gMIoM",
+    "source": "http://www.wikidata.org/entity/Q1423445"
+  },
+  {
+    "artist": "U2",
+    "title": "I Still Haven't Found What I'm Looking For",
+    "year": 1987,
+    "url": "https://www.youtube.com/watch?v=epWSITIDQW0",
+    "source": "http://www.wikidata.org/entity/Q1060948"
+  },
+  {
+    "artist": "Britney Spears",
+    "title": "From the Bottom of My Broken Heart",
+    "year": 1999,
+    "url": "https://www.youtube.com/watch?v=fHPnGqXXUmI",
+    "source": "http://www.wikidata.org/entity/Q747461"
+  },
+  {
+    "artist": "Green Day",
+    "title": "Boulevard of Broken Dreams",
+    "year": 2004,
+    "url": "https://www.youtube.com/watch?v=Soa3gO7tL-c",
+    "source": "http://www.wikidata.org/entity/Q1641812"
+  }
 ]
