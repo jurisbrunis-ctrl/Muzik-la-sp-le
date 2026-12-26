@@ -12,12 +12,17 @@
 #answers p{font-size:clamp(22px,3.5vw,38px);line-height:1.15;text-transform:uppercase;overflow-wrap:anywhere;margin:10px 0}
 #playerDetails,#songDetails{margin-top:18px}
 summary{cursor:pointer;color:#bca9ff;font-weight:700}
+#start{background:#d92335;color:#fff;font-size:clamp(20px,3vw,30px);font-weight:850;padding:15px 32px;margin:6px 0 22px;letter-spacing:.04em}
+#start:disabled{opacity:.55}
 </style>
 </head>
 <body><main>
 <div class="tag">MŪZIKAS VIKTORĪNA</div><h1>Atpazīsti dziesmu</h1>
 <p class="muted">Programma izlozē minēšanas kategoriju un atskaņo 15 sekunžu fragmentu no 1:00. Katrs pieraksta savu atbildi.</p>
-<section id="setup" class="panel"><h2>Dziesmu saraksts</h2><p class="muted">Meklē dziesmu informāciju katalogā vai pievieno savus audio failus un YouTube saites. Atbildes katrs salīdzina pats.</p>
+<section id="setup" class="panel">
+<button id="start" type="button" disabled>SĀKT SPĒLI</button>
+<details id="options"><summary>Papildu iestatījumi</summary>
+<h2 style="margin-top:18px">Dziesmu saraksts</h2><p class="muted">Meklē dziesmu informāciju katalogā vai pievieno savus audio failus un YouTube saites. Atbildes katrs salīdzina pats.</p>
 <details class="panel" style="margin:0 0 20px"><summary>Izveidot papildu YouTube sarakstu</summary>
 <p class="muted">Programma meklē dziesmas katrā desmitgadē un atrod tām YouTube video. Nepieciešama YouTube Data API atslēga.</p>
 <label>YouTube Data API atslēga<input id="apiKey" type="password" autocomplete="off" placeholder="Ievadi API atslēgu"></label>
@@ -30,7 +35,8 @@ summary{cursor:pointer;color:#bca9ff;font-weight:700}
 <form id="add"><div class="grid"><label>Izpildītājs<input id="artist" required></label><label>Dziesmas nosaukums<input id="title" required></label><label>Izdošanas gads<input id="year" type="number" min="1900" max="2100" required></label></div>
 <label>Audio fails<input id="file" type="file" accept="audio/*,video/*"></label><label>Vai YouTube saite<input id="url" type="url" placeholder="https://www.youtube.com/watch?v=..."></label>
 <button type="submit">Pievienot dziesmu</button><p id="err" class="error" role="alert"></p></form>
-<details id="songDetails"><summary>Rādīt dziesmu sarakstu</summary><div id="list"></div></details><div class="row"><button id="start" disabled>Sākt spēli</button><button id="export" class="secondary" type="button">Saglabāt YouTube sarakstu</button></div></section>
+<details id="songDetails"><summary>Rādīt dziesmu sarakstu</summary><div id="list"></div></details><div class="row"><button id="export" class="secondary" type="button">Saglabāt YouTube sarakstu</button></div>
+</details></section>
 <section id="game" class="panel" hidden><div class="row" style="justify-content:space-between"><span class="tag" id="round"></span><span id="score" class="muted"></span></div>
 <div class="center"><div class="disc"></div><h2 id="timer">0:15</h2><div class="track"><div id="fill" class="fill"></div></div><div class="row" style="justify-content:center"><button id="play">Atskaņot fragmentu</button><button id="stop" class="secondary" disabled>Apturēt</button></div></div>
 <div class="panel category-panel"><div class="tag">MINI ŠO</div><h2 id="category"></h2><div id="answers" hidden></div></div>
