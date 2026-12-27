@@ -23,6 +23,8 @@ summary{cursor:pointer;color:#bca9ff;font-weight:700}
 #soloSection label{display:flex;align-items:center;gap:10px;font-size:16px;cursor:pointer}
 #soloEnabled{width:20px;height:20px;margin:0;accent-color:#a991ff}
 #soloFrame{width:100%;height:420px;border:0;display:block}
+body.ink-overlay-open{overflow:hidden}
+body.ink-overlay-open #soloFrame{position:fixed;inset:0;width:100vw;height:100vh!important;height:100dvh!important;z-index:10000;background:#101323}
 #playlistChoice{border:0;padding:0;margin:16px 0}
 #playlistChoice legend{font-size:clamp(22px,4vw,36px);font-weight:850;margin-bottom:12px}
 #playlistChoice label{display:flex;align-items:center;gap:12px;background:#252b45;border:2px solid #39415e;border-radius:12px;padding:12px 15px;margin:8px 0;font-size:clamp(16px,2.4vw,22px);font-weight:700;cursor:pointer}
@@ -55,6 +57,7 @@ summary{cursor:pointer;color:#bca9ff;font-weight:700}
 <label><input type="radio" name="playlist" value="hits"> 1960. - 1999. (gan latviešu, gan ārzemju hiti)</label>
 </fieldset>
 <p id="playlistStatus" class="muted" role="status"></p>
+<button id="retryPlaylist" class="secondary" type="button" hidden>Mēģināt ielādēt vēlreiz</button>
 <button id="start" type="button" disabled>SĀKT SPĒLI</button>
 <a id="boardLink" class="action" href="board.html" target="_blank" rel="noopener">Spēlētāju laukums</a>
 <details id="options" hidden><summary>Dziesmu rediģēšana</summary>
@@ -93,7 +96,7 @@ summary{cursor:pointer;color:#bca9ff;font-weight:700}
 <details id="playerDetails" hidden><summary>YouTube atskaņotājs vadītājam</summary><div id="external" hidden><div id="player"></div><p><a id="yt" class="action secondary" target="_blank" rel="noopener noreferrer">Atvērt YouTube</a></p></div></details>
 <section id="soloSection">
 <label><input id="soloEnabled" type="checkbox"> Rādīt spēlētāja laukumu solo spēlei</label>
-<div id="soloBoardWrap" hidden><iframe id="soloFrame" src="board.html?solo=1" title="Spēlētāja bingo laukums"></iframe></div>
+<div id="soloBoardWrap" hidden><iframe id="soloFrame" src="board.html?solo=1&amp;v=mobile-2" title="Spēlētāja bingo laukums"></iframe></div>
 </section></section>
 <section id="finish" class="panel center" hidden><h2>Spēle pabeigta</h2><p id="result"></p><button id="again">Spēlēt vēlreiz</button> <button id="edit" class="secondary">Rediģēt sarakstu</button></section>
 </main>
@@ -127,4 +130,4 @@ if(new URLSearchParams(location.search).get('view')==='editor'){
   $('options').hidden=false;$('options').open=true;
   document.querySelector('h1').textContent='Dziesmu rediģēšana';
 }
-</script><script src="playlist-editor.js"></script><script src="game.js"></script></body></html>
+</script><script src="playlist-editor.js?v=mobile-2"></script><script src="game.js?v=mobile-2"></script></body></html>

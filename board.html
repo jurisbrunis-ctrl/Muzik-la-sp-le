@@ -6,6 +6,7 @@
 <title>Spēlētāju laukums</title>
 <style>
 *{box-sizing:border-box}
+[hidden]{display:none!important}
 body{margin:0;background:#101323;color:#f5f4ff;font:16px/1.4 system-ui,sans-serif}
 main{width:min(94vw,680px);margin:0 auto;padding:24px 0 40px}
 h1{font-size:clamp(28px,6vw,48px);line-height:1.1;margin:8px 0}
@@ -29,7 +30,13 @@ button.action,a.action{display:inline-block;border:0;border-radius:10px;padding:
 .actions{display:flex;flex-wrap:wrap;gap:10px;margin-top:18px}
 .note{margin:18px 0 8px}
 .note h2{font-size:clamp(18px,4vw,25px);margin:0 0 6px}
-#ink{display:block;width:100%;height:clamp(120px,28vw,190px);background:#fff;border:2px solid #8791ae;border-radius:12px;touch-action:none;cursor:crosshair}
+#ink{display:block;width:100%;height:clamp(210px,42vw,360px);background:#fff;border:2px solid #8791ae;border-radius:12px;touch-action:none;cursor:crosshair}
+.inkToggle{display:flex;align-items:center;gap:8px;margin:8px 0;color:#d9dcf1;cursor:pointer}
+.inkToggle input{width:20px;height:20px;accent-color:#a991ff}
+.ink-full .note{position:fixed;inset:0;z-index:20;margin:0;background:#101323;display:flex;flex-direction:column;padding:12px;padding: max(12px,env(safe-area-inset-top)) max(12px,env(safe-area-inset-right)) max(12px,env(safe-area-inset-bottom)) max(12px,env(safe-area-inset-left))}
+.ink-full .inkBody{display:flex;flex-direction:column;flex:1;min-height:0}
+.ink-full #ink{flex:1;height:0;min-height:0}
+.ink-full .inkActions{flex:none}
 .inkActions{display:flex;gap:8px;flex-wrap:wrap;margin-top:8px}
 .inkActions button{font-size:14px;padding:8px 12px}
 </style>
@@ -44,9 +51,13 @@ button.action,a.action{display:inline-block;border:0;border-radius:10px;padding:
 <div id="legend" aria-label="Kategoriju krāsas"></div>
 <section class="note">
 <h2>Mana atbilde</h2>
+<label class="inkToggle"><input id="inkEnabled" type="checkbox" checked> Rādīt rakstīšanas laukumu</label>
+<div id="inkBody" class="inkBody">
 <p class="muted" style="margin:0 0 8px;font-size:14px">Raksti ar pirkstu, irbuli vai peli.</p>
+<div class="inkActions" style="margin:0 0 8px"><button id="expandInk" class="action" type="button" aria-pressed="false">Pa visu ekrānu</button></div>
 <canvas id="ink" aria-label="Laukums atbildes rakstīšanai ar pirkstu"></canvas>
 <div class="inkActions"><button id="undoInk" class="action" type="button">Atcelt vilcienu</button><button id="clearInk" class="action" type="button">Notīrīt atbildi</button></div>
+</div>
 </section>
 <div class="actions">
 <button id="newBoard" class="action" type="button">Jauns laukums</button>
@@ -69,6 +80,26 @@ const storageKey='music-quiz-player-board-v1'+(embedded?'-solo':'');
 let cells=[];
 const ink=document.getElementById('ink'),ctx=ink.getContext('2d');
 const inkKey=storageKey+'-ink';
+const inkEnabled=document.getElementById('inkEnabled'),inkBody=document.getElementById('inkBody');
+const expandInk=document.getElementById('expandInk'),inkPreference='music-quiz-ink-enabled-v2';
+function setInkFull(on){
+  on=!!on&&inkEnabled.checked;
+  document.body.classList.toggle('ink-full',on);
+  expandInk.textContent=on?'Aizvērt pilnekrānu':'Pa visu ekrānu';
+  expandInk.setAttribute('aria-pressed',String(on));
+  if(embedded)parent.postMessage({type:'quiz-ink-fullscreen',active:on},location.origin);
+  requestAnimationFrame(()=>requestAnimationFrame(drawInk));
+}
+try{inkEnabled.checked=localStorage.getItem(inkPreference)!=='off'}catch{}
+inkBody.hidden=!inkEnabled.checked;
+inkEnabled.onchange=()=>{
+  if(!inkEnabled.checked)setInkFull(false);
+  inkBody.hidden=!inkEnabled.checked;
+  try{localStorage.setItem(inkPreference,inkEnabled.checked?'on':'off')}catch{}
+  requestAnimationFrame(drawInk);
+};
+expandInk.onclick=()=>setInkFull(!document.body.classList.contains('ink-full'));
+document.addEventListener('keydown',e=>{if(e.key==='Escape'&&document.body.classList.contains('ink-full'))setInkFull(false)});
 let strokes=[],activeStroke=null,activePointer=null;
 try{const saved=JSON.parse(sessionStorage.getItem(inkKey));if(Array.isArray(saved))strokes=saved}catch{}
 function saveInk(){try{sessionStorage.setItem(inkKey,JSON.stringify(strokes))}catch{}}
@@ -173,10 +204,12 @@ document.getElementById('newBoard').onclick=()=>{
 };
 if(embedded){
   window.addEventListener('message',e=>{
+    if(e.origin===location.origin&&e.source===parent&&e.data?.type==='quiz-close-ink')setInkFull(false);
     if(e.origin===location.origin&&e.source===parent&&e.data?.type==='quiz-new-game'){
+      setInkFull(false);
       createBoard();clearInk();document.getElementById('status').textContent='';
     }
-    if(e.origin===location.origin&&e.source===parent&&e.data?.type==='quiz-new-round')clearInk();
+    if(e.origin===location.origin&&e.source===parent&&e.data?.type==='quiz-new-round'){setInkFull(false);clearInk()}
   });
   const sendHeight=()=>parent.postMessage({type:'quiz-board-height',height:Math.ceil(document.querySelector('main').getBoundingClientRect().height)},location.origin);
   if(typeof ResizeObserver==='function')new ResizeObserver(sendHeight).observe(document.querySelector('main'));
