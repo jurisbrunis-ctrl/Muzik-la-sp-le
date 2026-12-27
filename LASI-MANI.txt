@@ -1,0 +1,9 @@
+Latviešu dziesmu atlase
+
+500 dziesmas. JSON ir rediģējams, TXT paredzēts lasīšanai.
+Tiešas YouTube saites pēc video nosaukuma un kanāla atbilstības: 122.
+Pārējām ir YouTube meklēšanas saites, kas nav atskaņojamas kā video.
+
+Atlase veidota no izpildītāju un mūzikas katalogu datiem. Acīmredzamas kaverversijas, izlases un alternatīvas versijas iespēju robežās izslēgtas.
+Visām 500 dziesmām individuāli apstiprināt pirmo versiju un precīzo pirmizdošanas gadu neizdevās. Norādītie gadi ir kataloga dati un jāpārbauda pirms izmantošanas kā viktorīnas pareizās atbildes. Video audio netika pārbaudīts.
+Spēles faili nav mainīti.
