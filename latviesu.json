@@ -3,1213 +3,3500 @@
     "artist": "Zigfrīds Račiņš",
     "title": "Mežrozīte",
     "year": 1967,
-    "url": "https://www.youtube.com/watch?v=tmkGlm9i-eI"
+    "url": "https://www.youtube.com/watch?v=tmkGlm9i-eI",
+    "yearVerified": true
   },
   {
     "artist": "Margarita Vilcāne",
     "title": "Baltā saule",
     "year": 1970,
-    "url": "https://www.youtube.com/watch?v=ok384a4HvcQ"
+    "url": "https://www.youtube.com/watch?v=ok384a4HvcQ",
+    "yearVerified": false
   },
   {
     "artist": "Menuets",
     "title": "Dziesma, ar ko tu sāksies?",
     "year": 1979,
-    "url": "https://www.youtube.com/watch?v=-AU2NkhJZYw"
+    "url": "https://www.youtube.com/watch?v=-AU2NkhJZYw",
+    "yearVerified": false
   },
   {
     "artist": "Līvi",
     "title": "Dzimtā valoda",
     "year": 1986,
-    "url": "https://www.youtube.com/watch?v=eYN4GgWj1hQ"
+    "url": "https://www.youtube.com/watch?v=eYN4GgWj1hQ",
+    "yearVerified": false
   },
   {
     "artist": "Ieva Akuratere",
     "title": "Manai tautai",
-    "year": 1978,
-    "url": "https://www.youtube.com/watch?v=BnjZVVgqqEU"
+    "year": 1989,
+    "url": "https://www.youtube.com/watch?v=BnjZVVgqqEU",
+    "yearVerified": true
   },
   {
     "artist": "Sudden Lights",
     "title": "Aijā (dziesma)",
     "year": 2023,
     "url": "https://www.youtube.com/watch?v=xAjVA3qwqGk",
-    "source": "http://www.wikidata.org/entity/Q116762635"
+    "yearVerified": false
   },
   {
     "artist": "Dons",
     "title": "Hollow",
     "year": 2024,
     "url": "https://www.youtube.com/watch?v=p8FNO0DtBng",
-    "source": "http://www.wikidata.org/entity/Q124486097"
+    "yearVerified": true
   },
   {
     "artist": "Tautumeitas",
     "title": "Bur man laimi",
     "year": 2024,
     "url": "https://www.youtube.com/watch?v=hBCASN-ahpc",
-    "source": "http://www.wikidata.org/entity/Q132177956"
+    "yearVerified": false
   },
   {
     "artist": "Viktorija Modesta",
     "title": "Only You",
     "year": 2012,
     "url": "https://www.youtube.com/watch?v=_-zO8Gg2Kxw",
-    "source": "http://www.wikidata.org/entity/Q18663708"
+    "yearVerified": false
   },
   {
     "artist": "Samanta Tīna",
     "title": "The Moon Is Rising",
     "year": 2021,
     "url": "https://www.youtube.com/watch?v=NBaCWHSyDzo",
-    "source": "http://www.wikidata.org/entity/Q105829047"
+    "yearVerified": false
   },
   {
     "artist": "Aminata Savadogo",
     "title": "Love Injected",
     "year": 2015,
     "url": "https://www.youtube.com/watch?v=tv1ath0XWrc",
-    "source": "http://www.wikidata.org/entity/Q19348230"
+    "yearVerified": false
   },
   {
     "artist": "Laura Rizoto",
     "title": "Funny Girl",
     "year": 2017,
     "url": "https://www.youtube.com/watch?v=4b6VDoAW5Dk",
-    "source": "http://www.wikidata.org/entity/Q50102182"
+    "yearVerified": false
   },
   {
     "artist": "Crow Mother",
     "title": "Gray Wolf",
     "year": 2014,
     "url": "https://www.youtube.com/watch?v=kIRnt7R9uuk",
-    "source": "http://www.wikidata.org/entity/Q20925563"
+    "yearVerified": false
   },
   {
     "artist": "Crow Mother",
     "title": "Dirty Van",
     "year": 2016,
     "url": "https://www.youtube.com/watch?v=8jzmSHFm1pI",
-    "source": "http://www.wikidata.org/entity/Q27536528"
+    "yearVerified": false
   },
   {
     "artist": "Carousel",
     "title": "That Night",
     "year": 2019,
     "url": "https://www.youtube.com/watch?v=6j61TWsjcJY",
-    "source": "http://www.wikidata.org/entity/Q61750099"
+    "yearVerified": false
   },
   {
     "artist": "Citi Zēni",
     "title": "Eat Your Salad",
     "year": 2022,
     "url": "https://www.youtube.com/watch?v=2CMkco3op1Y",
-    "source": "http://www.wikidata.org/entity/Q110901668"
+    "yearVerified": false
   },
   {
     "artist": "Bermudu Divstūris",
-    "title": "Leka",
-    "year": 2014,
-    "url": "https://www.youtube.com/watch?v=MRekPqBNfEo"
+    "title": "Lēkā",
+    "year": 2012,
+    "url": "https://www.youtube.com/watch?v=MRekPqBNfEo",
+    "yearVerified": true
   },
   {
     "artist": "Bermudu Divstūris",
     "title": "Labi!",
     "year": 2011,
-    "url": "https://www.youtube.com/watch?v=I91cD0thYDA"
+    "url": "https://www.youtube.com/watch?v=I91cD0thYDA",
+    "yearVerified": false
   },
   {
-    "artist": "Bermudu Divsturis",
+    "artist": "Bermudu Divstūris",
     "title": "Tuk-Tuk",
     "year": 2016,
-    "url": "https://www.youtube.com/watch?v=wo8Fv4NjjRY"
+    "url": "https://www.youtube.com/watch?v=wo8Fv4NjjRY",
+    "yearVerified": false
   },
   {
-    "artist": "Bermudu Divsturis",
+    "artist": "Bermudu Divstūris",
     "title": "Roku Okeāns",
     "year": 2018,
-    "url": "https://www.youtube.com/watch?v=_yFVOH5gGVU"
+    "url": "https://www.youtube.com/watch?v=_yFVOH5gGVU",
+    "yearVerified": false
   },
   {
     "artist": "Bermudu Divstūris",
     "title": "Ballejam Negulam",
     "year": 2014,
-    "url": "https://www.youtube.com/watch?v=6N6snsO3urg"
+    "url": "https://www.youtube.com/watch?v=6N6snsO3urg",
+    "yearVerified": false
   },
   {
     "artist": "Līvi",
     "title": "Meitene Zeltene",
     "year": 1996,
-    "url": "https://www.youtube.com/watch?v=xR2SCr0wC_0"
+    "url": "https://www.youtube.com/watch?v=xR2SCr0wC_0",
+    "yearVerified": false
   },
   {
     "artist": "Līvi",
     "title": "Dzelzsgriezējs",
     "year": 1988,
-    "url": "https://www.youtube.com/watch?v=lJdQ9NQ0dlo"
+    "url": "https://www.youtube.com/watch?v=lJdQ9NQ0dlo",
+    "yearVerified": false
   },
   {
     "artist": "Līvi",
     "title": "Piedod Man",
     "year": 1997,
-    "url": "https://www.youtube.com/watch?v=vsDJ3PCpKWs"
+    "url": "https://www.youtube.com/watch?v=vsDJ3PCpKWs",
+    "yearVerified": false
   },
   {
     "artist": "Līvi",
     "title": "Zīlīte",
     "year": 1997,
-    "url": "https://www.youtube.com/watch?v=KnIt45VIVFM"
+    "url": "https://www.youtube.com/watch?v=KnIt45VIVFM",
+    "yearVerified": false
   },
   {
     "artist": "Līvi",
     "title": "Saldus saule",
     "year": 1986,
-    "url": "https://www.youtube.com/watch?v=kun8v1GdfBU"
+    "url": "https://www.youtube.com/watch?v=kun8v1GdfBU",
+    "yearVerified": true
   },
   {
     "artist": "Tumsa",
     "title": "Lai Būtu Tā",
     "year": 2001,
-    "url": "https://www.youtube.com/watch?v=Eth6je7W1po"
+    "url": "https://www.youtube.com/watch?v=Eth6je7W1po",
+    "yearVerified": false
   },
   {
     "artist": "Tumsa",
     "title": "Lietus Darzs",
     "year": 2000,
-    "url": "https://www.youtube.com/watch?v=sFbrRd2WobI"
+    "url": "https://www.youtube.com/watch?v=sFbrRd2WobI",
+    "yearVerified": false
   },
   {
     "artist": "Tumsa",
     "title": "Ari Man Ir Sirds",
     "year": 2001,
-    "url": "https://www.youtube.com/watch?v=TnHhUYvNqW4"
+    "url": "https://www.youtube.com/watch?v=TnHhUYvNqW4",
+    "yearVerified": false
   },
   {
     "artist": "Tumsa",
     "title": "Bēdz",
     "year": 2004,
-    "url": "https://www.youtube.com/watch?v=x8a2iHC2_P0"
+    "url": "https://www.youtube.com/watch?v=x8a2iHC2_P0",
+    "yearVerified": false
   },
   {
     "artist": "Tumsa",
     "title": "Ta Nav Lijis",
     "year": 2001,
-    "url": "https://www.youtube.com/watch?v=z3K_MoAs0sA"
+    "url": "https://www.youtube.com/watch?v=z3K_MoAs0sA",
+    "yearVerified": false
   },
   {
     "artist": "Jauns Mēness",
     "title": "Piekūns skrien debesīs",
     "year": 1991,
-    "url": "https://www.youtube.com/watch?v=ZGQXS091_Xw"
-  },
-  {
-    "artist": "Jauns Mēness",
-    "title": "Pie tevis (Live)",
-    "year": 2013,
-    "url": "https://www.youtube.com/watch?v=WfIrzTLGeDE"
+    "url": "https://www.youtube.com/watch?v=ZGQXS091_Xw",
+    "yearVerified": false
   },
   {
     "artist": "Jauns Mēness",
     "title": "Nemanot",
     "year": 2001,
-    "url": "https://www.youtube.com/watch?v=AQ2Nv-s74wc"
+    "url": "https://www.youtube.com/watch?v=AQ2Nv-s74wc",
+    "yearVerified": false
   },
   {
     "artist": "Jauns Mēness",
     "title": "Pajautā man",
     "year": 1998,
-    "url": "https://www.youtube.com/watch?v=pXr-e4EnyC8"
+    "url": "https://www.youtube.com/watch?v=pXr-e4EnyC8",
+    "yearVerified": false
   },
   {
     "artist": "Jauns Mēness",
     "title": "Divatā",
     "year": 1995,
-    "url": "https://www.youtube.com/watch?v=V8ThoUByDdo"
+    "url": "https://www.youtube.com/watch?v=V8ThoUByDdo",
+    "yearVerified": false
   },
   {
     "artist": "Musiqq",
     "title": "Abrakadabra",
     "year": 2009,
-    "url": "https://www.youtube.com/watch?v=8ZfTQUHESnQ"
+    "url": "https://www.youtube.com/watch?v=8ZfTQUHESnQ",
+    "yearVerified": true
   },
   {
     "artist": "Musiqq",
     "title": "Dzīve Izdodas",
     "year": 2010,
-    "url": "https://www.youtube.com/watch?v=EZU3I1YW54Y"
+    "url": "https://www.youtube.com/watch?v=EZU3I1YW54Y",
+    "yearVerified": false
   },
   {
     "artist": "Musiqq",
     "title": "Dari Kā Es",
     "year": 2012,
-    "url": "https://www.youtube.com/watch?v=0QIOOMBmSSw"
+    "url": "https://www.youtube.com/watch?v=0QIOOMBmSSw",
+    "yearVerified": false
   },
   {
     "artist": "Musiqq",
     "title": "Sekundes",
     "year": 2014,
-    "url": "https://www.youtube.com/watch?v=s8tIGXAxvW4"
+    "url": "https://www.youtube.com/watch?v=s8tIGXAxvW4",
+    "yearVerified": false
   },
   {
     "artist": "Musiqq",
     "title": "No 10 - 10",
     "year": 2010,
-    "url": "https://www.youtube.com/watch?v=Jp5KkSA-FLk"
+    "url": "https://www.youtube.com/watch?v=Jp5KkSA-FLk",
+    "yearVerified": false
   },
   {
     "artist": "Dzelzs Vilks",
     "title": "Tās Vēl Nav Beigas",
     "year": 2019,
-    "url": "https://www.youtube.com/watch?v=xsCIRhqeOgQ"
+    "url": "https://www.youtube.com/watch?v=xsCIRhqeOgQ",
+    "yearVerified": false
   },
   {
     "artist": "Dzelzs Vilks",
     "title": "Tu Vilki Nakti",
     "year": 2015,
-    "url": "https://www.youtube.com/watch?v=oRWp9lQF_hw"
+    "url": "https://www.youtube.com/watch?v=oRWp9lQF_hw",
+    "yearVerified": false
   },
   {
     "artist": "Dzelzs Vilks",
     "title": "Klusiet Jauni Klusiet Veci",
     "year": 2008,
-    "url": "https://www.youtube.com/watch?v=DVdmHlaaTFo"
+    "url": "https://www.youtube.com/watch?v=DVdmHlaaTFo",
+    "yearVerified": false
   },
   {
     "artist": "Dzelzs Vilks",
     "title": "Tev Oranži Mati",
     "year": 2004,
-    "url": "https://www.youtube.com/watch?v=JAS8aJWbdzM"
+    "url": "https://www.youtube.com/watch?v=JAS8aJWbdzM",
+    "yearVerified": false
   },
   {
     "artist": "Dzelzs Vilks",
     "title": "Automatiskie Atbildetaji",
     "year": 2015,
-    "url": "https://www.youtube.com/watch?v=jHPV2PJRb8U"
+    "url": "https://www.youtube.com/watch?v=jHPV2PJRb8U",
+    "yearVerified": false
   },
   {
     "artist": "Autobuss Debesīs",
     "title": "Sitiet bungas, mani mīļie",
     "year": 2000,
-    "url": "https://www.youtube.com/watch?v=yakODFibS8w"
+    "url": "https://www.youtube.com/watch?v=yakODFibS8w",
+    "yearVerified": false
   },
   {
     "artist": "Autobuss Debesīs",
     "title": "Es rakstīšu",
     "year": 2001,
-    "url": "https://www.youtube.com/watch?v=T8t_jd-L-Eo"
+    "url": "https://www.youtube.com/watch?v=T8t_jd-L-Eo",
+    "yearVerified": false
   },
   {
     "artist": "Autobuss Debesīs",
     "title": "Viņas soļi ir debesīs",
     "year": 2003,
-    "url": "https://www.youtube.com/watch?v=qzQFaqyB49s"
+    "url": "https://www.youtube.com/watch?v=qzQFaqyB49s",
+    "yearVerified": false
   },
   {
     "artist": "Autobuss Debesīs",
     "title": "Ar Straumēm Uz Jūru",
     "year": 2002,
-    "url": "https://www.youtube.com/watch?v=SLCEOXm-HYw"
+    "url": "https://www.youtube.com/watch?v=SLCEOXm-HYw",
+    "yearVerified": false
   },
   {
     "artist": "Autobuss Debesīs",
     "title": "Tev nebija laika",
     "year": 2002,
-    "url": "https://www.youtube.com/watch?v=zMbLBKS5e5k"
+    "url": "https://www.youtube.com/watch?v=zMbLBKS5e5k",
+    "yearVerified": false
   },
   {
     "artist": "Dons",
     "title": "Tuvums",
     "year": 2025,
-    "url": "https://www.youtube.com/watch?v=SHx_bVwGO7o"
+    "url": "https://www.youtube.com/watch?v=SHx_bVwGO7o",
+    "yearVerified": false
   },
   {
     "artist": "Mixeri",
     "title": "Esi Reāls",
     "year": 1997,
-    "url": "https://www.youtube.com/watch?v=m_OuJOQDq4w"
+    "url": "https://www.youtube.com/watch?v=m_OuJOQDq4w",
+    "yearVerified": false
   },
   {
     "artist": "Mixeri",
     "title": "Būs Savādāk",
     "year": 1997,
-    "url": "https://www.youtube.com/watch?v=vCrtGY-mA7c"
+    "url": "https://www.youtube.com/watch?v=vCrtGY-mA7c",
+    "yearVerified": false
   },
   {
     "artist": "Mixeri",
     "title": "Neaizliedz Sev Neko",
     "year": 1999,
-    "url": "https://www.youtube.com/watch?v=cLmKyUxwC1c"
+    "url": "https://www.youtube.com/watch?v=cLmKyUxwC1c",
+    "yearVerified": false
   },
   {
     "artist": "Mixeri",
     "title": "Dzen Mani Prom",
     "year": 1997,
-    "url": "https://www.youtube.com/watch?v=CeH0UDnr1Cc"
+    "url": "https://www.youtube.com/watch?v=CeH0UDnr1Cc",
+    "yearVerified": false
   },
   {
     "artist": "Mixeri",
     "title": "Jautājums",
     "year": 1999,
-    "url": "https://www.youtube.com/watch?v=wl2qOqDDpa0"
+    "url": "https://www.youtube.com/watch?v=wl2qOqDDpa0",
+    "yearVerified": false
   },
   {
     "artist": "Tranzīts",
     "title": "Strauts",
     "year": 2004,
-    "url": "https://www.youtube.com/watch?v=Z6SBRHzLyoY"
+    "url": "https://www.youtube.com/watch?v=Z6SBRHzLyoY",
+    "yearVerified": false
   },
   {
     "artist": "Tranzīts",
     "title": "Cik ilgi",
     "year": 2001,
-    "url": "https://www.youtube.com/watch?v=kWJpZ7RVO0g"
+    "url": "https://www.youtube.com/watch?v=kWJpZ7RVO0g",
+    "yearVerified": false
   },
   {
     "artist": "Tranzīts",
     "title": "Nezvani vairs",
     "year": 2001,
-    "url": "https://www.youtube.com/watch?v=w_4Z0TtzN7c"
+    "url": "https://www.youtube.com/watch?v=w_4Z0TtzN7c",
+    "yearVerified": false
   },
   {
     "artist": "Tranzīts",
     "title": "Atkal viens",
     "year": 2001,
-    "url": "https://www.youtube.com/watch?v=l2aK_7aUXAw"
+    "url": "https://www.youtube.com/watch?v=l2aK_7aUXAw",
+    "yearVerified": false
   },
   {
     "artist": "Tranzīts",
     "title": "Visu vai neko",
     "year": 1999,
-    "url": "https://www.youtube.com/watch?v=3MInCM-7m0I"
-  },
-  {
-    "artist": "Imants Kalniņš",
-    "title": "Virs galvas mūžīgs piena ceļš (Fināla dziesma) [Instrumentālais pavadījums]",
-    "year": 2021,
-    "url": "https://www.youtube.com/watch?v=wUjHLeimYLc"
-  },
-  {
-    "artist": "Imants Kalniņš",
-    "title": "Liedagā (feat. Zigfrīds Muktupāvels)",
-    "year": 2005,
-    "url": "https://www.youtube.com/watch?v=ybBfH3ypLt0"
+    "url": "https://www.youtube.com/watch?v=3MInCM-7m0I",
+    "yearVerified": false
   },
   {
     "artist": "Imants Kalniņš",
     "title": "Dūdieviņš (feat. Aigars Grāvers)",
     "year": 2001,
-    "url": "https://www.youtube.com/watch?v=JNrFXn2o3ms"
-  },
-  {
-    "artist": "Imants Kalniņš",
-    "title": "Tauriņa samtainā smarža (feat. Zigfrīds Muktupāvels)",
-    "year": 2006,
-    "url": "https://www.youtube.com/watch?v=DnWCNC68KAs"
+    "url": "https://www.youtube.com/watch?v=JNrFXn2o3ms",
+    "yearVerified": false
   },
   {
     "artist": "Imants Kalniņš",
     "title": "Buramdziesmiņa (feat. Agnese Barone)",
     "year": 2006,
-    "url": "https://www.youtube.com/watch?v=ta_mnFIm2fg"
-  },
-  {
-    "artist": "The Sound Poets",
-    "title": "Kalniem Pāri",
-    "year": 2013,
-    "url": "https://www.youtube.com/watch?v=BNvyeBHRek0"
+    "url": "https://www.youtube.com/watch?v=ta_mnFIm2fg",
+    "yearVerified": false
   },
   {
     "artist": "The Sound Poets",
     "title": "Emīlija",
     "year": 2011,
-    "url": "https://www.youtube.com/watch?v=TXjcPyaI2X4"
+    "url": "https://www.youtube.com/watch?v=TXjcPyaI2X4",
+    "yearVerified": false
   },
   {
     "artist": "The Sound Poets",
     "title": "Mēģini Vēl",
     "year": 2013,
-    "url": "https://www.youtube.com/watch?v=Fmz6Cnv2kus"
+    "url": "https://www.youtube.com/watch?v=Fmz6Cnv2kus",
+    "yearVerified": false
   },
   {
     "artist": "The Sound Poets",
     "title": "Nāc Līdzās",
     "year": 2013,
-    "url": "https://www.youtube.com/watch?v=4HOR4SBmaIQ"
+    "url": "https://www.youtube.com/watch?v=4HOR4SBmaIQ",
+    "yearVerified": false
   },
   {
     "artist": "The Sound Poets",
     "title": "Tavs Stāsts",
     "year": 2013,
-    "url": "https://www.youtube.com/watch?v=eU-qCSGZZEY"
+    "url": "https://www.youtube.com/watch?v=eU-qCSGZZEY",
+    "yearVerified": false
   },
   {
     "artist": "Lauris Reiniks",
     "title": "Sirds Sadeg Neparasti",
     "year": 2002,
-    "url": "https://www.youtube.com/watch?v=f38axZor84E"
+    "url": "https://www.youtube.com/watch?v=f38axZor84E",
+    "yearVerified": false
   },
   {
     "artist": "Lauris Reiniks",
     "title": "Es skrienu",
     "year": 2010,
-    "url": "https://www.youtube.com/watch?v=dG8QJAM059I"
+    "url": "https://www.youtube.com/watch?v=dG8QJAM059I",
+    "yearVerified": false
   },
   {
     "artist": "Lauris Reiniks",
     "title": "Stāsti man",
     "year": 2010,
-    "url": "https://www.youtube.com/watch?v=NMG-FGd6bJI"
+    "url": "https://www.youtube.com/watch?v=NMG-FGd6bJI",
+    "yearVerified": false
   },
   {
     "artist": "Lauris Reiniks",
     "title": "Rīts pieneņpūkās",
     "year": 2010,
-    "url": "https://www.youtube.com/watch?v=nHA-9VoKo4s"
+    "url": "https://www.youtube.com/watch?v=nHA-9VoKo4s",
+    "yearVerified": false
   },
   {
     "artist": "Ainars Mielavs",
     "title": "Atpogā manu kreklu",
     "year": 2000,
-    "url": "https://www.youtube.com/watch?v=wwp5d8yjgQc"
+    "url": "https://www.youtube.com/watch?v=wwp5d8yjgQc",
+    "yearVerified": false
   },
   {
     "artist": "Ainars Mielavs",
     "title": "Tu mani dzen",
     "year": 1999,
-    "url": "https://www.youtube.com/watch?v=OTuq1ez_sDo"
+    "url": "https://www.youtube.com/watch?v=OTuq1ez_sDo",
+    "yearVerified": false
   },
   {
     "artist": "Ainars Mielavs & Pārcēlāji",
     "title": "Pāri jumtiem lido kaijas",
     "year": 2005,
-    "url": "https://www.youtube.com/watch?v=pUlG5shPaJY"
+    "url": "https://www.youtube.com/watch?v=pUlG5shPaJY",
+    "yearVerified": false
   },
   {
     "artist": "Labvēlīgais Tips",
     "title": "Alumīnija cūka",
     "year": 1995,
-    "url": "https://www.youtube.com/watch?v=MadBllR01TQ"
+    "url": "https://www.youtube.com/watch?v=MadBllR01TQ",
+    "yearVerified": false
   },
   {
     "artist": "Labvēlīgais Tips",
     "title": "Frāzes",
     "year": 2017,
-    "url": "https://www.youtube.com/watch?v=HUKVUb0VaQs"
+    "url": "https://www.youtube.com/watch?v=HUKVUb0VaQs",
+    "yearVerified": false
   },
   {
     "artist": "Labvēlīgais Tips",
-    "title": "Tukšu tačku",
+    "title": "Tukšu tačku",
     "year": 2022,
-    "url": "https://www.youtube.com/watch?v=KZZjPSWtY-4"
+    "url": "https://www.youtube.com/watch?v=KZZjPSWtY-4",
+    "yearVerified": false
   },
   {
     "artist": "Labvēlīgais Tips",
     "title": "Tu Saki Jā",
     "year": 1999,
-    "url": "https://www.youtube.com/watch?v=apijYIffiHI"
+    "url": "https://www.youtube.com/watch?v=apijYIffiHI",
+    "yearVerified": false
   },
   {
     "artist": "IGO",
     "title": "Meitenei Kafejnīcā",
     "year": 1998,
-    "url": "https://www.youtube.com/watch?v=LyoIJeWvw9Q"
+    "url": "https://www.youtube.com/watch?v=LyoIJeWvw9Q",
+    "yearVerified": false
   },
   {
-    "artist": "Perkons",
+    "artist": "Pērkons",
     "title": "Pie Baltas Lapas",
     "year": 1994,
-    "url": "https://www.youtube.com/watch?v=XTB73JLIGNc"
+    "url": "https://www.youtube.com/watch?v=XTB73JLIGNc",
+    "yearVerified": false
   },
   {
-    "artist": "Perkons",
+    "artist": "Pērkons",
     "title": "Mēs Pārtiekam Viens No Otra",
-    "year": 1990,
-    "url": "https://www.youtube.com/watch?v=dKv4exGHvqw"
+    "year": 1989,
+    "url": "https://www.youtube.com/watch?v=dKv4exGHvqw",
+    "yearVerified": false
   },
   {
-    "artist": "Perkons",
+    "artist": "Pērkons",
     "title": "Gandrīz Tautasdziesma",
     "year": 1996,
-    "url": "https://www.youtube.com/watch?v=oqj7raNt2l4"
+    "url": "https://www.youtube.com/watch?v=oqj7raNt2l4",
+    "yearVerified": false
   },
   {
     "artist": "Ivo Fomins",
     "title": "Nekas",
     "year": 2004,
-    "url": "https://www.youtube.com/watch?v=d9PUqDBK6f0"
+    "url": "https://www.youtube.com/watch?v=d9PUqDBK6f0",
+    "yearVerified": false
   },
   {
     "artist": "Ivo Fomins",
     "title": "Šodien",
     "year": 2015,
-    "url": "https://www.youtube.com/watch?v=ZAovfD4gn_c"
+    "url": "https://www.youtube.com/watch?v=ZAovfD4gn_c",
+    "yearVerified": false
   },
   {
     "artist": "Ivo Fomins",
     "title": "Lai jau deg",
     "year": 2020,
-    "url": "https://www.youtube.com/watch?v=8hRWVdghy04"
+    "url": "https://www.youtube.com/watch?v=8hRWVdghy04",
+    "yearVerified": false
   },
   {
     "artist": "Ivo Fomins",
     "title": "Satīties, sapīties",
     "year": 2018,
-    "url": "https://www.youtube.com/watch?v=ViGDHOgCb0M"
+    "url": "https://www.youtube.com/watch?v=ViGDHOgCb0M",
+    "yearVerified": false
   },
   {
     "artist": "Ivo Fomins",
     "title": "Melna Saule",
     "year": 2008,
-    "url": "https://www.youtube.com/watch?v=mr6Su4iXEXI"
+    "url": "https://www.youtube.com/watch?v=mr6Su4iXEXI",
+    "yearVerified": false
   },
   {
     "artist": "100 Debija",
     "title": "Man Dimantu Nav",
     "year": 1995,
-    "url": "https://www.youtube.com/watch?v=Agd_Wc7JhPE"
+    "url": "https://www.youtube.com/watch?v=Agd_Wc7JhPE",
+    "yearVerified": false
   },
   {
     "artist": "100 Debija",
     "title": "Kā Viņa Mani Mīl",
     "year": 1998,
-    "url": "https://www.youtube.com/watch?v=2o-_ceTYKbk"
+    "url": "https://www.youtube.com/watch?v=2o-_ceTYKbk",
+    "yearVerified": false
   },
   {
     "artist": "100 Debija",
     "title": "Netici Tam",
     "year": 1994,
-    "url": "https://www.youtube.com/watch?v=RtMSTbXGayU"
+    "url": "https://www.youtube.com/watch?v=RtMSTbXGayU",
+    "yearVerified": false
   },
   {
     "artist": "100 Debija",
     "title": "Tāds Esmu Es",
     "year": 1995,
-    "url": "https://www.youtube.com/watch?v=4P93zGYT1Wc"
-  },
-  {
-    "artist": "GACHO",
-    "title": "Mūžam jauns (Acoustic Live)",
-    "year": 2014,
-    "url": "https://www.youtube.com/watch?v=kNkgXBX8uxk"
+    "url": "https://www.youtube.com/watch?v=4P93zGYT1Wc",
+    "yearVerified": false
   },
   {
     "artist": "Raimonds Pauls & Ingus Pētersons",
     "title": "Varavīksne",
     "year": 2005,
-    "url": "https://www.youtube.com/watch?v=pVd6-XRd3KQ"
+    "url": "https://www.youtube.com/watch?v=pVd6-XRd3KQ",
+    "yearVerified": false
   },
   {
     "artist": "Ingus Pētersons",
     "title": "Akas",
     "year": 2005,
-    "url": "https://www.youtube.com/watch?v=s9CSBO06_70"
-  },
-  {
-    "artist": "Ingus Pētersons",
-    "title": "Vindsērfings (Reverss ReFunk Edit)",
-    "year": 2010,
-    "url": "https://www.youtube.com/watch?v=PFjQd-sl_sU"
+    "url": "https://www.youtube.com/watch?v=s9CSBO06_70",
+    "yearVerified": false
   },
   {
     "artist": "Ingus Pētersons",
     "title": "No Nakts Uz Rītu",
-    "year": 2005,
-    "url": "https://www.youtube.com/watch?v=BJDzgWGEUvo"
+    "year": 1979,
+    "url": "https://www.youtube.com/watch?v=BJDzgWGEUvo",
+    "yearVerified": false
   },
   {
     "artist": "Bet Bet",
     "title": "Mana Mīļā Meitene",
     "year": 1992,
-    "url": "https://www.youtube.com/watch?v=W9Ose8Hgo4M"
+    "url": "https://www.youtube.com/watch?v=W9Ose8Hgo4M",
+    "yearVerified": false
   },
   {
     "artist": "Bet Bet",
     "title": "Pieklauvē",
     "year": 1991,
-    "url": "https://www.youtube.com/watch?v=dABT8OkeOYI"
+    "url": "https://www.youtube.com/watch?v=dABT8OkeOYI",
+    "yearVerified": false
   },
   {
     "artist": "Bet Bet",
     "title": "Aizvējā",
     "year": 1992,
-    "url": "https://www.youtube.com/watch?v=_-W7Jbseo9A"
+    "url": "https://www.youtube.com/watch?v=_-W7Jbseo9A",
+    "yearVerified": false
   },
   {
     "artist": "Rassell",
     "title": "Ja Vien Esi Tu (feat. Sabīne Berezina)",
-    "year": 2016,
-    "url": "https://www.youtube.com/watch?v=BfbYbZwqTvg"
+    "year": 2013,
+    "url": "https://www.youtube.com/watch?v=BfbYbZwqTvg",
+    "yearVerified": true
   },
   {
     "artist": "Rassell & Sabīne Berezina",
     "title": "Dzīvo Brīvi",
     "year": 2012,
-    "url": "https://www.youtube.com/watch?v=j-X-5M3mfiM"
+    "url": "https://www.youtube.com/watch?v=j-X-5M3mfiM",
+    "yearVerified": false
   },
   {
     "artist": "Edgars Liepiņš",
     "title": "Lācītis",
-    "year": 1995,
-    "url": "https://www.youtube.com/watch?v=RwX2UAAgrkA"
+    "year": 1979,
+    "url": "https://www.youtube.com/watch?v=RwX2UAAgrkA",
+    "yearVerified": false
   },
   {
     "artist": "Edgars Liepiņš",
     "title": "Trīs runči",
-    "year": 1995,
-    "url": "https://www.youtube.com/watch?v=pyBBcPdQghA"
+    "year": 1979,
+    "url": "https://www.youtube.com/watch?v=pyBBcPdQghA",
+    "yearVerified": false
   },
   {
     "artist": "Edgars Liepiņš",
     "title": "Tāpēc jau, ka nevar zināt kāpēc...",
-    "year": 1995,
-    "url": "https://www.youtube.com/watch?v=hmD8aE_aUeM"
+    "year": 1979,
+    "url": "https://www.youtube.com/watch?v=hmD8aE_aUeM",
+    "yearVerified": false
   },
   {
     "artist": "Putnu Balle",
-    "title": "Spārni un vējš",
+    "title": "Spārni un vējš",
     "year": 2005,
-    "url": "https://www.youtube.com/watch?v=0Z8yZ6aPZuw"
+    "url": "https://www.youtube.com/watch?v=0Z8yZ6aPZuw",
+    "yearVerified": false
   },
   {
     "artist": "Putnu Balle",
     "title": "Sapņu Pārdevējs",
     "year": 2004,
-    "url": "https://www.youtube.com/watch?v=YRhoCOSZMFc"
+    "url": "https://www.youtube.com/watch?v=YRhoCOSZMFc",
+    "yearVerified": false
   },
   {
     "artist": "Putnu Balle",
     "title": "Sauc Palīgā",
     "year": 2004,
-    "url": "https://www.youtube.com/watch?v=NNx3saHhgs8"
+    "url": "https://www.youtube.com/watch?v=NNx3saHhgs8",
+    "yearVerified": false
   },
   {
     "artist": "Turaidas Roze",
     "title": "Svētku Diena",
     "year": 1986,
-    "url": "https://www.youtube.com/watch?v=YYThBONBoFQ"
+    "url": "https://www.youtube.com/watch?v=YYThBONBoFQ",
+    "yearVerified": false
   },
   {
     "artist": "Turaidas Roze, Imants Kalniņš, Uģis Roze & Knuts Skujenieks",
-    "title": "Rīta serenāde (Trubadūrs)",
+    "title": "Rīta serenāde (Trubadūrs)",
     "year": 2010,
-    "url": "https://www.youtube.com/watch?v=qLnJj1KN8Mg"
-  },
-  {
-    "artist": "Turaidas Roze",
-    "title": "Nelaid, Māte, Bērnus Mežā",
-    "year": 2010,
-    "url": "https://www.youtube.com/watch?v=xZbA_RxdKX0"
+    "url": "https://www.youtube.com/watch?v=qLnJj1KN8Mg",
+    "yearVerified": false
   },
   {
     "artist": "Instrumenti",
     "title": "Apest Tevi",
-    "year": 2011,
-    "url": "https://www.youtube.com/watch?v=f_pU7Nud93s"
+    "year": 2009,
+    "url": "https://www.youtube.com/watch?v=f_pU7Nud93s",
+    "yearVerified": true
   },
   {
     "artist": "Instrumenti",
     "title": "Zemeslodes",
-    "year": 2011,
-    "url": "https://www.youtube.com/watch?v=9wPgfkEzAw4"
+    "year": 2009,
+    "url": "https://www.youtube.com/watch?v=9wPgfkEzAw4",
+    "yearVerified": true
   },
   {
     "artist": "Instrumenti",
     "title": "Born to Die",
     "year": 2011,
-    "url": "https://www.youtube.com/watch?v=q8IzWO99VEI"
+    "url": "https://www.youtube.com/watch?v=q8IzWO99VEI",
+    "yearVerified": false
   },
   {
     "artist": "Apvedceļš",
     "title": "Zemenes",
     "year": 2002,
-    "url": "https://www.youtube.com/watch?v=ajE_d4c7NpY"
+    "url": "https://www.youtube.com/watch?v=ajE_d4c7NpY",
+    "yearVerified": false
   },
   {
     "artist": "Apvedceļš",
     "title": "Puika",
     "year": 2002,
-    "url": "https://www.youtube.com/watch?v=EsDDJdaTE_w"
-  },
-  {
-    "artist": "Linga",
-    "title": "Gan",
-    "year": 2008,
-    "url": "https://www.youtube.com/watch?v=uz0y1dU_uZA"
+    "url": "https://www.youtube.com/watch?v=EsDDJdaTE_w",
+    "yearVerified": false
   },
   {
     "artist": "Linga",
     "title": "Nāc Dejot",
     "year": 1998,
-    "url": "https://www.youtube.com/watch?v=LCq-VAlS-qA"
+    "url": "https://www.youtube.com/watch?v=LCq-VAlS-qA",
+    "yearVerified": false
   },
   {
     "artist": "Linga",
     "title": "Tur es dzēru",
     "year": 2000,
-    "url": "https://www.youtube.com/watch?v=o1i8vpOP5jU"
+    "url": "https://www.youtube.com/watch?v=o1i8vpOP5jU",
+    "yearVerified": false
   },
   {
     "artist": "Menuets",
     "title": "Dzeguzes Balss",
     "year": 1979,
-    "url": "https://www.youtube.com/watch?v=Ib-bnS8rxA8"
+    "url": "https://www.youtube.com/watch?v=Ib-bnS8rxA8",
+    "yearVerified": false
   },
   {
     "artist": "Eolika",
-    "title": "Pasaule, Pasaulīt",
+    "title": "Pasaule, Pasaulīt",
     "year": 1985,
-    "url": "https://www.youtube.com/watch?v=lv-4lz61OJU"
+    "url": "https://www.youtube.com/watch?v=lv-4lz61OJU",
+    "yearVerified": false
   },
   {
     "artist": "Eolika",
-    "title": "Zemeņu Lauks",
+    "title": "Zemeņu Lauks",
     "year": 1985,
-    "url": "https://www.youtube.com/watch?v=Dui9FWlOoLo"
+    "url": "https://www.youtube.com/watch?v=Dui9FWlOoLo",
+    "yearVerified": false
   },
   {
     "artist": "Eolika",
     "title": "Es Neesmu Džeina Fonda",
     "year": 2010,
-    "url": "https://www.youtube.com/watch?v=-fEdD3BBEeY"
+    "url": "https://www.youtube.com/watch?v=-fEdD3BBEeY",
+    "yearVerified": false
   },
   {
     "artist": "Mirdza Zīvere",
     "title": "Lūgums",
     "year": 1984,
-    "url": "https://www.youtube.com/watch?v=EkgYa_UAFAY"
-  },
-  {
-    "artist": "Carnival Youth",
-    "title": "Dzeguzes balss",
-    "year": 1979,
-    "url": "https://www.youtube.com/watch?v=3cB_9AMyaEI"
+    "url": "https://www.youtube.com/watch?v=EkgYa_UAFAY",
+    "yearVerified": false
   },
   {
     "artist": "Carnival Youth",
     "title": "Never Have Enough",
     "year": 2013,
-    "url": "https://www.youtube.com/watch?v=KbKV-jCjlaI"
+    "url": "https://www.youtube.com/watch?v=KbKV-jCjlaI",
+    "yearVerified": false
   },
   {
     "artist": "Carnival Youth",
     "title": "Octopus",
     "year": 2014,
-    "url": "https://www.youtube.com/watch?v=9SY_12coavE"
+    "url": "https://www.youtube.com/watch?v=9SY_12coavE",
+    "yearVerified": false
   },
   {
     "artist": "Jūdas graši",
     "title": "Darbs Dara Brīvu",
     "year": 2014,
-    "url": "https://www.youtube.com/watch?v=nHAvD9xtr58"
-  },
-  {
-    "artist": "Jūdas graši",
-    "title": "Šodien Iešu Dirst",
-    "year": 2004,
-    "url": "https://www.youtube.com/watch?v=qG1Bpc7fer8"
+    "url": "https://www.youtube.com/watch?v=nHAvD9xtr58",
+    "yearVerified": false
   },
   {
     "artist": "Lauku muzikanti",
     "title": "To jau nezin neviens (feat. Paula Kiete)",
     "year": 2002,
-    "url": "https://www.youtube.com/watch?v=moQGSfxybB4"
+    "url": "https://www.youtube.com/watch?v=moQGSfxybB4",
+    "yearVerified": false
   },
   {
     "artist": "Lauku muzikanti",
     "title": "Dzirkstošais vīns",
     "year": 2002,
-    "url": "https://www.youtube.com/watch?v=FajteZcVN-E"
+    "url": "https://www.youtube.com/watch?v=FajteZcVN-E",
+    "yearVerified": false
   },
   {
     "artist": "Jumprava",
     "title": "Ziemeļmeita",
     "year": 1988,
-    "url": "https://www.youtube.com/watch?v=BZM5g8kxTCY"
+    "url": "https://www.youtube.com/watch?v=BZM5g8kxTCY",
+    "yearVerified": false
   },
   {
     "artist": "Jumprava",
     "title": "Stacijā",
     "year": 2005,
-    "url": "https://www.youtube.com/watch?v=41C7BN6U498"
+    "url": "https://www.youtube.com/watch?v=41C7BN6U498",
+    "yearVerified": false
   },
   {
-    "artist": "Astro'n'out",
-    "title": "Daļa Rīgas (Live at Palladium, 2012)",
-    "year": 2022,
-    "url": "https://www.youtube.com/watch?v=pOQ-E4Hmt1k"
-  },
-  {
-    "artist": "Astro'n'out",
-    "title": "Dive (Tommy U & Tob Luii Remix)",
-    "year": 2014,
-    "url": "https://www.youtube.com/watch?v=8G3ozLELS_c"
-  },
-  {
-    "artist": "Z - Scars",
+    "artist": "Z-Scars",
     "title": "Ja Tu Esi Viens",
     "year": 2003,
-    "url": "https://www.youtube.com/watch?v=ZuKGjaR2RVw"
+    "url": "https://www.youtube.com/watch?v=ZuKGjaR2RVw",
+    "yearVerified": false
   },
   {
     "artist": "Z-Scars",
     "title": "Tu Tuvojies Sev",
     "year": 2003,
-    "url": "https://www.youtube.com/watch?v=TVRFV1r4boQ"
+    "url": "https://www.youtube.com/watch?v=TVRFV1r4boQ",
+    "yearVerified": false
   },
   {
     "artist": "Opus Pro",
     "title": "Rozā Lietus",
     "year": 1996,
-    "url": "https://www.youtube.com/watch?v=ANqsGTuPI9c"
+    "url": "https://www.youtube.com/watch?v=ANqsGTuPI9c",
+    "yearVerified": false
   },
   {
     "artist": "Opus Pro",
     "title": "Šonakt",
     "year": 2015,
-    "url": "https://www.youtube.com/watch?v=yWd-_TXX-D0"
+    "url": "https://www.youtube.com/watch?v=yWd-_TXX-D0",
+    "yearVerified": false
   },
   {
     "artist": "Kaspars Dimiters",
     "title": "Mana neveiksminiece",
     "year": 2004,
-    "url": "https://www.youtube.com/watch?v=tRY4oqDQ-Fo"
+    "url": "https://www.youtube.com/watch?v=tRY4oqDQ-Fo",
+    "yearVerified": false
   },
   {
     "artist": "Kaspars Dimiters",
     "title": "Glāze Ūdens",
     "year": 2005,
-    "url": "https://www.youtube.com/watch?v=trs-IE6y5R0"
+    "url": "https://www.youtube.com/watch?v=trs-IE6y5R0",
+    "yearVerified": false
   },
   {
     "artist": "Raimonds Pauls & Žoržs Siksna",
     "title": "Muļķe sirds",
     "year": 1980,
-    "url": "https://www.youtube.com/watch?v=rH6KkF-JCgo"
+    "url": "https://www.youtube.com/watch?v=rH6KkF-JCgo",
+    "yearVerified": false
   },
   {
     "artist": "Žoržs Siksna",
     "title": "Vālodzīte",
     "year": 1981,
-    "url": "https://www.youtube.com/watch?v=RnxMVKHa1NM"
+    "url": "https://www.youtube.com/watch?v=RnxMVKHa1NM",
+    "yearVerified": false
   },
   {
     "artist": "Favorīts & AIVIS",
-    "title": "Vardīte",
+    "title": "Vardīte",
     "year": 1999,
-    "url": "https://www.youtube.com/watch?v=-PK4YSOy4GY"
+    "url": "https://www.youtube.com/watch?v=-PK4YSOy4GY",
+    "yearVerified": false
   },
   {
     "artist": "Fomins & Kleins",
     "title": "Kur Esi Tu",
     "year": 2002,
-    "url": "https://www.youtube.com/watch?v=lJU-zS1l5k0"
+    "url": "https://www.youtube.com/watch?v=lJU-zS1l5k0",
+    "yearVerified": false
   },
   {
     "artist": "Fomins & Kleins",
     "title": "Dziesma par laimi",
     "year": 2004,
     "url": "https://www.youtube.com/watch?v=kuIfZj4bIxs",
-    "source": "http://www.wikidata.org/entity/Q4810878"
+    "yearVerified": false
   },
   {
     "artist": "Rassell & Samanta Tīna",
     "title": "Esi Man Klāt",
     "year": 2012,
-    "url": "https://www.youtube.com/watch?v=icD1gWsBWSM"
+    "url": "https://www.youtube.com/watch?v=icD1gWsBWSM",
+    "yearVerified": false
   },
   {
     "artist": "Nora Bumbiere",
     "title": "Atvadas vasarai",
     "year": 1970,
-    "url": "https://www.youtube.com/watch?v=K9nOoyw-euA"
+    "url": "https://www.youtube.com/watch?v=K9nOoyw-euA",
+    "yearVerified": false
   },
   {
     "artist": "Nora Bumbiere",
     "title": "Ūdensnesējs",
-    "year": 1995,
-    "url": "https://www.youtube.com/watch?v=sFJQU-usmm0"
+    "year": 1972,
+    "url": "https://www.youtube.com/watch?v=sFJQU-usmm0",
+    "yearVerified": true
   },
   {
     "artist": "Intars Busulis",
     "title": "Brīvdiena",
     "year": 2008,
-    "url": "https://www.youtube.com/watch?v=voUGRyWa2bg"
+    "url": "https://www.youtube.com/watch?v=voUGRyWa2bg",
+    "yearVerified": false
   },
   {
     "artist": "Intars Busulis",
     "title": "Miglas Rīts",
     "year": 2016,
-    "url": "https://www.youtube.com/watch?v=f508Q0WUwF4"
-  },
-  {
-    "artist": "Zigfrīds Muktupāvels",
-    "title": "Tautas laiks",
-    "year": 1972,
-    "url": "https://www.youtube.com/watch?v=pb_8acO7naY"
+    "url": "https://www.youtube.com/watch?v=f508Q0WUwF4",
+    "yearVerified": false
   },
   {
     "artist": "Edvards Strazdiņš",
     "title": "Uz Tukumu pēc smukuma",
     "year": 2024,
-    "url": "https://www.youtube.com/watch?v=8TKxiIt4qbA"
+    "url": "https://www.youtube.com/watch?v=8TKxiIt4qbA",
+    "yearVerified": false
   },
   {
     "artist": "Edvards Strazdiņš",
     "title": "Mans vecais Audi",
     "year": 2024,
-    "url": "https://www.youtube.com/watch?v=6_R0_Ny3h6I"
+    "url": "https://www.youtube.com/watch?v=6_R0_Ny3h6I",
+    "yearVerified": false
   },
   {
     "artist": "Pienvedēja piedzīvojumi",
     "title": "Sen, sen",
     "year": 1997,
-    "url": "https://www.youtube.com/watch?v=wBq6WOVe86I"
+    "url": "https://www.youtube.com/watch?v=wBq6WOVe86I",
+    "yearVerified": false
   },
   {
     "artist": "Pienvedēja piedzīvojumi",
     "title": "Tu un Es",
     "year": 2004,
-    "url": "https://www.youtube.com/watch?v=YSpjatBsvM0"
+    "url": "https://www.youtube.com/watch?v=YSpjatBsvM0",
+    "yearVerified": false
   },
   {
     "artist": "JJ LUSH",
     "title": "Manā Virzienā (feat. LIIWIA)",
     "year": 2020,
-    "url": "https://www.youtube.com/watch?v=KJY9A2b2TSI"
+    "url": "https://www.youtube.com/watch?v=KJY9A2b2TSI",
+    "yearVerified": false
   },
   {
     "artist": "Dons",
     "title": "Salauzta Sirds (feat. Ozols)",
     "year": 2018,
-    "url": "https://www.youtube.com/watch?v=FCtGqh9rOBg"
+    "url": "https://www.youtube.com/watch?v=FCtGqh9rOBg",
+    "yearVerified": false
   },
   {
     "artist": "Detlef",
     "title": "Stils Nevainīgs",
     "year": 2004,
-    "url": "https://www.youtube.com/watch?v=zpcmB9n7llA"
+    "url": "https://www.youtube.com/watch?v=zpcmB9n7llA",
+    "yearVerified": false
   },
   {
     "artist": "Bruģis",
     "title": "Kaija",
     "year": 2001,
-    "url": "https://www.youtube.com/watch?v=v7owfq1BIhk"
+    "url": "https://www.youtube.com/watch?v=v7owfq1BIhk",
+    "yearVerified": false
   },
   {
-    "artist": "Janis Stibelis",
+    "artist": "Jānis Stībelis",
     "title": "Es Tikai Smejos",
     "year": 2011,
-    "url": "https://www.youtube.com/watch?v=PyXE828PDP8"
+    "url": "https://www.youtube.com/watch?v=PyXE828PDP8",
+    "yearVerified": false
   },
   {
     "artist": "Metronoms",
     "title": "Nāk Nakts!",
     "year": 2005,
-    "url": "https://www.youtube.com/watch?v=-OwDdEwgAes"
+    "url": "https://www.youtube.com/watch?v=-OwDdEwgAes",
+    "yearVerified": false
   },
   {
     "artist": "Zelli",
     "title": "Rudzupuķes",
     "year": 1999,
-    "url": "https://www.youtube.com/watch?v=Iqd0d6HaXnc"
+    "url": "https://www.youtube.com/watch?v=Iqd0d6HaXnc",
+    "yearVerified": false
   },
   {
     "artist": "Otra puse",
     "title": "Uzzīmē Mani (feat. Antra Stafecka)",
     "year": 2013,
-    "url": "https://www.youtube.com/watch?v=V6rubHyoUzQ"
+    "url": "https://www.youtube.com/watch?v=V6rubHyoUzQ",
+    "yearVerified": false
   },
   {
     "artist": "Harijs Spanovskis & Raimonds Pauls",
     "title": "Trīs Lietas",
     "year": 2001,
-    "url": "https://www.youtube.com/watch?v=d6bKZkr175A"
+    "url": "https://www.youtube.com/watch?v=d6bKZkr175A",
+    "yearVerified": false
   },
   {
     "artist": "Reigani",
     "title": "Es Eju Kost",
     "year": 2000,
-    "url": "https://www.youtube.com/watch?v=LfgVQfMoSYA"
+    "url": "https://www.youtube.com/watch?v=LfgVQfMoSYA",
+    "yearVerified": false
   },
   {
     "artist": "Olga Rajecka",
     "title": "Kad Man Vairs Nebūs 16 (Won't Have 16 Anymore)",
     "year": 2012,
-    "url": "https://www.youtube.com/watch?v=vRMdYJBi0Ck"
+    "url": "https://www.youtube.com/watch?v=vRMdYJBi0Ck",
+    "yearVerified": false
   },
   {
     "artist": "Normunds Rutulis",
     "title": "Rozā",
     "year": 2010,
-    "url": "https://www.youtube.com/watch?v=f6M4jySFeSA"
+    "url": "https://www.youtube.com/watch?v=f6M4jySFeSA",
+    "yearVerified": false
   },
   {
     "artist": "Ingus Ulmanis & Aigars Voitišķis",
     "title": "Pārsteigums",
     "year": 2002,
-    "url": "https://www.youtube.com/watch?v=S0S51wHuSaA"
+    "url": "https://www.youtube.com/watch?v=S0S51wHuSaA",
+    "yearVerified": false
   },
   {
     "artist": "Aigars Grāvers",
     "title": "Dūdieviņš",
     "year": 2005,
-    "url": "https://www.youtube.com/watch?v=7RoKZ31GjY0"
+    "url": "https://www.youtube.com/watch?v=7RoKZ31GjY0",
+    "yearVerified": false
   },
   {
     "artist": "Raimonds Pauls, Inversija & Viktors Lapčenoks",
     "title": "Kad saule aiziet",
     "year": 1986,
-    "url": "https://www.youtube.com/watch?v=x_i26n62m34"
+    "url": "https://www.youtube.com/watch?v=x_i26n62m34",
+    "yearVerified": false
   },
   {
     "artist": "Liepājas brāļi",
     "title": "Tikai Tā!",
     "year": 1988,
-    "url": "https://www.youtube.com/watch?v=R2zOu4gPflU"
+    "url": "https://www.youtube.com/watch?v=R2zOu4gPflU",
+    "yearVerified": false
   },
   {
     "artist": "Liene somase",
     "title": "Septītajās Debesīs",
     "year": 2011,
-    "url": "https://www.youtube.com/watch?v=yMKr477CJM0"
+    "url": "https://www.youtube.com/watch?v=yMKr477CJM0",
+    "yearVerified": false
   },
   {
     "artist": "Ance Krauze",
     "title": "Šūpoles",
     "year": 2002,
-    "url": "https://www.youtube.com/watch?v=M5q6pvtrAkI"
+    "url": "https://www.youtube.com/watch?v=M5q6pvtrAkI",
+    "yearVerified": false
   },
   {
     "artist": "Elita Veidemane & Aivars Brīze",
     "title": "Nesaki Nevienam",
     "year": 2002,
-    "url": "https://www.youtube.com/watch?v=SbjengOovik"
+    "url": "https://www.youtube.com/watch?v=SbjengOovik",
+    "yearVerified": false
   },
   {
     "artist": "Ferrum",
     "title": "Dzērvenīte",
     "year": 1987,
-    "url": "https://www.youtube.com/watch?v=LFRZoEIEjwY"
+    "url": "https://www.youtube.com/watch?v=LFRZoEIEjwY",
+    "yearVerified": false
   },
   {
     "artist": "Reiks",
     "title": "Vēlos (feat. Jānis Krūmiņš)",
-    "year": 2021,
-    "url": "https://www.youtube.com/watch?v=GYxTdPVDzGw"
+    "year": 2016,
+    "url": "https://www.youtube.com/watch?v=GYxTdPVDzGw",
+    "yearVerified": true
   },
   {
     "artist": "Fakts",
     "title": "Projām",
     "year": 2017,
-    "url": "https://www.youtube.com/watch?v=Ni0CEaV5X10"
+    "url": "https://www.youtube.com/watch?v=Ni0CEaV5X10",
+    "yearVerified": false
   },
   {
     "artist": "AISHA & Opus Pro",
     "title": "Mīļais",
     "year": 2006,
-    "url": "https://www.youtube.com/watch?v=19rLGVFcj50"
+    "url": "https://www.youtube.com/watch?v=19rLGVFcj50",
+    "yearVerified": false
   },
   {
     "artist": "Jātnieki",
     "title": "Balle Baložos",
     "year": 2011,
-    "url": "https://www.youtube.com/watch?v=vWZ45iTi4bg"
+    "url": "https://www.youtube.com/watch?v=vWZ45iTi4bg",
+    "yearVerified": false
   },
   {
     "artist": "Ugunīgā Gunta",
     "title": "Ak, Jāni, precē mani!",
     "year": 2000,
-    "url": "https://www.youtube.com/watch?v=sgm0595Pki8"
+    "url": "https://www.youtube.com/watch?v=sgm0595Pki8",
+    "yearVerified": false
   },
   {
     "artist": "LIEPAVOTS",
     "title": "O...mīļā!",
     "year": 2002,
-    "url": "https://www.youtube.com/watch?v=fTU8w2-43kw"
+    "url": "https://www.youtube.com/watch?v=fTU8w2-43kw",
+    "yearVerified": false
   },
   {
     "artist": "Eriks Gruznins",
     "title": "Dziesmiņa par mājām",
     "year": 2003,
-    "url": "https://www.youtube.com/watch?v=6IOgpK3m7lo"
+    "url": "https://www.youtube.com/watch?v=6IOgpK3m7lo",
+    "yearVerified": false
   },
   {
     "artist": "Kaimiņi",
     "title": "Lai...",
     "year": 1997,
-    "url": "https://www.youtube.com/watch?v=6KDdOgRM9S8"
+    "url": "https://www.youtube.com/watch?v=6KDdOgRM9S8",
+    "yearVerified": false
   },
   {
     "artist": "Dainis Porgants",
     "title": "Svešinieks",
     "year": 2001,
-    "url": "https://www.youtube.com/watch?v=_QhyqfkzPvk"
+    "url": "https://www.youtube.com/watch?v=_QhyqfkzPvk",
+    "yearVerified": false
   },
   {
     "artist": "Kristina Zaharova",
     "title": "Kaut Es Spētu Izlikties",
     "year": 2009,
-    "url": "https://www.youtube.com/watch?v=vcf0OXaLnWI"
+    "url": "https://www.youtube.com/watch?v=vcf0OXaLnWI",
+    "yearVerified": false
   },
   {
     "artist": "Lauris Reiniks",
     "title": "Tev Šodien Vienalga (feat. Lily)",
     "year": 2003,
-    "url": "https://www.youtube.com/watch?v=kQh0psx5lyA"
+    "url": "https://www.youtube.com/watch?v=kQh0psx5lyA",
+    "yearVerified": false
   },
   {
     "artist": "Kaspars Markševics",
     "title": "Meitene ar Zaļām Acīm",
     "year": 2014,
-    "url": "https://www.youtube.com/watch?v=zEBnxV0yzH4"
+    "url": "https://www.youtube.com/watch?v=zEBnxV0yzH4",
+    "yearVerified": false
   },
   {
     "artist": "Ivčiks",
     "title": "Mākoņi",
     "year": 2002,
-    "url": "https://www.youtube.com/watch?v=2kStWi46sj8"
+    "url": "https://www.youtube.com/watch?v=2kStWi46sj8",
+    "yearVerified": false
   },
   {
     "artist": "Refleksija",
     "title": "Karavīrs",
     "year": 2018,
-    "url": "https://www.youtube.com/watch?v=Wk4f3Otvmbc"
+    "url": "https://www.youtube.com/watch?v=Wk4f3Otvmbc",
+    "yearVerified": false
   },
   {
     "artist": "Olga un Līgo",
     "title": "Saule Riet",
     "year": 2015,
-    "url": "https://www.youtube.com/watch?v=GjhHhJd4HZU"
+    "url": "https://www.youtube.com/watch?v=GjhHhJd4HZU",
+    "yearVerified": false
   },
   {
     "artist": "Lauris Reiniks & Rūta Reinika",
     "title": "Es esmu Tev dzīslās",
     "year": 2008,
-    "url": "https://www.youtube.com/watch?v=VC-GhmMJhJQ"
+    "url": "https://www.youtube.com/watch?v=VC-GhmMJhJQ",
+    "yearVerified": false
   },
   {
     "artist": "Margarita Vilcāne, Nora Bumbiere & Raimonds Pauls",
     "title": "Latgalei",
     "year": 1970,
-    "url": "https://www.youtube.com/watch?v=ZnUQabB6wdY"
+    "url": "https://www.youtube.com/watch?v=ZnUQabB6wdY",
+    "yearVerified": false
   },
   {
     "artist": "Nora Bumbiere un Viktors Lapčenoks",
     "title": "Manai Dzimtenei",
     "year": 1994,
-    "url": "https://www.youtube.com/watch?v=lnuyeLdymmw"
+    "url": "https://www.youtube.com/watch?v=lnuyeLdymmw",
+    "yearVerified": false
   },
   {
-    "artist": "Bermudu Divsturis",
+    "artist": "Bermudu Divstūris",
     "title": "Zaudējam Brāli",
     "year": 2017,
-    "url": "https://www.youtube.com/watch?v=ub03Ss1jmv4"
+    "url": "https://www.youtube.com/watch?v=ub03Ss1jmv4",
+    "yearVerified": false
   },
   {
     "artist": "Bermudu Divstūris",
     "title": "Serenade",
     "year": 2014,
-    "url": "https://www.youtube.com/watch?v=YfaAVZY-Qq4"
+    "url": "https://www.youtube.com/watch?v=YfaAVZY-Qq4",
+    "yearVerified": false
+  },
+  {
+    "artist": "Ojārs Grīnbergs",
+    "title": "Dziesma nenosalst",
+    "year": 1969,
+    "url": "https://www.youtube.com/watch?v=J96Iy8WEnXw",
+    "yearVerified": false
+  },
+  {
+    "artist": "Margarita Vilcāne, Ojārs Grīnbergs, Nora Bumbiere un Viktors Lapčenoks",
+    "title": "Teic, kur zeme tā",
+    "year": 1971,
+    "url": "https://www.youtube.com/watch?v=0W1tCqKKRgc",
+    "yearVerified": false
+  },
+  {
+    "artist": "Mirdza Zīvere",
+    "title": "Es aiziet nevaru",
+    "year": 1979,
+    "url": "https://www.youtube.com/watch?v=ZFn-LyErrso",
+    "yearVerified": false
+  },
+  {
+    "artist": "Aija Kukule un Līga Kreicberga",
+    "title": "Dāvāja Māriņa meitenei mūžiņu",
+    "year": 1981,
+    "url": "https://www.youtube.com/watch?v=WnNVPjpp3kg",
+    "yearVerified": false
+  },
+  {
+    "artist": "Brāļi Ziemeļi",
+    "title": "Uzsniga sniedziņš balts",
+    "year": 1987,
+    "url": "https://www.youtube.com/watch?v=3VzEHficWXY",
+    "yearVerified": false
+  },
+  {
+    "artist": "Jumprava",
+    "title": "Baltā",
+    "year": 1990,
+    "url": "https://www.youtube.com/watch?v=lCMHY2tFQEA",
+    "yearVerified": false
+  },
+  {
+    "artist": "Jumprava",
+    "title": "Peldētājs",
+    "year": 1991,
+    "url": "https://www.youtube.com/watch?v=3U95qNCFjy0",
+    "yearVerified": false
+  },
+  {
+    "artist": "Jumprava",
+    "title": "Klusumā",
+    "year": 1992,
+    "url": "https://www.youtube.com/watch?v=EtRRyfFQPt4",
+    "yearVerified": false
+  },
+  {
+    "artist": "Bet Bet",
+    "title": "Vakara vējā",
+    "year": 1993,
+    "url": "https://www.youtube.com/watch?v=FBVVI1h-Q-0",
+    "yearVerified": false
+  },
+  {
+    "artist": "Zeļļi",
+    "title": "Krustcelēs",
+    "year": 1993,
+    "url": "https://www.youtube.com/watch?v=T19kGD2F478",
+    "yearVerified": false
+  },
+  {
+    "artist": "Saldās Sejas",
+    "title": "Mēs tikāmies martā",
+    "year": 2021,
+    "url": "https://www.youtube.com/watch?v=YPSNLdGvNPA",
+    "yearVerified": false
+  },
+  {
+    "artist": "Aija Andrejeva",
+    "title": "Laime Šī",
+    "year": 2020,
+    "url": "https://www.youtube.com/watch?v=Z3uj1VX-vmU",
+    "yearVerified": false
+  },
+  {
+    "artist": "Menuets",
+    "title": "Alvas Zaldātiņi",
+    "year": 1996,
+    "url": "https://www.youtube.com/watch?v=0n4casCkoFs",
+    "yearVerified": false
+  },
+  {
+    "artist": "Menuets",
+    "title": "Mākonītis Un Mākonīte",
+    "year": 1996,
+    "url": "https://www.youtube.com/watch?v=TUY1w-n5MLw",
+    "yearVerified": false
+  },
+  {
+    "artist": "Saldās Sejas",
+    "title": "Mīlestība ir",
+    "year": 2019,
+    "url": "https://www.youtube.com/watch?v=mvlow7cUb9U",
+    "yearVerified": false
+  },
+  {
+    "artist": "Hospitāļu iela",
+    "title": "Sinepes (Par Raimi)",
+    "year": 2004,
+    "url": "https://www.youtube.com/watch?v=mAjQkqK30ak",
+    "yearVerified": false
+  },
+  {
+    "artist": "Hospitāļu iela",
+    "title": "Kaķis",
+    "year": 2005,
+    "url": "https://www.youtube.com/watch?v=y4oJc1t2nZY",
+    "yearVerified": false
+  },
+  {
+    "artist": "Hospitāļu iela",
+    "title": "Par Pogu",
+    "year": 2004,
+    "url": "https://www.youtube.com/watch?v=OI4K5o26IQg",
+    "yearVerified": false
+  },
+  {
+    "artist": "Guntars Račs",
+    "title": "Uzplaukt",
+    "year": 2025,
+    "url": "https://www.youtube.com/watch?v=Jb8qVstKbHQ",
+    "yearVerified": false
+  },
+  {
+    "artist": "Hospitāļu iela",
+    "title": "Par Dimantiem",
+    "year": 2005,
+    "url": "https://www.youtube.com/watch?v=h8h2mVykuq4",
+    "yearVerified": false
+  },
+  {
+    "artist": "Ieva Akuratere",
+    "title": "Mans brālis",
+    "year": 2005,
+    "url": "https://www.youtube.com/watch?v=R0QAR3WfnFU",
+    "yearVerified": false
+  },
+  {
+    "artist": "Hospitāļu iela",
+    "title": "Par Kiosku",
+    "year": 2004,
+    "url": "https://www.youtube.com/watch?v=cOXBW3_h5Rk",
+    "yearVerified": false
+  },
+  {
+    "artist": "Saldās Sejas",
+    "title": "Klausieties visi!",
+    "year": 2019,
+    "url": "https://www.youtube.com/watch?v=srvWep-cQ_A",
+    "yearVerified": false
+  },
+  {
+    "artist": "Hospitāļu iela",
+    "title": "Pilnmēness",
+    "year": 2004,
+    "url": "https://www.youtube.com/watch?v=f8grcNNPz_w",
+    "yearVerified": false
+  },
+  {
+    "artist": "Borowa MC",
+    "title": "I Kad Lismena Suoc Dzist",
+    "year": 2005,
+    "url": "https://www.youtube.com/watch?v=1WdUdPksPfo",
+    "yearVerified": false
+  },
+  {
+    "artist": "Menuets",
+    "title": "Bimini",
+    "year": 1996,
+    "url": "https://www.youtube.com/watch?v=39FQvmsnNOw",
+    "yearVerified": false
+  },
+  {
+    "artist": "Ainars Virga",
+    "title": "Es nevaru bez tevis dzīvot",
+    "year": 2014,
+    "url": "https://www.youtube.com/watch?v=OYotj7OkzG8",
+    "yearVerified": false
+  },
+  {
+    "artist": "Hospitāļu iela",
+    "title": "Tasirtas",
+    "year": 2004,
+    "url": "https://www.youtube.com/watch?v=euG0_uPcl4o",
+    "yearVerified": false
+  },
+  {
+    "artist": "Hospitāļu iela",
+    "title": "Baltā Haizivs",
+    "year": 2004,
+    "url": "https://www.youtube.com/watch?v=AFJEAmAxzFw",
+    "yearVerified": false
+  },
+  {
+    "artist": "Saldās Sejas",
+    "title": "Tu esi mana zvaigzne",
+    "year": 2019,
+    "url": "https://www.youtube.com/watch?v=7nKbCIWJ7yc",
+    "yearVerified": false
+  },
+  {
+    "artist": "Ieva Akuratere",
+    "title": "Reiz Zaļoja Jaunība",
+    "year": 2005,
+    "url": "https://www.youtube.com/watch?v=C1NWNXCzJXc",
+    "yearVerified": false
+  },
+  {
+    "artist": "Ieva Akuratere",
+    "title": "Veltījums",
+    "year": 2005,
+    "url": "https://www.youtube.com/watch?v=xZVEY4DpW8o",
+    "yearVerified": false
+  },
+  {
+    "artist": "Aija Kukule",
+    "title": "Es Pati Sevi Vēroju",
+    "year": 1985,
+    "url": "https://www.youtube.com/watch?v=Cjofd6QA6eg",
+    "yearVerified": false
+  },
+  {
+    "artist": "Borowa MC",
+    "title": "Sova Nazina",
+    "year": 2005,
+    "url": "https://www.youtube.com/watch?v=88J1_dPp_t0",
+    "yearVerified": false
+  },
+  {
+    "artist": "Ieva Akuratere",
+    "title": "Betas dziesmiņa",
+    "year": 2005,
+    "url": "https://www.youtube.com/watch?v=kjJrcDM8PUQ",
+    "yearVerified": false
+  },
+  {
+    "artist": "Borowa MC",
+    "title": "I Kod Līsmeņa Suoc Dzist",
+    "year": 2005,
+    "url": "https://www.youtube.com/watch?v=zhDO3GN2QyY",
+    "yearVerified": false
+  },
+  {
+    "artist": "Ainars Virga",
+    "title": "Nezāles neiznīkst",
+    "year": 2014,
+    "url": "https://www.youtube.com/watch?v=e_l9KgUQ1Vo",
+    "yearVerified": false
+  },
+  {
+    "artist": "Borowa MC",
+    "title": "Sasyutua Rata",
+    "year": 2005,
+    "url": "https://www.youtube.com/watch?v=cgKnYBaQR9A",
+    "yearVerified": false
+  },
+  {
+    "artist": "Borowa MC",
+    "title": "Maņ Navajag",
+    "year": 2005,
+    "url": "https://www.youtube.com/watch?v=EpA9vHIB8qg",
+    "yearVerified": false
+  },
+  {
+    "artist": "Satellites LV",
+    "title": "Varavīksnes Galā",
+    "year": 2017,
+    "url": "https://www.youtube.com/watch?v=935xQ1ie_JY",
+    "yearVerified": false
+  },
+  {
+    "artist": "Guntars Račs",
+    "title": "Paģiras",
+    "year": 2025,
+    "url": "https://www.youtube.com/watch?v=yE0WSIJdCRE",
+    "yearVerified": false
+  },
+  {
+    "artist": "Guntars Račs",
+    "title": "23. februāris",
+    "year": 2025,
+    "url": "https://www.youtube.com/watch?v=U41GIlbdmMw",
+    "yearVerified": false
+  },
+  {
+    "artist": "Borowa MC",
+    "title": "Silva",
+    "year": 2005,
+    "url": "https://www.youtube.com/watch?v=jywq0fInXh8",
+    "yearVerified": false
+  },
+  {
+    "artist": "Borowa MC",
+    "title": "Vysskaistuokajai Meitiņai",
+    "year": 2005,
+    "url": "https://www.youtube.com/watch?v=fk_VsR_oLE0",
+    "yearVerified": false
+  },
+  {
+    "artist": "Satellites LV",
+    "title": "Potenciāls",
+    "year": 2017,
+    "url": "https://www.youtube.com/watch?v=hQ64knj1vds",
+    "yearVerified": false
+  },
+  {
+    "artist": "Ieva Akuratere",
+    "title": "Kā man klājas?",
+    "year": 2005,
+    "url": "https://www.youtube.com/watch?v=6LrC7kIaw6Y",
+    "yearVerified": false
+  },
+  {
+    "artist": "Satellites LV",
+    "title": "Palikšu Tepat",
+    "year": 2017,
+    "url": "https://www.youtube.com/watch?v=WKOdl4CLHqw",
+    "yearVerified": false
+  },
+  {
+    "artist": "Satellites LV",
+    "title": "Pāri Barjerām",
+    "year": 2017,
+    "url": "https://www.youtube.com/watch?v=oM_il7_Bzu8",
+    "yearVerified": false
+  },
+  {
+    "artist": "Aija Kukule",
+    "title": "Ik Vakaru , Pulkstens Sit",
+    "year": 2015,
+    "url": "https://www.youtube.com/watch?v=f2jgEduhZFs",
+    "yearVerified": false
+  },
+  {
+    "artist": "Aija Andrejeva",
+    "title": "Es Iešu Tālāk",
+    "year": 2019,
+    "url": "https://www.youtube.com/watch?v=1kLUgzIgW5I",
+    "yearVerified": false
+  },
+  {
+    "artist": "Līvi",
+    "title": "Latvietis",
+    "year": 2022,
+    "url": "https://www.youtube.com/watch?v=suf00eqMnGE",
+    "yearVerified": false
+  },
+  {
+    "artist": "Eolika",
+    "title": "Noktirne",
+    "year": 1982,
+    "url": "https://www.youtube.com/watch?v=-BEVOQFyTOg",
+    "yearVerified": false
+  },
+  {
+    "artist": "Sestā Jūdze",
+    "title": "Pieci Soļi, Nedēļa, Vai Mūžs",
+    "year": 2015,
+    "url": "https://www.youtube.com/watch?v=MblgfOw267w",
+    "yearVerified": false
+  },
+  {
+    "artist": "Aija Andrejeva",
+    "title": "Bāc",
+    "year": 2019,
+    "url": "https://www.youtube.com/watch?v=ME1Uglk9bLY",
+    "yearVerified": false
+  },
+  {
+    "artist": "Aija Andrejeva",
+    "title": "Pērkons Pāries",
+    "year": 2023,
+    "url": "https://www.youtube.com/watch?v=W_juOeY0njw",
+    "yearVerified": false
+  },
+  {
+    "artist": "Saldās Sejas",
+    "title": "Klusums pirms vētras",
+    "year": 2018,
+    "url": "https://www.youtube.com/watch?v=zNe0_fXRzOk",
+    "yearVerified": false
+  },
+  {
+    "artist": "Saldās Sejas",
+    "title": "Tavs spēks ir tavos sapņos",
+    "year": 2018,
+    "url": "https://www.youtube.com/watch?v=SYzv3qEqAWA",
+    "yearVerified": false
+  },
+  {
+    "artist": "Saldās Sejas",
+    "title": "Kā tev iet?",
+    "year": 2020,
+    "url": "https://www.youtube.com/watch?v=qBIVCuHT-T8",
+    "yearVerified": false
+  },
+  {
+    "artist": "Guntars Račs",
+    "title": "Mazs putniņš",
+    "year": 2022,
+    "url": "https://www.youtube.com/watch?v=VOToVTIk7Zk",
+    "yearVerified": false
+  },
+  {
+    "artist": "Jānis Stībelis",
+    "title": "Sabiles Vīns",
+    "year": 2020,
+    "url": "https://www.youtube.com/watch?v=SJ1CApmzNZU",
+    "yearVerified": false
+  },
+  {
+    "artist": "Ainars Virga",
+    "title": "Kā Kuģis",
+    "year": 2015,
+    "url": "https://www.youtube.com/watch?v=snblUxXzO28",
+    "yearVerified": false
+  },
+  {
+    "artist": "Jānis Stībelis",
+    "title": "Smaidot",
+    "year": 2023,
+    "url": "https://www.youtube.com/watch?v=v4Bql2u8x_k",
+    "yearVerified": false
+  },
+  {
+    "artist": "Saldās Sejas",
+    "title": "Septembris",
+    "year": 2020,
+    "url": "https://www.youtube.com/watch?v=iaf7e6vecyg",
+    "yearVerified": false
+  },
+  {
+    "artist": "Jānis Stībelis",
+    "title": "Izglāb Mani",
+    "year": 2020,
+    "url": "https://www.youtube.com/watch?v=0i_a9FwASqU",
+    "yearVerified": false
+  },
+  {
+    "artist": "Līvi",
+    "title": "Dzintara mēness (Vai tā var būt?)",
+    "year": 2023,
+    "url": "https://www.youtube.com/watch?v=ASPDg7nhVN8",
+    "yearVerified": false
+  },
+  {
+    "artist": "Borowa MC",
+    "title": "Mīļoj",
+    "year": 2025,
+    "url": "https://www.youtube.com/watch?v=_YmFWL99rYA",
+    "yearVerified": false
+  },
+  {
+    "artist": "Sestā Jūdze",
+    "title": "Upe",
+    "year": 2017,
+    "url": "https://www.youtube.com/watch?v=TMtwBTCQAeY",
+    "yearVerified": false
+  },
+  {
+    "artist": "Olga Rajecka",
+    "title": "Saulīte",
+    "year": 2024,
+    "url": "https://www.youtube.com/watch?v=LqGY4BH4BE0",
+    "yearVerified": false
+  },
+  {
+    "artist": "Ainars Virga",
+    "title": "Vēl vienu reiz'",
+    "year": 2024,
+    "url": "https://www.youtube.com/watch?v=T3wLOI7TrSg",
+    "yearVerified": false
+  },
+  {
+    "artist": "Līga Robežniece",
+    "title": "Apskauj Mani",
+    "year": 2017,
+    "url": "https://www.youtube.com/watch?v=3n8D1zVvnXE",
+    "yearVerified": false
+  },
+  {
+    "artist": "Jānis Stībelis",
+    "title": "Džoanna",
+    "year": 2018,
+    "url": "https://www.youtube.com/watch?v=f1B5Hx05l_w",
+    "yearVerified": false
+  },
+  {
+    "artist": "Z-Scars",
+    "title": "Tikai Vienu Labu Vārdu",
+    "year": 2023,
+    "url": "https://www.youtube.com/watch?v=eNk80Zcq_uY",
+    "yearVerified": false
+  },
+  {
+    "artist": "Latgalīšu Reps",
+    "title": "Stajanka",
+    "year": 2026,
+    "url": "https://www.youtube.com/watch?v=jMEe0FPb89Y",
+    "yearVerified": false
+  },
+  {
+    "artist": "Ainars Virga",
+    "title": "Sargā savu dvēselīti",
+    "year": 2021,
+    "url": "https://www.youtube.com/watch?v=Cr_SZKuN1To",
+    "yearVerified": false
+  },
+  {
+    "artist": "Jānis Stībelis",
+    "title": "Wherever You Go",
+    "year": 2017,
+    "url": "https://www.youtube.com/watch?v=8UsEzhZpPPk",
+    "yearVerified": false
+  },
+  {
+    "artist": "Ainars Mielavs",
+    "title": "No visām pusēm",
+    "year": 2024,
+    "url": "https://www.youtube.com/watch?v=GpmMbTRm7WY",
+    "yearVerified": false
+  },
+  {
+    "artist": "Guntis Veits",
+    "title": "Kāpēc?",
+    "year": 2026,
+    "url": "https://www.youtube.com/watch?v=iMwWbiqeHS0",
+    "yearVerified": false
+  },
+  {
+    "artist": "Sestā Jūdze",
+    "title": "Pāri Upei",
+    "year": 2007,
+    "url": "https://www.youtube.com/watch?v=raJqMjvdYzU",
+    "yearVerified": false
+  },
+  {
+    "artist": "Z-Scars",
+    "title": "Saki Man Kāpēc",
+    "year": 2023,
+    "url": "https://www.youtube.com/watch?v=ZwIQ8u8qtkM",
+    "yearVerified": false
+  },
+  {
+    "artist": "Ainars Virga",
+    "title": "Sāc visu no jauna",
+    "year": 2013,
+    "url": "https://www.youtube.com/watch?v=Drq2tWwhaUM",
+    "yearVerified": false
+  },
+  {
+    "artist": "Z-Scars",
+    "title": "Karstums asinīs",
+    "year": 2026,
+    "url": "https://www.youtube.com/watch?v=jUsSxudG2MY",
+    "yearVerified": false
+  },
+  {
+    "artist": "Sestā Jūdze",
+    "title": "Es Tevi gaidīšu",
+    "year": 2010,
+    "url": "https://www.youtube.com/watch?v=8WM_x6w9we4",
+    "yearVerified": false
+  },
+  {
+    "artist": "Guntis Veits",
+    "title": "Saule Riet",
+    "year": 2014,
+    "url": "https://www.youtube.com/watch?v=LgCEZzOrePk",
+    "yearVerified": false
+  },
+  {
+    "artist": "Ainars Virga",
+    "title": "Rozes zieds (Radio Edit)",
+    "year": 2014,
+    "url": "https://www.youtube.com/watch?v=P9IrUEdMLDU",
+    "yearVerified": false
+  },
+  {
+    "artist": "Zvaigžņu Lietus",
+    "title": "Vēl",
+    "year": 2023,
+    "url": "https://www.youtube.com/watch?v=ImShQ_Q-zUg",
+    "yearVerified": false
+  },
+  {
+    "artist": "Latgalīšu Reps",
+    "title": "Atver Durovys",
+    "year": 2019,
+    "url": "https://www.youtube.com/watch?v=xc3VPggxgio",
+    "yearVerified": false
+  },
+  {
+    "artist": "Latgalīšu Reps",
+    "title": "Trešuo Zvaigzne",
+    "year": 2019,
+    "url": "https://www.youtube.com/watch?v=qHInWQ1d1DY",
+    "yearVerified": false
+  },
+  {
+    "artist": "Latgalīšu Reps",
+    "title": "Kūdra Deg",
+    "year": 2019,
+    "url": "https://www.youtube.com/watch?v=9ytQbCzEaeU",
+    "yearVerified": false
+  },
+  {
+    "artist": "Latgalīšu Reps",
+    "title": "Nav Buobu, Nav Osoru",
+    "year": 2022,
+    "url": "https://www.youtube.com/watch?v=mMtNfsW2z3k",
+    "yearVerified": false
+  },
+  {
+    "artist": "Latgalīšu Reps",
+    "title": "Ceļš Iz Muojom",
+    "year": 2017,
+    "url": "https://www.youtube.com/watch?v=qlRLCTKXbmQ",
+    "yearVerified": false
+  },
+  {
+    "artist": "Latgalīšu Reps",
+    "title": "Es Tycu",
+    "year": 2017,
+    "url": "https://www.youtube.com/watch?v=hLMmB4JhNxo",
+    "yearVerified": false
+  },
+  {
+    "artist": "IGO",
+    "title": "Kochać inaczej - z filmu „Czarna owca”",
+    "year": 2021,
+    "url": "https://www.youtube.com/watch?v=jlHlSS_u-o8",
+    "yearVerified": false
+  },
+  {
+    "artist": "Musiqq",
+    "title": "Salas",
+    "year": 2019,
+    "url": "https://www.youtube.com/watch?v=BjOzWsfENps",
+    "yearVerified": false
+  },
+  {
+    "artist": "Musiqq",
+    "title": "Manā Pilsētā Līst",
+    "year": 2017,
+    "url": "https://www.youtube.com/watch?v=6veOvKsAgPc",
+    "yearVerified": false
+  },
+  {
+    "artist": "Musiqq",
+    "title": "Vasara Janvārī",
+    "year": 2018,
+    "url": "https://www.youtube.com/watch?v=BrFY0O5u_yg",
+    "yearVerified": false
+  },
+  {
+    "artist": "Musiqq",
+    "title": "Tikai Uz Tevi",
+    "year": 2018,
+    "url": "https://www.youtube.com/watch?v=6B8ubjHFcKs",
+    "yearVerified": false
+  },
+  {
+    "artist": "Musiqq",
+    "title": "Garīgais arī",
+    "year": 2020,
+    "url": "https://www.youtube.com/watch?v=GPl3lDhVIBM",
+    "yearVerified": false
+  },
+  {
+    "artist": "Musiqq",
+    "title": "Kanēlis un cukurs",
+    "year": 2021,
+    "url": "https://www.youtube.com/watch?v=BNYXQOIuecM",
+    "yearVerified": false
+  },
+  {
+    "artist": "Musiqq",
+    "title": "Varu bez tevis",
+    "year": 2021,
+    "url": "https://www.youtube.com/watch?v=_k-ap4CqFCM",
+    "yearVerified": false
+  },
+  {
+    "artist": "Musiqq",
+    "title": "Ne jau tu, ne jau es",
+    "year": 2018,
+    "url": "https://www.youtube.com/watch?v=NMV3ByTLdiQ",
+    "yearVerified": false
+  },
+  {
+    "artist": "Jānis Stībelis",
+    "title": "Šonakt Zvaigznes Krīt",
+    "year": 2021,
+    "url": "https://www.youtube.com/watch?v=jOfs4m9hujQ",
+    "yearVerified": false
+  },
+  {
+    "artist": "Klaidonis",
+    "title": "Diena Nāk",
+    "year": 2019,
+    "url": "https://www.youtube.com/watch?v=H1jYBx1-pLs",
+    "yearVerified": false
+  },
+  {
+    "artist": "Z-Scars",
+    "title": "Es gribu noticēt tev",
+    "year": 2026,
+    "url": "https://www.youtube.com/watch?v=j4vWroO0Xn4",
+    "yearVerified": false
+  },
+  {
+    "artist": "Satellites LV",
+    "title": "Tu vari savu ceļu iet",
+    "year": 2024,
+    "url": "https://www.youtube.com/watch?v=2YMt587RP_I",
+    "yearVerified": false
+  },
+  {
+    "artist": "Latgalīšu Reps",
+    "title": "Shamani",
+    "year": 2020,
+    "url": "https://www.youtube.com/watch?v=zn0ntCWcjwY",
+    "yearVerified": false
+  },
+  {
+    "artist": "Jānis Stībelis",
+    "title": "Dzīvo No Jauna",
+    "year": 2018,
+    "url": "https://www.youtube.com/watch?v=P9naqWiO-Y0",
+    "yearVerified": false
+  },
+  {
+    "artist": "Jānis Stībelis",
+    "title": "Mēs Būsim Kopā",
+    "year": 2022,
+    "url": "https://www.youtube.com/watch?v=ZKZfsaPwT-I",
+    "yearVerified": false
+  },
+  {
+    "artist": "Līvi",
+    "title": "Funky Feelings",
+    "year": 2017,
+    "url": "https://www.youtube.com/watch?v=fNoU8SElKcM",
+    "yearVerified": false
+  },
+  {
+    "artist": "Līvi",
+    "title": "Gone",
+    "year": 2020,
+    "url": "https://www.youtube.com/watch?v=okPm0P3NLcU",
+    "yearVerified": false
+  },
+  {
+    "artist": "Guntis Veits",
+    "title": "Varbūt Tev patīk lietus",
+    "year": 2026,
+    "url": "https://www.youtube.com/watch?v=ApAXIBNFLGA",
+    "yearVerified": false
+  },
+  {
+    "artist": "Guntis Veits",
+    "title": "Pļavā",
+    "year": 2024,
+    "url": "https://www.youtube.com/watch?v=guDElwdWH6w",
+    "yearVerified": false
+  },
+  {
+    "artist": "Jumprava",
+    "title": "Interneta Dzīvnieks",
+    "year": 2024,
+    "url": "https://www.youtube.com/watch?v=4qDjf1p8-aM",
+    "yearVerified": false
+  },
+  {
+    "artist": "Guntis Veits",
+    "title": "Atsitiens pret zemi",
+    "year": 2026,
+    "url": "https://www.youtube.com/watch?v=pBwyX7_kRHI",
+    "yearVerified": false
+  },
+  {
+    "artist": "Olga Rajecka",
+    "title": "Mana sadegšana",
+    "year": 2020,
+    "url": "https://www.youtube.com/watch?v=W5M9uutQ7WI",
+    "yearVerified": false
+  },
+  {
+    "artist": "Satellites LV",
+    "title": "Asaras",
+    "year": 2023,
+    "url": "https://www.youtube.com/watch?v=jdW8aavimgA",
+    "yearVerified": false
+  },
+  {
+    "artist": "Aija Andrejeva",
+    "title": "Blēņas",
+    "year": 2018,
+    "url": "https://www.youtube.com/watch?v=K-htQfoHAOc",
+    "yearVerified": false
+  },
+  {
+    "artist": "Ainars Virga",
+    "title": "Rozes Zieds",
+    "year": 2014,
+    "url": "https://www.youtube.com/watch?v=QGXUZc28vpI",
+    "yearVerified": false
+  },
+  {
+    "artist": "Klaidonis",
+    "title": "Aizvijas Ceļš",
+    "year": 2016,
+    "url": "https://www.youtube.com/watch?v=lU7m6g_NgC8",
+    "yearVerified": false
+  },
+  {
+    "artist": "Klaidonis",
+    "title": "Reiz Tavās Acīs",
+    "year": 2016,
+    "url": "https://www.youtube.com/watch?v=VGlv9EwcLGc",
+    "yearVerified": false
+  },
+  {
+    "artist": "Klaidonis",
+    "title": "Zarus Nelauz",
+    "year": 2016,
+    "url": "https://www.youtube.com/watch?v=b3bS2w1__Vg",
+    "yearVerified": false
+  },
+  {
+    "artist": "Menuets",
+    "title": "Viņi Dejoja Vienu Vasaru",
+    "year": 1996,
+    "url": "https://www.youtube.com/watch?v=5_Ze9E42qWE",
+    "yearVerified": false
+  },
+  {
+    "artist": "Zvaigžņu Lietus",
+    "title": "Lūša nagi (Vējš aiziet raudādams)",
+    "year": 2016,
+    "url": "https://www.youtube.com/watch?v=jgKrbRJwhsE",
+    "yearVerified": false
+  },
+  {
+    "artist": "Z-Scars",
+    "title": "Uz Vienu Dienu (Latvian Edition)",
+    "year": 2008,
+    "url": "https://www.youtube.com/watch?v=UMxm7kaqiik",
+    "yearVerified": false
+  },
+  {
+    "artist": "Jumprava",
+    "title": "Tālu Aizgāja",
+    "year": 2023,
+    "url": "https://www.youtube.com/watch?v=et_pLJ5b-gA",
+    "yearVerified": false
+  },
+  {
+    "artist": "Pērkons",
+    "title": "Mana dienišķā dziesma",
+    "year": 2003,
+    "url": "https://www.youtube.com/watch?v=aPmkiWnwmnM",
+    "yearVerified": false
+  },
+  {
+    "artist": "Pērkons",
+    "title": "Slidotava",
+    "year": 2003,
+    "url": "https://www.youtube.com/watch?v=5R5O_hPBzyA",
+    "yearVerified": false
+  },
+  {
+    "artist": "Klaidonis",
+    "title": "Vecais Skroderis",
+    "year": 2007,
+    "url": "https://www.youtube.com/watch?v=_uckZJ3OmHo",
+    "yearVerified": false
+  },
+  {
+    "artist": "Sestā Jūdze",
+    "title": "Ievai",
+    "year": 2004,
+    "url": "https://www.youtube.com/watch?v=F7svi3QJWis",
+    "yearVerified": false
+  },
+  {
+    "artist": "Ainars Mielavs",
+    "title": "Labradors",
+    "year": 2000,
+    "url": "https://www.youtube.com/watch?v=Lmj80Zm_zHA",
+    "yearVerified": false
+  },
+  {
+    "artist": "Olga Rajecka",
+    "title": "Tu Esi",
+    "year": 2002,
+    "url": "https://www.youtube.com/watch?v=ww4pxfXq9e0",
+    "yearVerified": false
+  },
+  {
+    "artist": "Ingus Pētersons",
+    "title": "Mana sirds ir brīva",
+    "year": 2005,
+    "url": "https://www.youtube.com/watch?v=8JXhiBhAorQ",
+    "yearVerified": false
+  },
+  {
+    "artist": "Līvi",
+    "title": "Deviņvīru spēks",
+    "year": 2006,
+    "url": "https://www.youtube.com/watch?v=VN1B0-oNwkM",
+    "yearVerified": false
+  },
+  {
+    "artist": "IGO",
+    "title": "Bet Dzīvē Viss Ir Savādāk",
+    "year": 1999,
+    "url": "https://www.youtube.com/watch?v=VM-ULhRNNGs",
+    "yearVerified": false
+  },
+  {
+    "artist": "Klaidonis",
+    "title": "Ar Smaidu Saulrietā",
+    "year": 2016,
+    "url": "https://www.youtube.com/watch?v=cqEftYFPL9M",
+    "yearVerified": false
+  },
+  {
+    "artist": "Ainars Mielavs",
+    "title": "Tu saviļņoji mani",
+    "year": 2002,
+    "url": "https://www.youtube.com/watch?v=LDTcNa3yivs",
+    "yearVerified": false
+  },
+  {
+    "artist": "Jumprava",
+    "title": "Divi Putni",
+    "year": 2001,
+    "url": "https://www.youtube.com/watch?v=2ucx0KBm0OM",
+    "yearVerified": false
+  },
+  {
+    "artist": "Z-Scars",
+    "title": "Kad Ēģiptē sniegs",
+    "year": 2018,
+    "url": "https://www.youtube.com/watch?v=pf8exFK_Ea8",
+    "yearVerified": false
+  },
+  {
+    "artist": "Z-Scars",
+    "title": "Jūtot Tā",
+    "year": 2024,
+    "url": "https://www.youtube.com/watch?v=Uta2SjqPAbE",
+    "yearVerified": false
+  },
+  {
+    "artist": "Klaidonis",
+    "title": "Dziesma Par Patiesību",
+    "year": 2016,
+    "url": "https://www.youtube.com/watch?v=rIWnZW5ZA1Q",
+    "yearVerified": false
+  },
+  {
+    "artist": "Jumprava",
+    "title": "Nedaudz Par Viņu",
+    "year": 2001,
+    "url": "https://www.youtube.com/watch?v=BJ782T4Xv6E",
+    "yearVerified": false
+  },
+  {
+    "artist": "Guntars Račs",
+    "title": "Vēl nav par vēlu",
+    "year": 2017,
+    "url": "https://www.youtube.com/watch?v=DZONQiWzg34",
+    "yearVerified": false
+  },
+  {
+    "artist": "Jumprava",
+    "title": "Upe",
+    "year": 2023,
+    "url": "https://www.youtube.com/watch?v=RMB5YC2mgVA",
+    "yearVerified": false
+  },
+  {
+    "artist": "Ingus Pētersons",
+    "title": "Ar mīlestības pinekļiem",
+    "year": 2005,
+    "url": "https://www.youtube.com/watch?v=y-YC2Jfvg58",
+    "yearVerified": false
+  },
+  {
+    "artist": "Sestā Jūdze",
+    "title": "Es jau tepat vien",
+    "year": 2012,
+    "url": "https://www.youtube.com/watch?v=CfKT1jLv5NI",
+    "yearVerified": false
+  },
+  {
+    "artist": "Sestā Jūdze",
+    "title": "Kapučino un saldējums",
+    "year": 2021,
+    "url": "https://www.youtube.com/watch?v=o6or9jxCxFI",
+    "yearVerified": false
+  },
+  {
+    "artist": "Klaidonis",
+    "title": "Ceru, Gaidu",
+    "year": 2004,
+    "url": "https://www.youtube.com/watch?v=8mxvXNGGlKk",
+    "yearVerified": false
+  },
+  {
+    "artist": "Sestā Jūdze",
+    "title": "Kad saldas ir liepas",
+    "year": 2004,
+    "url": "https://www.youtube.com/watch?v=QA_YxzwrO0U",
+    "yearVerified": false
+  },
+  {
+    "artist": "Viktors Lapčenoks",
+    "title": "Paldies, Ka Tu Man Esi",
+    "year": 2003,
+    "url": "https://www.youtube.com/watch?v=Y3U7rUajUkk",
+    "yearVerified": false
+  },
+  {
+    "artist": "Ojārs Grīnbergs",
+    "title": "Jautrā dziesmiņa",
+    "year": 2002,
+    "url": "https://www.youtube.com/watch?v=YRxoSFLcppA",
+    "yearVerified": false
+  },
+  {
+    "artist": "Līvi",
+    "title": "Dzejnieks",
+    "year": 2006,
+    "url": "https://www.youtube.com/watch?v=h-no8X6u3bE",
+    "yearVerified": false
+  },
+  {
+    "artist": "Zvaigžņu Lietus",
+    "title": "Vecpiebalgas Ūdensrozes",
+    "year": 2016,
+    "url": "https://www.youtube.com/watch?v=WaWa5Ahshzs",
+    "yearVerified": false
+  },
+  {
+    "artist": "Līvi",
+    "title": "Aprīļa pilieni",
+    "year": 2006,
+    "url": "https://www.youtube.com/watch?v=R06aASBdFNs",
+    "yearVerified": false
+  },
+  {
+    "artist": "Ojārs Grīnbergs",
+    "title": "Mežrozīte",
+    "year": 2002,
+    "url": "https://www.youtube.com/watch?v=swRqw04iwZs",
+    "yearVerified": false
+  },
+  {
+    "artist": "Ojārs Grīnbergs",
+    "title": "Tev, mana labā",
+    "year": 1968,
+    "url": "https://www.youtube.com/watch?v=gpZCetV9AQY",
+    "yearVerified": false
+  },
+  {
+    "artist": "Z-Scars",
+    "title": "Tieši Sirdī (Latvian Edition)",
+    "year": 2008,
+    "url": "https://www.youtube.com/watch?v=RZckEtzwm9Y",
+    "yearVerified": false
+  },
+  {
+    "artist": "Jumprava",
+    "title": "Liekos Dīvains",
+    "year": 2005,
+    "url": "https://www.youtube.com/watch?v=v-w4osg5OgM",
+    "yearVerified": false
+  },
+  {
+    "artist": "Ainars Mielavs",
+    "title": "Ja tikai ar pirkstu galiem drīkst",
+    "year": 2002,
+    "url": "https://www.youtube.com/watch?v=fG9J_roTRb8",
+    "yearVerified": false
+  },
+  {
+    "artist": "Zvaigžņu Lietus",
+    "title": "Taurenīts",
+    "year": 2016,
+    "url": "https://www.youtube.com/watch?v=Ok0pK8wrZ4I",
+    "yearVerified": false
+  },
+  {
+    "artist": "Zvaigžņu Lietus",
+    "title": "Lūša nagi (Radio)",
+    "year": 2016,
+    "url": "https://www.youtube.com/watch?v=jmyXl-yrExg",
+    "yearVerified": false
+  },
+  {
+    "artist": "Ingus Pētersons",
+    "title": "Es Dziedāšu Par Tevi, Tēvu Zeme",
+    "year": 2008,
+    "url": "https://www.youtube.com/watch?v=bE01wA4VAcI",
+    "yearVerified": false
+  },
+  {
+    "artist": "Ojārs Grīnbergs",
+    "title": "Atmiņu Lietus",
+    "year": 2001,
+    "url": "https://www.youtube.com/watch?v=vWbTJNvmQ8s",
+    "yearVerified": false
+  },
+  {
+    "artist": "Līvi",
+    "title": "Durvis",
+    "year": 2006,
+    "url": "https://www.youtube.com/watch?v=L6uNZOpncPY",
+    "yearVerified": false
+  },
+  {
+    "artist": "Ainars Mielavs",
+    "title": "Mēs mīlam pieprasīt",
+    "year": 2003,
+    "url": "https://www.youtube.com/watch?v=GspfG9i93ko",
+    "yearVerified": false
+  },
+  {
+    "artist": "Eolika",
+    "title": "Lielā Zive",
+    "year": 1987,
+    "url": "https://www.youtube.com/watch?v=TuLIsC31xIs",
+    "yearVerified": false
+  },
+  {
+    "artist": "Jumprava",
+    "title": "Pagaidām",
+    "year": 2005,
+    "url": "https://www.youtube.com/watch?v=eod4I47UDoA",
+    "yearVerified": false
+  },
+  {
+    "artist": "Zvaigžņu Lietus",
+    "title": "Mana Sirds",
+    "year": 2014,
+    "url": "https://www.youtube.com/watch?v=KndyGuNNR_k",
+    "yearVerified": false
+  },
+  {
+    "artist": "Jumprava",
+    "title": "Kailass",
+    "year": 2005,
+    "url": "https://www.youtube.com/watch?v=ZhpBp-9RTY0",
+    "yearVerified": false
+  },
+  {
+    "artist": "Ojārs Grīnbergs",
+    "title": "Lai svinam šo dienu (Sens stāsts)",
+    "year": 2002,
+    "url": "https://www.youtube.com/watch?v=Vpf_cb9nplE",
+    "yearVerified": false
+  },
+  {
+    "artist": "Ainars Mielavs",
+    "title": "Vēl tu rozes plūc",
+    "year": 2011,
+    "url": "https://www.youtube.com/watch?v=Zbjg_hrri5c",
+    "yearVerified": false
+  },
+  {
+    "artist": "Ainars Mielavs",
+    "title": "Divas sirdis",
+    "year": 2011,
+    "url": "https://www.youtube.com/watch?v=XtdKgiY3HIE",
+    "yearVerified": false
+  },
+  {
+    "artist": "Zvaigžņu Lietus",
+    "title": "M?Lest?Ba Nav Sp?Le",
+    "year": 2014,
+    "url": "https://www.youtube.com/watch?v=qo7pTsUYQb8",
+    "yearVerified": false
+  },
+  {
+    "artist": "Ainars Mielavs",
+    "title": "Es nāku uz taviem smiekliem",
+    "year": 2000,
+    "url": "https://www.youtube.com/watch?v=zHeFF6r1zxo",
+    "yearVerified": false
+  },
+  {
+    "artist": "Pērkons",
+    "title": "Ievads",
+    "year": 2021,
+    "url": "https://www.youtube.com/watch?v=gQ9aOvkdM6k",
+    "yearVerified": false
+  },
+  {
+    "artist": "Ojārs Grīnbergs",
+    "title": "Zaļā Kļava",
+    "year": 2001,
+    "url": "https://www.youtube.com/watch?v=cuiE6rL2whU",
+    "yearVerified": false
+  },
+  {
+    "artist": "Zvaigžņu Lietus",
+    "title": "Krēslas Stunda",
+    "year": 2018,
+    "url": "https://www.youtube.com/watch?v=iuZUOqlRfbE",
+    "yearVerified": false
+  },
+  {
+    "artist": "Alis P",
+    "title": "Aizvējā (Shelter From the Storm)",
+    "year": 2005,
+    "url": "https://www.youtube.com/watch?v=Te0ZtCItLEw",
+    "yearVerified": false
+  },
+  {
+    "artist": "Pērkons",
+    "title": "Saliksim muguras kopā",
+    "year": 2021,
+    "url": "https://www.youtube.com/watch?v=fhhjeMpBwNY",
+    "yearVerified": false
+  },
+  {
+    "artist": "Eolika",
+    "title": "Karavāna",
+    "year": 1987,
+    "url": "https://www.youtube.com/watch?v=t7PHv_2HgN0",
+    "yearVerified": false
+  },
+  {
+    "artist": "Pērkons",
+    "title": "Kas tu esi?",
+    "year": 2021,
+    "url": "https://www.youtube.com/watch?v=lttgL6ovRzs",
+    "yearVerified": false
+  },
+  {
+    "artist": "Pērkons",
+    "title": "Es zinu ostu",
+    "year": 2021,
+    "url": "https://www.youtube.com/watch?v=gepOerbzuHg",
+    "yearVerified": false
+  },
+  {
+    "artist": "Ojārs Grīnbergs",
+    "title": "Ņem Uz Plaukstas Mākonīti",
+    "year": 2001,
+    "url": "https://www.youtube.com/watch?v=fQU-s8VX30s",
+    "yearVerified": false
+  },
+  {
+    "artist": "Aija Kukule",
+    "title": "Pīlādzīt!",
+    "year": 2001,
+    "url": "https://www.youtube.com/watch?v=lskYQ6h9U90",
+    "yearVerified": false
+  },
+  {
+    "artist": "Aija Kukule",
+    "title": "Robots",
+    "year": 1986,
+    "url": "https://www.youtube.com/watch?v=wjv0mDqA0Pk",
+    "yearVerified": false
+  },
+  {
+    "artist": "Aija Kukule",
+    "title": "Atgriesanas",
+    "year": 1981,
+    "url": "https://www.youtube.com/watch?v=jUTsXEKYFuA",
+    "yearVerified": false
+  },
+  {
+    "artist": "Baltie Lāči",
+    "title": "Mātēm",
+    "year": 2008,
+    "url": "https://www.youtube.com/watch?v=L9h_wOOGgwk",
+    "yearVerified": false
+  },
+  {
+    "artist": "Satellites LV",
+    "title": "Pirmais",
+    "year": 2009,
+    "url": "https://www.youtube.com/watch?v=UstNSMtqlo8",
+    "yearVerified": false
+  },
+  {
+    "artist": "Satellites LV",
+    "title": "Cilvēks Tik Uz Pus",
+    "year": 2014,
+    "url": "https://www.youtube.com/watch?v=pzJZC65cZS0",
+    "yearVerified": false
+  },
+  {
+    "artist": "Viktors Lapčenoks",
+    "title": "Ūdensrozes",
+    "year": 1994,
+    "url": "https://www.youtube.com/watch?v=T5_fJsEtxGw",
+    "yearVerified": false
+  },
+  {
+    "artist": "Ieva Akuratere",
+    "title": "Viss Vēl Būs",
+    "year": 2022,
+    "url": "https://www.youtube.com/watch?v=65icHAJbGpA",
+    "yearVerified": false
+  },
+  {
+    "artist": "Ieva Akuratere",
+    "title": "Dieva Suņi",
+    "year": 2022,
+    "url": "https://www.youtube.com/watch?v=Vr3foUm_KAc",
+    "yearVerified": false
+  },
+  {
+    "artist": "Ieva Akuratere",
+    "title": "Nevainīgais",
+    "year": 2022,
+    "url": "https://www.youtube.com/watch?v=y6sbjDHFCRw",
+    "yearVerified": false
+  },
+  {
+    "artist": "Laima Vaikule",
+    "title": "Mes Ar Tevi Dejosim",
+    "year": 2013,
+    "url": "https://www.youtube.com/watch?v=H5l-VOix9l0",
+    "yearVerified": false
+  },
+  {
+    "artist": "Olga Rajecka",
+    "title": "Mēs Dejojam",
+    "year": 2002,
+    "url": "https://www.youtube.com/watch?v=pVg9WpyUk5k",
+    "yearVerified": false
+  },
+  {
+    "artist": "Alis P",
+    "title": "Katru Rītu",
+    "year": 2014,
+    "url": "https://www.youtube.com/watch?v=hLHJgnS7Wg0",
+    "yearVerified": false
+  },
+  {
+    "artist": "IGO",
+    "title": "Kā Senā Dziesmā",
+    "year": 1998,
+    "url": "https://www.youtube.com/watch?v=AsC4GdIsuGE",
+    "yearVerified": false
+  },
+  {
+    "artist": "Pērkons",
+    "title": "Balāde Par Gulbi",
+    "year": 2009,
+    "url": "https://www.youtube.com/watch?v=c5YK8UrXW7c",
+    "yearVerified": false
+  },
+  {
+    "artist": "Guntars Račs",
+    "title": "Pasaules vidū",
+    "year": 2015,
+    "url": "https://www.youtube.com/watch?v=w-ppoHQHazA",
+    "yearVerified": false
+  },
+  {
+    "artist": "Guntis Veits",
+    "title": "Kā Būs - Tā Būs!",
+    "year": 2000,
+    "url": "https://www.youtube.com/watch?v=qcZMEq11fRQ",
+    "yearVerified": false
+  },
+  {
+    "artist": "Olga Rajecka",
+    "title": "Svētku Diena (Day of Celebration)",
+    "year": 2010,
+    "url": "https://www.youtube.com/watch?v=9haef9RZdYI",
+    "yearVerified": false
+  },
+  {
+    "artist": "Ingus Pētersons",
+    "title": "Varavīksne",
+    "year": 1981,
+    "url": "https://www.youtube.com/watch?v=aTBLtOVTiYU",
+    "yearVerified": false
+  },
+  {
+    "artist": "Laima Vaikule",
+    "title": "Vilcieni",
+    "year": 2013,
+    "url": "https://www.youtube.com/watch?v=rHNMW5vJCJU",
+    "yearVerified": false
+  },
+  {
+    "artist": "Olga Rajecka",
+    "title": "Vakar, Šodien, Rīt",
+    "year": 2002,
+    "url": "https://www.youtube.com/watch?v=xouxYgPOH0A",
+    "yearVerified": false
+  },
+  {
+    "artist": "Olga Rajecka",
+    "title": "Visskaistākais Gadalaiks",
+    "year": 2002,
+    "url": "https://www.youtube.com/watch?v=7ARf3WlWmW8",
+    "yearVerified": false
+  },
+  {
+    "artist": "Olga Rajecka",
+    "title": "Robots",
+    "year": 2014,
+    "url": "https://www.youtube.com/watch?v=N_hbRy_YITg",
+    "yearVerified": false
+  },
+  {
+    "artist": "Linga",
+    "title": "Wave",
+    "year": 2026,
+    "url": "https://www.youtube.com/watch?v=qCps882L6BU",
+    "yearVerified": false
+  },
+  {
+    "artist": "Nora Bumbiere",
+    "title": "Ķiršu Lietus",
+    "year": 1995,
+    "url": "https://www.youtube.com/watch?v=F_81LOMKR_4",
+    "yearVerified": false
+  },
+  {
+    "artist": "Linga",
+    "title": "ENERGY",
+    "year": 2026,
+    "url": "https://www.youtube.com/watch?v=A7fWpkpgA78",
+    "yearVerified": false
+  },
+  {
+    "artist": "Aija Andrejeva",
+    "title": "Dvēselīte",
+    "year": 2009,
+    "url": "https://www.youtube.com/watch?v=PMVBKv79nkA",
+    "yearVerified": false
+  },
+  {
+    "artist": "Linga",
+    "title": "Royalty",
+    "year": 2026,
+    "url": "https://www.youtube.com/watch?v=95TkBfmtSk0",
+    "yearVerified": false
+  },
+  {
+    "artist": "IGO",
+    "title": "Synth Love",
+    "year": 2008,
+    "url": "https://www.youtube.com/watch?v=V026wASKz2o",
+    "yearVerified": false
+  },
+  {
+    "artist": "Ojārs Grīnbergs",
+    "title": "Kāpēc man dziedāt svešu dziesmu...",
+    "year": 1970,
+    "url": "https://www.youtube.com/watch?v=5ZstzG7hB2Y",
+    "yearVerified": false
+  },
+  {
+    "artist": "Linga",
+    "title": "AWAKE",
+    "year": 2026,
+    "url": "https://www.youtube.com/watch?v=RgkEszv2qdo",
+    "yearVerified": false
+  },
+  {
+    "artist": "Linga",
+    "title": "PARTY HOURS",
+    "year": 2026,
+    "url": "https://www.youtube.com/watch?v=yoQ1dD2lf8Y",
+    "yearVerified": false
+  },
+  {
+    "artist": "Linga",
+    "title": "Real",
+    "year": 2026,
+    "url": "https://www.youtube.com/watch?v=HjawQCr4Nrk",
+    "yearVerified": false
+  },
+  {
+    "artist": "Linga",
+    "title": "High Grade",
+    "year": 2026,
+    "url": "https://www.youtube.com/watch?v=-tWglVk-IUc",
+    "yearVerified": false
+  },
+  {
+    "artist": "Linga",
+    "title": "Bwoy",
+    "year": 2026,
+    "url": "https://www.youtube.com/watch?v=9161unwniac",
+    "yearVerified": false
+  },
+  {
+    "artist": "Hospitāļu iela",
+    "title": "Pops",
+    "year": 2004,
+    "url": "https://www.youtube.com/watch?v=EAGary0IGoA",
+    "yearVerified": false
+  },
+  {
+    "artist": "Hospitāļu iela",
+    "title": "Teritorija",
+    "year": 2005,
+    "url": "https://www.youtube.com/watch?v=7Fmfu-nF4T4",
+    "yearVerified": false
+  },
+  {
+    "artist": "Hospitāļu iela",
+    "title": "Vārdnīca",
+    "year": 2004,
+    "url": "https://www.youtube.com/watch?v=C-gSeOP2ru8",
+    "yearVerified": false
+  },
+  {
+    "artist": "Hospitāļu iela",
+    "title": "Nesaki Nevienam",
+    "year": 2005,
+    "url": "https://www.youtube.com/watch?v=oUWYFCodYHE",
+    "yearVerified": false
+  },
+  {
+    "artist": "Hospitāļu iela",
+    "title": "Lūdzējs",
+    "year": 2005,
+    "url": "https://www.youtube.com/watch?v=0biaQbGQ1_c",
+    "yearVerified": false
+  },
+  {
+    "artist": "Hospitāļu iela",
+    "title": "Redzu Tevi Šeit",
+    "year": 2005,
+    "url": "https://www.youtube.com/watch?v=7RyJetFa4Ow",
+    "yearVerified": false
+  },
+  {
+    "artist": "Saldās Sejas",
+    "title": "Iemīlējies autobuss",
+    "year": 2018,
+    "url": "https://www.youtube.com/watch?v=LsuMYwg35Q0",
+    "yearVerified": false
+  },
+  {
+    "artist": "Saldās Sejas",
+    "title": "Alus dziesma",
+    "year": 2018,
+    "url": "https://www.youtube.com/watch?v=lmPPIuwsZi8",
+    "yearVerified": false
+  },
+  {
+    "artist": "Saldās Sejas",
+    "title": "Dzimis mīlēt",
+    "year": 2022,
+    "url": "https://www.youtube.com/watch?v=Knx-yNQQ98I",
+    "yearVerified": false
+  },
+  {
+    "artist": "Saldās Sejas",
+    "title": "Ja tu vēlēsies",
+    "year": 2020,
+    "url": "https://www.youtube.com/watch?v=Gf2v5Cvgq7A",
+    "yearVerified": false
+  },
+  {
+    "artist": "Borowa MC",
+    "title": "Atmosfera",
+    "year": 2023,
+    "url": "https://www.youtube.com/watch?v=7iEAHQME6eM",
+    "yearVerified": false
+  },
+  {
+    "artist": "Borowa MC",
+    "title": "Eima Eima",
+    "year": 2017,
+    "url": "https://www.youtube.com/watch?v=oSgCNBx-kwQ",
+    "yearVerified": false
+  },
+  {
+    "artist": "Borowa MC",
+    "title": "Tu Vari",
+    "year": 2020,
+    "url": "https://www.youtube.com/watch?v=1P8hNDj2XF0",
+    "yearVerified": false
+  },
+  {
+    "artist": "Borowa MC",
+    "title": "Aizlaid pa vējam",
+    "year": 2009,
+    "url": "https://www.youtube.com/watch?v=97Ui3AquTx4",
+    "yearVerified": false
+  },
+  {
+    "artist": "Borowa MC",
+    "title": "Rūtoj",
+    "year": 2013,
+    "url": "https://www.youtube.com/watch?v=vd7TSiHv2CM",
+    "yearVerified": false
+  },
+  {
+    "artist": "Musiqq",
+    "title": "Ieslēdz gaismu",
+    "year": 2024,
+    "url": "https://www.youtube.com/watch?v=y6iXwO4C0zg",
+    "yearVerified": false
+  },
+  {
+    "artist": "Saldās Sejas",
+    "title": "Paldies par dāvanām",
+    "year": 2019,
+    "url": "https://www.youtube.com/watch?v=NtJroji845Q",
+    "yearVerified": false
+  },
+  {
+    "artist": "Saldās Sejas",
+    "title": "Ziemassvētku gars",
+    "year": 2019,
+    "url": "https://www.youtube.com/watch?v=iXKxwSqXedo",
+    "yearVerified": false
+  },
+  {
+    "artist": "Latgalīšu Reps",
+    "title": "Pādejuo Pītura",
+    "year": 2022,
+    "url": "https://www.youtube.com/watch?v=k4f85Gft-0Q",
+    "yearVerified": false
+  },
+  {
+    "artist": "Latgalīšu Reps",
+    "title": "Ar Kaifu",
+    "year": 2024,
+    "url": "https://www.youtube.com/watch?v=KMxqnP1g9RQ",
+    "yearVerified": false
+  },
+  {
+    "artist": "Borowa MC",
+    "title": "Eņģeļs",
+    "year": 2014,
+    "url": "https://www.youtube.com/watch?v=oXGCFolH8NU",
+    "yearVerified": false
+  },
+  {
+    "artist": "Jānis Stībelis",
+    "title": "Par Daudz",
+    "year": 2023,
+    "url": "https://www.youtube.com/watch?v=qh6AhMGAidE",
+    "yearVerified": false
+  },
+  {
+    "artist": "Latgalīšu Reps",
+    "title": "Vasaras Grūvs",
+    "year": 2026,
+    "url": "https://www.youtube.com/watch?v=VlqP9p7U6wM",
+    "yearVerified": false
+  },
+  {
+    "artist": "Latgalīšu Reps",
+    "title": "Siļķe Kažokā",
+    "year": 2024,
+    "url": "https://www.youtube.com/watch?v=HJhrCncEZyY",
+    "yearVerified": false
+  },
+  {
+    "artist": "Jānis Stībelis",
+    "title": "Goodbye My Love",
+    "year": 2017,
+    "url": "https://www.youtube.com/watch?v=OGxfz_urVOA",
+    "yearVerified": false
+  },
+  {
+    "artist": "Jānis Stībelis",
+    "title": "Straume",
+    "year": 2026,
+    "url": "https://www.youtube.com/watch?v=jYH8BDA9Y40",
+    "yearVerified": false
+  },
+  {
+    "artist": "Jānis Stībelis",
+    "title": "Kad Sapņi Izbeigsies",
+    "year": 2014,
+    "url": "https://www.youtube.com/watch?v=aoS228WWMqc",
+    "yearVerified": false
+  },
+  {
+    "artist": "Jānis Stībelis",
+    "title": "Klusumā",
+    "year": 2014,
+    "url": "https://www.youtube.com/watch?v=KS98P9z5WG0",
+    "yearVerified": false
+  },
+  {
+    "artist": "Ainars Virga",
+    "title": "Ja tu mīli",
+    "year": 2007,
+    "url": "https://www.youtube.com/watch?v=-14HTGIp5oU",
+    "yearVerified": false
+  },
+  {
+    "artist": "Jānis Stībelis",
+    "title": "Tikai Tev",
+    "year": 2003,
+    "url": "https://www.youtube.com/watch?v=tq9CW2zsb84",
+    "yearVerified": false
+  },
+  {
+    "artist": "Klaidonis",
+    "title": "Ja Tev Galva Savā Vietā",
+    "year": 2016,
+    "url": "https://www.youtube.com/watch?v=HJOEL2bgdZc",
+    "yearVerified": false
+  },
+  {
+    "artist": "Klaidonis",
+    "title": "Vienu Saules Rietu",
+    "year": 2015,
+    "url": "https://www.youtube.com/watch?v=uQLJwjjxMTM",
+    "yearVerified": false
+  },
+  {
+    "artist": "Sestā Jūdze",
+    "title": "Ievai 2003",
+    "year": 2004,
+    "url": "https://www.youtube.com/watch?v=1XoK1LxKjGg",
+    "yearVerified": false
+  },
+  {
+    "artist": "Sestā Jūdze",
+    "title": "Es iemīlēšos Tevī...",
+    "year": 2004,
+    "url": "https://www.youtube.com/watch?v=O3hl5OlwG28",
+    "yearVerified": false
+  },
+  {
+    "artist": "Klaidonis",
+    "title": "Remdinājums",
+    "year": 2016,
+    "url": "https://www.youtube.com/watch?v=kDQfL7q-gpM",
+    "yearVerified": false
+  },
+  {
+    "artist": "Sestā Jūdze",
+    "title": "Gan jau 2003",
+    "year": 2003,
+    "url": "https://www.youtube.com/watch?v=YRYJ0Kx5Jps",
+    "yearVerified": false
+  },
+  {
+    "artist": "Klaidonis",
+    "title": "Vai Tas Var Būt",
+    "year": 2015,
+    "url": "https://www.youtube.com/watch?v=qQPyOye_Lgo",
+    "yearVerified": false
+  },
+  {
+    "artist": "Klaidonis",
+    "title": "Es Ilgi Klusēju",
+    "year": 2015,
+    "url": "https://www.youtube.com/watch?v=jvWZpL8pct0",
+    "yearVerified": false
+  },
+  {
+    "artist": "Klaidonis",
+    "title": "Laimes Brīdis",
+    "year": 2016,
+    "url": "https://www.youtube.com/watch?v=f2drTrqdvm4",
+    "yearVerified": false
+  },
+  {
+    "artist": "Sestā Jūdze",
+    "title": "Iebrien manā saulrietā",
+    "year": 2012,
+    "url": "https://www.youtube.com/watch?v=VxnUSqdGL6w",
+    "yearVerified": false
+  },
+  {
+    "artist": "Sestā Jūdze",
+    "title": "Emigrants",
+    "year": 2004,
+    "url": "https://www.youtube.com/watch?v=EE0tCiSstGw",
+    "yearVerified": false
+  },
+  {
+    "artist": "Z-Scars",
+    "title": "Izģērbies (Latvian Edition)",
+    "year": 2008,
+    "url": "https://www.youtube.com/watch?v=aM7xDx6rarE",
+    "yearVerified": false
+  },
+  {
+    "artist": "Z-Scars",
+    "title": "Cauri Pilsētai (Latvian Edition)",
+    "year": 2008,
+    "url": "https://www.youtube.com/watch?v=gr8RNezOOF4",
+    "yearVerified": false
+  },
+  {
+    "artist": "Jumprava",
+    "title": "Inkarmo",
+    "year": 2005,
+    "url": "https://www.youtube.com/watch?v=3qgGWMZEJ1Q",
+    "yearVerified": false
+  },
+  {
+    "artist": "Jumprava",
+    "title": "Sprādze",
+    "year": 2009,
+    "url": "https://www.youtube.com/watch?v=MDir_xHZOwI",
+    "yearVerified": false
+  },
+  {
+    "artist": "Z-Scars",
+    "title": "Mana Mīļā (Latvian Edition)",
+    "year": 2008,
+    "url": "https://www.youtube.com/watch?v=2ONq6nEs-_U",
+    "yearVerified": false
+  },
+  {
+    "artist": "Jumprava",
+    "title": "Elpas Cena",
+    "year": 2005,
+    "url": "https://www.youtube.com/watch?v=g3B9gpf7hp4",
+    "yearVerified": false
+  },
+  {
+    "artist": "Z-Scars",
+    "title": "Labrīt! (Latvian Edition)",
+    "year": 2008,
+    "url": "https://www.youtube.com/watch?v=FAdDqVd-kOw",
+    "yearVerified": false
+  },
+  {
+    "artist": "Z-Scars",
+    "title": "Varbūt",
+    "year": 2004,
+    "url": "https://www.youtube.com/watch?v=8C03ndCtKHQ",
+    "yearVerified": false
+  },
+  {
+    "artist": "Z-Scars",
+    "title": "Nebaidies un Viss (Latvian Edition)",
+    "year": 2008,
+    "url": "https://www.youtube.com/watch?v=MVvcE4cZvFg",
+    "yearVerified": false
+  },
+  {
+    "artist": "Jumprava",
+    "title": "Par Daudz",
+    "year": 2005,
+    "url": "https://www.youtube.com/watch?v=0jMp0qFHZBs",
+    "yearVerified": false
+  },
+  {
+    "artist": "Ainars Mielavs",
+    "title": "Ar dzimtenes sajūtu miegā",
+    "year": 2002,
+    "url": "https://www.youtube.com/watch?v=n5sqa6SZJrg",
+    "yearVerified": false
+  },
+  {
+    "artist": "Sestā Jūdze",
+    "title": "Lietus blūzs",
+    "year": 2004,
+    "url": "https://www.youtube.com/watch?v=N0RHi4fxS94",
+    "yearVerified": false
+  },
+  {
+    "artist": "Jumprava",
+    "title": "Trajektorija",
+    "year": 2001,
+    "url": "https://www.youtube.com/watch?v=vLSTeiEe3mQ",
+    "yearVerified": false
+  },
+  {
+    "artist": "Ainars Mielavs",
+    "title": "Tikai pārpratums",
+    "year": 2002,
+    "url": "https://www.youtube.com/watch?v=_OdA1kPMw8o",
+    "yearVerified": false
+  },
+  {
+    "artist": "Ainars Mielavs",
+    "title": "Viens pret vienu",
+    "year": 2002,
+    "url": "https://www.youtube.com/watch?v=3D15EA00zLs",
+    "yearVerified": false
+  },
+  {
+    "artist": "Ainars Mielavs",
+    "title": "Visvairāk un vismazāk",
+    "year": 2000,
+    "url": "https://www.youtube.com/watch?v=6lx1cb1Znm0",
+    "yearVerified": false
+  },
+  {
+    "artist": "Jumprava",
+    "title": "Dzinējsuns",
+    "year": 2001,
+    "url": "https://www.youtube.com/watch?v=j85Q3sXcLU8",
+    "yearVerified": false
+  },
+  {
+    "artist": "Ainars Mielavs",
+    "title": "Piparmētru paldies",
+    "year": 2003,
+    "url": "https://www.youtube.com/watch?v=-rEiVsLk8GA",
+    "yearVerified": false
+  },
+  {
+    "artist": "Ainars Mielavs",
+    "title": "Par un pret",
+    "year": 2000,
+    "url": "https://www.youtube.com/watch?v=OKbdeG40riY",
+    "yearVerified": false
+  },
+  {
+    "artist": "Zvaigžņu Lietus",
+    "title": "Saki, Jūra",
+    "year": 2002,
+    "url": "https://www.youtube.com/watch?v=yvN7xOQFuRc",
+    "yearVerified": false
+  },
+  {
+    "artist": "Zvaigžņu Lietus",
+    "title": "Acis Tumsīgās",
+    "year": 2016,
+    "url": "https://www.youtube.com/watch?v=wPeDqH8YeK8",
+    "yearVerified": false
+  },
+  {
+    "artist": "Musiqq",
+    "title": "Silta Sirds",
+    "year": 2015,
+    "url": "https://www.youtube.com/watch?v=TSAqqh9ZF04",
+    "yearVerified": false
+  },
+  {
+    "artist": "Musiqq",
+    "title": "Miljonārs",
+    "year": 2014,
+    "url": "https://www.youtube.com/watch?v=MEorVmx3qyw",
+    "yearVerified": false
+  },
+  {
+    "artist": "Musiqq",
+    "title": "Saule Šodien Auksta",
+    "year": 2014,
+    "url": "https://www.youtube.com/watch?v=CDs8PZzduN0",
+    "yearVerified": false
+  },
+  {
+    "artist": "Musiqq",
+    "title": "Mūzika Plūst Pa Vēnām",
+    "year": 2014,
+    "url": "https://www.youtube.com/watch?v=QaVjzguj1kU",
+    "yearVerified": false
+  },
+  {
+    "artist": "Musiqq",
+    "title": "Mūsu Jaunība Gara",
+    "year": 2019,
+    "url": "https://www.youtube.com/watch?v=ZPZ35Rq6pJo",
+    "yearVerified": false
+  },
+  {
+    "artist": "Zvaigžņu Lietus",
+    "title": "Vec? Kovboja Dziesma",
+    "year": 2014,
+    "url": "https://www.youtube.com/watch?v=uQ_WQK5bZM8",
+    "yearVerified": false
+  },
+  {
+    "artist": "Latgalīšu Reps",
+    "title": "Ostoitīs Veikals",
+    "year": 2018,
+    "url": "https://www.youtube.com/watch?v=GDeCxhuEU9I",
+    "yearVerified": false
+  },
+  {
+    "artist": "Līvi",
+    "title": "Dieva Dēls",
+    "year": 2000,
+    "url": "https://www.youtube.com/watch?v=pEjhMazYwSk",
+    "yearVerified": false
+  },
+  {
+    "artist": "Zvaigžņu Lietus",
+    "title": "Paldies",
+    "year": 2014,
+    "url": "https://www.youtube.com/watch?v=OGpoqZnW80E",
+    "yearVerified": false
+  },
+  {
+    "artist": "Zvaigžņu Lietus",
+    "title": "Zvaigžņu Lietus (2024)",
+    "year": 2024,
+    "url": "https://www.youtube.com/watch?v=B7JmTllH3KI",
+    "yearVerified": false
+  },
+  {
+    "artist": "Zvaigžņu Lietus",
+    "title": "Pēc 100 Tūkstoš Gadiem",
+    "year": 2024,
+    "url": "https://www.youtube.com/watch?v=mdHZ9Et-Jp8",
+    "yearVerified": false
+  },
+  {
+    "artist": "Latgalīšu Reps",
+    "title": "Cyta Dzela",
+    "year": 2021,
+    "url": "https://www.youtube.com/watch?v=womedffFHfA",
+    "yearVerified": false
+  },
+  {
+    "artist": "Ieva Akuratere",
+    "title": "Viena Diena",
+    "year": 2022,
+    "url": "https://www.youtube.com/watch?v=qREfg1GjGUI",
+    "yearVerified": false
+  },
+  {
+    "artist": "Satellites LV",
+    "title": "Policija Brauc!",
+    "year": 2009,
+    "url": "https://www.youtube.com/watch?v=BD_aQuG3qwA",
+    "yearVerified": false
+  },
+  {
+    "artist": "Satellites LV",
+    "title": "Karavirini",
+    "year": 2009,
+    "url": "https://www.youtube.com/watch?v=u1ZQ5VUnbF0",
+    "yearVerified": false
+  },
+  {
+    "artist": "Satellites LV",
+    "title": "Bezgaliba",
+    "year": 2012,
+    "url": "https://www.youtube.com/watch?v=5o1b17YMdIc",
+    "yearVerified": false
+  },
+  {
+    "artist": "Ieva Akuratere",
+    "title": "Piena Ceļš",
+    "year": 2010,
+    "url": "https://www.youtube.com/watch?v=-jtxxxXNmLA",
+    "yearVerified": false
+  },
+  {
+    "artist": "Satellites LV",
+    "title": "Vēlos, Lai Tu Zini",
+    "year": 2018,
+    "url": "https://www.youtube.com/watch?v=rCDzYT6fQzU",
+    "yearVerified": false
+  },
+  {
+    "artist": "Satellites LV",
+    "title": "Paliec, Neaizej!",
+    "year": 2009,
+    "url": "https://www.youtube.com/watch?v=l-0ScuPaW0A",
+    "yearVerified": false
+  },
+  {
+    "artist": "Satellites LV",
+    "title": "Mākslas Darbs",
+    "year": 2018,
+    "url": "https://www.youtube.com/watch?v=kh0_HxwT5Po",
+    "yearVerified": false
+  },
+  {
+    "artist": "Olga Rajecka",
+    "title": "Ar Savādu Smaidu (With Peculiar Smile)",
+    "year": 2012,
+    "url": "https://www.youtube.com/watch?v=vRdl-ckBahQ",
+    "yearVerified": false
+  },
+  {
+    "artist": "Olga Rajecka",
+    "title": "Puķe",
+    "year": 2002,
+    "url": "https://www.youtube.com/watch?v=aeppxhE59Pg",
+    "yearVerified": false
+  },
+  {
+    "artist": "Olga Rajecka",
+    "title": "Labirints",
+    "year": 2002,
+    "url": "https://www.youtube.com/watch?v=DZWBsEeFjTs",
+    "yearVerified": false
+  },
+  {
+    "artist": "Olga Rajecka",
+    "title": "Šūpļadziesma",
+    "year": 2002,
+    "url": "https://www.youtube.com/watch?v=w8b0dtly2e8",
+    "yearVerified": false
+  },
+  {
+    "artist": "Olga Rajecka",
+    "title": "Tā Nepiedzimt Nekur",
+    "year": 2002,
+    "url": "https://www.youtube.com/watch?v=lK3PZ6vdum0",
+    "yearVerified": false
+  },
+  {
+    "artist": "Olga Rajecka",
+    "title": "Lai Rausi",
+    "year": 2014,
+    "url": "https://www.youtube.com/watch?v=YJAL4xgTkNQ",
+    "yearVerified": false
+  },
+  {
+    "artist": "Hospitāļu iela",
+    "title": "Hospitāļu Iela",
+    "year": 2005,
+    "url": "https://www.youtube.com/watch?v=E8OoSyCC-ss",
+    "yearVerified": false
+  },
+  {
+    "artist": "Hospitāļu iela",
+    "title": "Vilcene",
+    "year": 2004,
+    "url": "https://www.youtube.com/watch?v=4DSEKG8Pjq4",
+    "yearVerified": false
+  },
+  {
+    "artist": "Saldās Sejas",
+    "title": "Uz mājām",
+    "year": 2018,
+    "url": "https://www.youtube.com/watch?v=aaPo44QAnL8",
+    "yearVerified": false
+  },
+  {
+    "artist": "Jānis Stībelis",
+    "title": "Glāze Piena",
+    "year": 2007,
+    "url": "https://www.youtube.com/watch?v=ZMOtVJrQKEE",
+    "yearVerified": false
+  },
+  {
+    "artist": "Jānis Stībelis",
+    "title": "Optimists",
+    "year": 2019,
+    "url": "https://www.youtube.com/watch?v=qMIQA5Yw3CI",
+    "yearVerified": false
+  },
+  {
+    "artist": "Jānis Stībelis",
+    "title": "Paliec Tepat",
+    "year": 2006,
+    "url": "https://www.youtube.com/watch?v=jsiCYbCvnBw",
+    "yearVerified": false
+  },
+  {
+    "artist": "Klaidonis",
+    "title": "Viss Pāriet...",
+    "year": 2016,
+    "url": "https://www.youtube.com/watch?v=ASXSp1AlYdg",
+    "yearVerified": false
+  },
+  {
+    "artist": "Hospitāļu iela",
+    "title": "Visādas mazas veiksmītes",
+    "year": 2007,
+    "url": "https://www.youtube.com/watch?v=FZNKzooOpnY",
+    "yearVerified": false
+  },
+  {
+    "artist": "Klaidonis",
+    "title": "Gaidot Mājās",
+    "year": 2004,
+    "url": "https://www.youtube.com/watch?v=0ObS-9oxUNU",
+    "yearVerified": false
+  },
+  {
+    "artist": "Borowa MC",
+    "title": "Es Tevi Miloju",
+    "year": 2007,
+    "url": "https://www.youtube.com/watch?v=UBXytKBOO74",
+    "yearVerified": false
   }
 ]
-

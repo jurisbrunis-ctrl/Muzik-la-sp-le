@@ -96,7 +96,7 @@ body.ink-overlay-open #soloFrame{position:fixed;inset:0;width:100vw;height:100vh
 <details id="playerDetails" hidden><summary>YouTube atskaņotājs vadītājam</summary><div id="external" hidden><div id="player"></div><p><a id="yt" class="action secondary" target="_blank" rel="noopener noreferrer">Atvērt YouTube</a></p></div></details>
 <section id="soloSection">
 <label><input id="soloEnabled" type="checkbox"> Rādīt spēlētāja laukumu solo spēlei</label>
-<div id="soloBoardWrap" hidden><iframe id="soloFrame" src="board.html?solo=1&amp;v=mobile-2" title="Spēlētāja bingo laukums"></iframe></div>
+<div id="soloBoardWrap" hidden><iframe id="soloFrame" src="board.html?solo=1&amp;v=lists-500" title="Spēlētāja bingo laukums"></iframe></div>
 </section></section>
 <section id="finish" class="panel center" hidden><h2>Spēle pabeigta</h2><p id="result"></p><button id="again">Spēlēt vēlreiz</button> <button id="edit" class="secondary">Rediģēt sarakstu</button></section>
 </main>
@@ -130,4 +130,4 @@ if(new URLSearchParams(location.search).get('view')==='editor'){
   $('options').hidden=false;$('options').open=true;
   document.querySelector('h1').textContent='Dziesmu rediģēšana';
 }
-</script><script src="playlist-editor.js?v=mobile-2"></script><script src="game.js?v=mobile-2"></script></body></html>
+</script><script src="playlist-editor.js?v=lists-500"></script><script src="game.js?v=lists-500"></script></body></html>

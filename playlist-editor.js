@@ -1,5 +1,5 @@
 let editingSongIndex=-1;
-function draftKey(name){return 'music-quiz-playlist:'+location.pathname.replace(/[^/]*$/,'')+':'+name}
+function draftKey(name){return 'music-quiz-playlist:'+location.pathname.replace(/[^/]*$/,'') +':v500:'+name}
 function readPlaylistDraft(name){
   try{
     const raw=localStorage.getItem(draftKey(name));
