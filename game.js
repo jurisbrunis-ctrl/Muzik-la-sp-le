@@ -31,6 +31,7 @@ window.addEventListener('message',e=>{
 });
 function showRound(){
   stop();revealed=false;
+  $('soloFrame').contentWindow?.postMessage({type:'quiz-new-round'},location.origin);
   updateSolo();
   const t=order[index];mode=Math.floor(Math.random()*modes.length);
   $('round').textContent=`DZIESMA ${index+1} / ${order.length}`;
@@ -163,17 +164,21 @@ function addYoutubeTracks(data){
   renderList();
 }
 const playlistFiles={mix:'songs.json',latvian:'latviesu.json',hits:'hits-1960-1999.json'};
-let playlistRequest=0;
+let playlistRequest=0,activePlaylist=null;
 async function loadPlaylist(name){
   const request=++playlistRequest;
+  activePlaylist=null;
   $('start').disabled=true;$('playlistStatus').textContent='Ielādē dziesmu sarakstu…';
   try{
-    const response=await fetch('./'+playlistFiles[name]);
-    if(!response.ok)throw new Error('HTTP '+response.status);
-    const data=await response.json();
+    let data=readPlaylistDraft(name);
+    if(!data){
+      const response=await fetch('./'+playlistFiles[name]);
+      if(!response.ok)throw new Error('HTTP '+response.status);
+      data=await response.json();
+    }
     if(request!==playlistRequest)return;
     for(const t of tracks)if(t.src)URL.revokeObjectURL(t.src);
-    tracks.splice(0);addYoutubeTracks(data);
+    tracks.splice(0);activePlaylist=name;addYoutubeTracks(data);
     $('playlistStatus').textContent=tracks.length+' dziesmas gatavas spēlei.';
   }catch{
     if(request!==playlistRequest)return;
@@ -185,9 +190,9 @@ document.querySelectorAll('input[name="playlist"]').forEach(input=>{
 });
 loadPlaylist(document.querySelector('input[name="playlist"]:checked').value);
 $('export').onclick=()=>{
-  const data=tracks.filter(t=>t.id).map(t=>({artist:t.artist,title:t.title,year:Number(t.year),url:'https://www.youtube.com/watch?v='+t.id}));
+  const data=playlistData();
   const url=URL.createObjectURL(new Blob([JSON.stringify(data,null,2)],{type:'application/json'}));
-  const a=document.createElement('a');a.href=url;a.download='songs.json';a.click();
+  const a=document.createElement('a');a.href=url;a.download=playlistFiles[activePlaylist]||'songs.json';a.click();
   setTimeout(()=>URL.revokeObjectURL(url),1000);
 };
 
@@ -290,8 +295,9 @@ $('generate').onclick=async()=>{
       }
       if(!matched)skipped++;
     }
+    if(added)savePlaylistDraft();
     status.textContent='Pievienotas '+added+' dziesmas. Neatrastas vai izlaistas desmitgades '+skipped+'. Pārbaudi sarakstu pirms spēles.';
   }catch(e){
     status.textContent='Meklēšana apstājās. Pievienotas '+added+' dziesmas. '+e.message;
-  }finally{$('generate').disabled=false;$('searchCatalog').disabled=false}
+  }finally{if(added)savePlaylistDraft();$('generate').disabled=false;$('searchCatalog').disabled=false}
 };

@@ -88,12 +88,13 @@ summary{cursor:pointer;color:#bca9ff;font-weight:700}
 <section id="game" class="panel" hidden><div class="row" style="justify-content:space-between"><span class="tag" id="round"></span><span id="score" class="muted"></span></div>
 <div class="center"><div class="disc"></div><h2 id="timer">0:15</h2><div class="track"><div id="fill" class="fill"></div></div><div class="row" style="justify-content:center"><button id="play">Atskaņot fragmentu</button><button id="stop" class="secondary" disabled>Apturēt</button></div></div>
 <div class="panel category-panel"><div class="tag">MINI ŠO</div><h2 id="category"></h2><div id="answers" hidden></div></div>
+<audio id="audio" preload="metadata"></audio><p id="feedback" role="status"></p>
+<div class="row"><button id="check" disabled>ATBILDE</button><button id="next" hidden>Nākamā dziesma</button><button id="skip" class="secondary" hidden>Izlaist nepieejamo video</button><button id="back" class="secondary">Iziet no spēles / Uz sākumu</button></div>
+<details id="playerDetails" hidden><summary>YouTube atskaņotājs vadītājam</summary><div id="external" hidden><div id="player"></div><p><a id="yt" class="action secondary" target="_blank" rel="noopener noreferrer">Atvērt YouTube</a></p></div></details>
 <section id="soloSection">
 <label><input id="soloEnabled" type="checkbox"> Rādīt spēlētāja laukumu solo spēlei</label>
 <div id="soloBoardWrap" hidden><iframe id="soloFrame" src="board.html?solo=1" title="Spēlētāja bingo laukums"></iframe></div>
-</section>
-<audio id="audio" preload="metadata"></audio><p id="feedback" role="status"></p><div class="row"><button id="check" disabled>Skatīt atbildi</button><button id="next" hidden>Nākamā dziesma</button><button id="skip" class="secondary" hidden>Izlaist nepieejamo video</button><button id="back" class="secondary">Uz sarakstu</button></div>
-<details id="playerDetails" hidden><summary>YouTube atskaņotājs vadītājam</summary><div id="external" hidden><div id="player"></div><p><a id="yt" class="action secondary" target="_blank" rel="noopener noreferrer">Atvērt YouTube</a></p></div></details></section>
+</section></section>
 <section id="finish" class="panel center" hidden><h2>Spēle pabeigta</h2><p id="result"></p><button id="again">Spēlēt vēlreiz</button> <button id="edit" class="secondary">Rediģēt sarakstu</button></section>
 </main>
 <script>
