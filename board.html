@@ -66,13 +66,20 @@ button.action,a.action{display:inline-block;border:0;border-radius:10px;padding:
 <p id="status" class="muted" role="status"></p>
 </main>
 <script>
-const categories=[
+const songCategories=[
   {short:'Izpildītājs',label:'Izpildītājs',color:'#b599ff'},
   {short:'Nosaukums',label:'Dziesmas nosaukums',color:'#66d9ef'},
   {short:'Gads',label:'Izdošanas gads',color:'#ffcb66'},
   {short:'Gads ±3',label:'Izdošanas gads ±3 gadi',color:'#ff879f'},
   {short:'Desmitgade',label:'Izdošanas desmitgade',color:'#76dfaa'}
 ];
+const filmCategories=[
+  {short:'Filma',label:'Kura filma?',color:'#66d9ef'},
+  {short:'Gads',label:'Filmas izlaišanas gads',color:'#ffcb66'},
+  {short:'Gads ±3',label:'Filmas izlaišanas gads ±3 gadi',color:'#ff879f'},
+  {short:'Desmitgade',label:'Filmas izlaišanas desmitgade',color:'#76dfaa'}
+];
+let categories=songCategories;
 const board=document.getElementById('board'),legend=document.getElementById('legend');
 const embedded=new URLSearchParams(location.search).has('solo');
 if(embedded)document.body.classList.add('embedded');
@@ -147,7 +154,7 @@ document.getElementById('clearInk').onclick=clearInk;
 if(typeof ResizeObserver==='function')new ResizeObserver(drawInk).observe(ink);
 window.addEventListener('load',drawInk);
 function createBoard(){
-  const order=categories.flatMap((_,i)=>Array(5).fill(i));
+  const order=categories.flatMap((_,i)=>Array(categories===filmCategories?(i===3?7:6):5).fill(i));
   for(let i=order.length-1;i>0;i--){
     const j=Math.floor(Math.random()*(i+1));[order[i],order[j]]=[order[j],order[i]];
   }
@@ -158,7 +165,7 @@ function save(){
   try{sessionStorage.setItem(storageKey,JSON.stringify(cells))}catch{}
 }
 function valid(data){
-  return Array.isArray(data)&&data.length===25&&data.every(c=>c&&Number.isInteger(c.category)&&c.category>=0&&c.category<5&&typeof c.marked==='boolean')&&categories.every((_,i)=>data.filter(c=>c.category===i).length===5);
+  return Array.isArray(data)&&data.length===25&&data.every(c=>c&&Number.isInteger(c.category)&&c.category>=0&&c.category<categories.length&&typeof c.marked==='boolean')&&categories.every((_,i)=>data.filter(c=>c.category===i).length===(categories===filmCategories?(i===3?7:6):5));
 }
 function render(){
   board.replaceChildren();
@@ -190,12 +197,16 @@ function checkBingo(){
   document.getElementById('bingo').hidden=!wins.length;
   document.getElementById('bingo').textContent=wins.length?'BINGO! Pilna līnija!':'';
 }
+function renderLegend(){
+legend.replaceChildren();
 categories.forEach(c=>{
   const row=document.createElement('div');row.className='legend-item';
   const swatch=document.createElement('span');swatch.className='swatch';swatch.style.background=c.color;
   const label=document.createElement('span');label.textContent=c.label;
   row.append(swatch,label);legend.append(row);
 });
+}
+renderLegend();
 try{const saved=JSON.parse(sessionStorage.getItem(storageKey));if(valid(saved))cells=saved}catch{}
 if(cells.length)render();else createBoard();
 document.getElementById('newBoard').onclick=()=>{
@@ -207,6 +218,7 @@ if(embedded){
     if(e.origin===location.origin&&e.source===parent&&e.data?.type==='quiz-close-ink')setInkFull(false);
     if(e.origin===location.origin&&e.source===parent&&e.data?.type==='quiz-new-game'){
       setInkFull(false);
+      categories=e.data.kind==='film'?filmCategories:songCategories;renderLegend();
       createBoard();clearInk();document.getElementById('status').textContent='';
     }
     if(e.origin===location.origin&&e.source===parent&&e.data?.type==='quiz-new-round'){setInkFull(false);clearInk()}

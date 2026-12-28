@@ -9,7 +9,9 @@
 .category-panel{text-align:center;margin:24px auto;padding:24px 12px}
 #category{font-size:clamp(36px,7vw,72px);line-height:1.08;margin:12px 0;font-weight:800;overflow-wrap:anywhere}
 #answers{text-align:center;margin:20px auto}
-#answers p{font-size:clamp(22px,3.5vw,38px);line-height:1.15;text-transform:uppercase;overflow-wrap:anywhere;margin:10px 0}
+#answers p{line-height:1.2;overflow-wrap:anywhere;margin:8px 0}
+#answers .answer-primary{font-size:clamp(24px,4vw,42px);font-weight:800;text-transform:uppercase}
+#answers .answer-secondary{font-size:clamp(15px,2vw,20px);color:#a7a9b5;font-weight:500}
 #playerDetails,#songDetails{margin-top:18px}
 summary{cursor:pointer;color:#bca9ff;font-weight:700}
 #options[hidden]{display:none!important}
@@ -46,7 +48,8 @@ body.ink-overlay-open #soloFrame{position:fixed;inset:0;width:100vw;height:100vh
 <li style="color:#ff879f">Izlaiduma gads ±3 gadi — ROZĀ</li>
 <li style="color:#76dfaa">Izlaiduma desmitgade — ZAĻŠ</li>
 </ul>
-<p>Pēc 15 sekundēm skanējums apstājas un aktivizējas poga <strong>ATBILDE</strong>. To nospiežot, parādās dziesmas izpildītājs, nosaukums un gads. Spēlētāji salīdzina savu minējumu un pareizo atbildi.</p>
+<p>Kino mūzikai jautājumi ir par filmu (zils), tās izlaišanas gadu (dzeltens), gadu ±3 (rozā) vai desmitgadi (zaļš). Sarakstā ir arī animācijas filmas.</p>
+<p>Pēc 15 sekundēm skanējums apstājas un aktivizējas poga <strong>ATBILDE</strong>. To nospiežot, parādās dziesmas izpildītājs, nosaukums un gads. Kino kategorijā jāmin filma vai tās izlaišanas laiks. Spēlētāji salīdzina savu minējumu un pareizo atbildi.</p>
 <h3>Spēlētāju laukums</h3>
 <p>Spēlē kā bingo. Ja atbilde ir pareiza, atzīmē vienu šīs kategorijas krāsas šūnu. Otrs spiediens noņem krustu. Uzvari, aizpildot pilnu līniju horizontāli, vertikāli vai pa diagonāli.</p>
 </section>
@@ -55,6 +58,7 @@ body.ink-overlay-open #soloFrame{position:fixed;inset:0;width:100vw;height:100vh
 <label><input type="radio" name="playlist" value="mix" checked> MIX - 1940.-2026.</label>
 <label><input type="radio" name="playlist" value="latvian"> Latviešu dziesmas (visi laiki)</label>
 <label><input type="radio" name="playlist" value="hits"> 1960. - 1999. (gan latviešu, gan ārzemju hiti)</label>
+<label><input type="radio" name="playlist" value="films"> Kino mūzika (latviešu un ārzemju filmas, arī animācija)</label>
 </fieldset>
 <p id="playlistStatus" class="muted" role="status"></p>
 <button id="retryPlaylist" class="secondary" type="button" hidden>Mēģināt ielādēt vēlreiz</button>
@@ -80,9 +84,9 @@ body.ink-overlay-open #soloFrame{position:fixed;inset:0;width:100vw;height:100vh
 <p class="muted">Lai izmaiņas redzētu visi, lejupielādē saraksta failu un aizstāj atbilstošo failu GitHub. Saglabāšanā tiek iekļautas YouTube dziesmas. Lokālie audio faili ir pieejami tikai līdz lapas pārlādei.</p>
 <dialog id="songEditor" style="background:#1b2037;color:#f5f4ff;border:1px solid #454c6b;border-radius:16px;width:min(92vw,480px)">
 <form id="editSongForm"><h2>Rediģēt dziesmu</h2>
-<label>Izpildītājs<input id="editArtist" required></label>
-<label>Dziesmas nosaukums<input id="editTitle" required></label>
-<label>Izdošanas gads<input id="editYear" type="number" min="1900" max="2100" required></label>
+<label><span id="editArtistLabel">Izpildītājs</span><input id="editArtist" required></label>
+<label><span id="editTitleLabel">Dziesmas nosaukums</span><input id="editTitle" required></label>
+<label><span id="editYearLabel">Izdošanas gads</span><input id="editYear" type="number" min="1900" max="2100" required></label>
 <label>YouTube saite<input id="editUrl" type="url"></label>
 <p id="editError" class="error" role="alert"></p>
 <div class="row"><button type="submit">Saglabāt</button><button id="cancelEdit" type="button" class="secondary">Atcelt</button></div>
@@ -96,7 +100,7 @@ body.ink-overlay-open #soloFrame{position:fixed;inset:0;width:100vw;height:100vh
 <details id="playerDetails" hidden><summary>YouTube atskaņotājs vadītājam</summary><div id="external" hidden><div id="player"></div><p><a id="yt" class="action secondary" target="_blank" rel="noopener noreferrer">Atvērt YouTube</a></p></div></details>
 <section id="soloSection">
 <label><input id="soloEnabled" type="checkbox"> Rādīt spēlētāja laukumu solo spēlei</label>
-<div id="soloBoardWrap" hidden><iframe id="soloFrame" src="board.html?solo=1&amp;v=lists-500" title="Spēlētāja bingo laukums"></iframe></div>
+<div id="soloBoardWrap" hidden><iframe id="soloFrame" src="board.html?solo=1&amp;v=cinema-1" title="Spēlētāja bingo laukums"></iframe></div>
 </section></section>
 <section id="finish" class="panel center" hidden><h2>Spēle pabeigta</h2><p id="result"></p><button id="again">Spēlēt vēlreiz</button> <button id="edit" class="secondary">Rediģēt sarakstu</button></section>
 </main>
@@ -130,4 +134,4 @@ if(new URLSearchParams(location.search).get('view')==='editor'){
   $('options').hidden=false;$('options').open=true;
   document.querySelector('h1').textContent='Dziesmu rediģēšana';
 }
-</script><script src="playlist-editor.js?v=lists-500"></script><script src="game.js?v=lists-500"></script></body></html>
+</script><script src="film-music.js?v=cinema-1"></script><script src="playlist-editor.js?v=cinema-1"></script><script src="game.js?v=cinema-1"></script></body></html>

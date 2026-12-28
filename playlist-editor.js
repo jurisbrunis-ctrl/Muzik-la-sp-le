@@ -11,7 +11,8 @@ function readPlaylistDraft(name){
 function playlistData(){
   return tracks.filter(t=>t.id).map(t=>({
     artist:t.artist,title:t.title,year:Number(t.year),
-    url:'https://www.youtube.com/watch?v='+t.id
+    url:'https://www.youtube.com/watch?v='+t.id,
+    ...(t.kind==='film'?{kind:'film',music:t.music||'',source:t.source||''}:{})
   }));
 }
 function savePlaylistDraft(){
@@ -26,6 +27,9 @@ function savePlaylistDraft(){
 function openSongEditor(i){
   const t=tracks[i];if(!t)return;
   editingSongIndex=i;
+  $('editArtistLabel').textContent=t.kind==='film'?'Mūzikas autors':'Izpildītājs';
+  $('editTitleLabel').textContent=t.kind==='film'?'Filma':'Dziesmas nosaukums';
+  $('editYearLabel').textContent=t.kind==='film'?'Filmas izlaišanas gads':'Izdošanas gads';
   $('editArtist').value=t.artist;$('editTitle').value=t.title;$('editYear').value=t.year;
   $('editUrl').value=t.id?'https://www.youtube.com/watch?v='+t.id:'';
   $('editError').textContent='';$('songEditor').showModal();
