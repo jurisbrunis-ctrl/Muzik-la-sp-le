@@ -2,6 +2,13 @@
 <html lang="lv">
 <head>
 <meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+<meta name="theme-color" content="#101323">
+<meta name="apple-mobile-web-app-capable" content="yes">
+<meta name="apple-mobile-web-app-title" content="Mūzikas spēle">
+<link rel="manifest" href="./manifest.webmanifest">
+<link rel="icon" type="image/svg+xml" href="./icons/icon.svg">
+<link rel="icon" type="image/png" sizes="32x32" href="./icons/favicon-32.png">
+<link rel="apple-touch-icon" sizes="180x180" href="./icons/apple-touch-icon.png">
 <title>Mūzikas minēšana</title>
 <style>
 *{box-sizing:border-box}body{margin:0;background:#101323;color:#f5f4ff;font:16px/1.5 system-ui,sans-serif}main{max-width:900px;margin:auto;padding:32px 18px 60px}h1{font-size:clamp(32px,6vw,58px);line-height:1.05;margin:12px 0}h2,h3{margin:0 0 12px}.muted{color:#b4b8d3}.tag{color:#bca9ff;letter-spacing:.16em;font-size:12px;font-weight:800}.panel{background:#1b2037;border:1px solid #333a59;border-radius:20px;padding:22px;margin-top:22px}button,a.action{border:0;border-radius:12px;padding:11px 17px;font:inherit;font-weight:700;cursor:pointer;background:#a991ff;color:#151126;text-decoration:none;display:inline-block}button:disabled{opacity:.45;cursor:default}.secondary{background:#303651!important;color:#f5f4ff!important}.row{display:flex;gap:12px;flex-wrap:wrap;align-items:center}.grid{display:grid;grid-template-columns:repeat(auto-fit,minmax(170px,1fr));gap:12px}label{display:block;color:#d9dcf1;font-size:14px}input,select{width:100%;margin:5px 0 10px;padding:11px;border:1px solid #454c6b;border-radius:10px;background:#111629;color:white;font:inherit}input[type=file]{font-size:13px}.disc{width:125px;height:125px;border-radius:50%;margin:12px auto;background:repeating-radial-gradient(circle,#242b47 0 4px,#394364 5px 6px);display:grid;place-items:center}.disc:after{content:'♫';display:grid;place-items:center;background:#a991ff;color:#17132c;border-radius:50%;width:48px;height:48px;font-size:26px}.center{text-align:center}.track{height:8px;background:#353b56;border-radius:9px;overflow:hidden;margin:12px 0}.fill{height:100%;background:#a991ff;width:0%}.choice{width:100%;text-align:left;margin:4px 0;background:#303651;color:#fff}.choice.selected{outline:2px solid #bca9ff;background:#493c79}.choice.correct{background:#175c45}.choice.wrong{background:#79364a}.listitem{display:flex;align-items:center;justify-content:space-between;gap:12px;border-top:1px solid #353b56;padding:10px 0}.small{padding:6px 10px;font-size:13px}.error{color:#ffacbd}fieldset{border:0;padding:0;margin:16px 0}legend{font-weight:750;margin-bottom:6px}[hidden]{display:none!important}
